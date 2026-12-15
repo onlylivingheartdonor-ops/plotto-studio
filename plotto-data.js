@@ -24211,7 +24211,7 @@ const PLOTTO_DATA = {
     },
     "853": {
       "id": "853",
-      "text": "A, a mediocre person, undergoes a weird experience. A, a mediocre person, undergoes an experience which inspires him with grandiose ideas of his power and ability",
+      "text": "A, an unremarkable man, has an experience he can't explain, and it convinces him he is far more capable and powerful than he is",
       "text_part2": "",
       "lead_ups": [
         "1374",
@@ -24343,7 +24343,7 @@ const PLOTTO_DATA = {
     },
     "859": {
       "id": "859",
-      "text": "A, falsely accused of crime, seeks to clear himself of the accusation",
+      "text": "A, falsely accused of a crime, seeks to clear himself of the accusation",
       "text_part2": "",
       "lead_ups": [
         "249",
@@ -24424,7 +24424,7 @@ const PLOTTO_DATA = {
     },
     "863a": {
       "id": "863a",
-      "text": "A's popularity becomes so great that it annoys him. A desires a place of seclusion where he can be absolutely alone, away from cables, wireless, mails and the public",
+      "text": "A's popularity has become a burden. He longs for a place where he can be completely alone, out of reach of the public and the constant messages",
       "text_part2": "",
       "lead_ups": [
         "618",
@@ -24446,7 +24446,7 @@ const PLOTTO_DATA = {
     },
     "863b": {
       "id": "863b",
-      "text": "A seeks to enhance his social prestige. A invites a celebrity, A-4, to be guest of honor at a reception in his home, and A-4 accepts",
+      "text": "A, eager to raise his social standing, invites a celebrity, A-4, to be guest of honor at a party in his home, and A-4 accepts",
       "text_part2": "",
       "lead_ups": [
         "768",
@@ -24465,7 +24465,7 @@ const PLOTTO_DATA = {
     },
     "863c": {
       "id": "863c",
-      "text": "A, keeper of a hotel at a summer resort, faces failure in business through lack of custom. A, a hotel keeper facing failure, invites A-4, a celebrity, to be a guest at his hotel, and A-4 accepts",
+      "text": "A, owner of a hotel at a summer resort, is close to going out of business for lack of guests. He invites a celebrity, A-4, to stay at his hotel, and A-4 accepts",
       "text_part2": "",
       "lead_ups": [
         "461",
@@ -24524,7 +24524,7 @@ const PLOTTO_DATA = {
     },
     "866": {
       "id": "866",
-      "text": "A is arrested and is being taken to prison by A-6. On the way, A-6 is killed accidentally, and mistaken for A; consequently, A is free",
+      "text": "A is arrested and being taken to prison by A-6. On the way, A-6 is killed in an accident, and his body is mistaken for A's. Believed dead, A is free",
       "text_part2": "",
       "lead_ups": [
         "92",
@@ -24650,7 +24650,7 @@ const PLOTTO_DATA = {
     },
     "871": {
       "id": "871",
-      "text": "F-B compels his daughter, B, to take a step she believes will destroy her happiness, but she outwits him and escapes",
+      "text": "B is forced by her father, F-B, to take a step she believes will ruin her happiness, but she outwits him and escapes",
       "text_part2": "",
       "lead_ups": [
         "313",
@@ -24711,7 +24711,7 @@ const PLOTTO_DATA = {
     },
     "874": {
       "id": "874",
-      "text": "A is heavily in debt and facing bankruptcy. A seeks to escape financial disaster by undertaking an honest but secret venture that will bring him in enough money to discharge his pressing obligations",
+      "text": "A is deeply in debt and facing bankruptcy. To avoid financial ruin, he secretly starts a legitimate venture that he hopes will earn enough to pay off what he owes",
       "text_part2": "",
       "lead_ups": [
         "430",
@@ -24732,6 +24732,7 @@ const PLOTTO_DATA = {
       "id": "875a",
       "text": "A, visiting A-2 in his prison cell, exchanges clothes with him and A-2 leaves the prison as A",
       "text_part2": "",
+      "modern_equivalent": "A helps A-2 escape from custody by letting him leave under A's identity",
       "lead_ups": [
         "823",
         "824",
@@ -24750,7 +24751,7 @@ const PLOTTO_DATA = {
     },
     "875b": {
       "id": "875b",
-      "text": "A is rescued by B. B makes use of A's hound dog in tracking A",
+      "text": "B tracks A down using A's own hound, and rescues him",
       "text_part2": "",
       "lead_ups": [
         "233",
@@ -24775,7 +24776,7 @@ const PLOTTO_DATA = {
     },
     "876a": {
       "id": "876a",
-      "text": "A sees a policeman, A-6, watching B, who is about to pick a pocket. A warns B of danger from A-6",
+      "text": "A sees a policeman, A-6, watching B, who is about to steal something. A warns B of the danger from A-6",
       "text_part2": "",
       "lead_ups": [
         "3a",
@@ -24797,7 +24798,7 @@ const PLOTTO_DATA = {
     },
     "876b": {
       "id": "876b",
-      "text": "A and B find themselves prisoners in a deserted house. A and B, trapped in a deserted house, seek some method of escape. A hurls himself from an upper window and, his arm broken, secures aid and rescues B",
+      "text": "A and B are trapped in an abandoned house with no way out. A jumps from an upper window, injures himself, gets help and rescues B",
       "text_part2": "",
       "lead_ups": [
         "85b",
@@ -24817,7 +24818,7 @@ const PLOTTO_DATA = {
     },
     "877": {
       "id": "877",
-      "text": "A is a sheriff. He's ordered to hang his friend A-2. A believes A-2 is innocent, so he stalls the execution — praying for a miracle.",
+      "text": "A, a sheriff, is ordered to execute his friend A-2. Convinced of A-2's innocence, he stalls for time, hoping for a miracle",
       "text_part2": "",
       "lead_ups": [
         "895",
@@ -24836,7 +24837,7 @@ const PLOTTO_DATA = {
     },
     "878a": {
       "id": "878a",
-      "text": "A, a ventriloquist, is captured by a hostile people and threatened with death. He makes an animal appear to talk, astonishing his captors, and is set free and showered with honors",
+      "text": "A, a ventriloquist, is captured by a hostile community and threatened with death. He makes an animal seem to talk, and his captors, taking it for magic, spare his life",
       "text_part2": "",
       "lead_ups": [
         "691",
@@ -24892,7 +24893,7 @@ const PLOTTO_DATA = {
     },
     "879": {
       "id": "879",
-      "text": "A, attempting suicide, is stopped by A-4, who has come to the same place to attempt his own suicide.",
+      "text": "A, attempting suicide, is stopped by A-4, who has come to the same place to attempt his own suicide",
       "text_part2": "",
       "lead_ups": [
         "188b",
@@ -24914,7 +24915,7 @@ const PLOTTO_DATA = {
     },
     "880a": {
       "id": "880a",
-      "text": "A, by a stratagem of his friend, A-2, is saved from an act of folly. A, saved by a stratagem of his friend, A-2, from an act of folly, comes to realize his intended folly, forgive the stratagem, and thank A-2",
+      "text": "A is saved from a foolish act when his friend, A-2, plays a trick on him. When he realizes how his friend rescued him, he thanks A-2",
       "text_part2": "",
       "lead_ups": [
         "216",
@@ -24932,7 +24933,7 @@ const PLOTTO_DATA = {
     },
     "880b": {
       "id": "880b",
-      "text": "A, an old man, a homeless outcast and a 'bum', is restored to relatives and to fortune by a friend, A-2",
+      "text": "A, an old man living homeless and alone, is reunited with his relatives and returned to his former life by a friend, A-2",
       "text_part2": "",
       "lead_ups": [
         "805",
@@ -24992,7 +24993,7 @@ const PLOTTO_DATA = {
     },
     "883": {
       "id": "883",
-      "text": "A, a hunted outlaw, takes refuge with an enemy, A-3, who feels bound by \"honor among thieves.\"  A-3 conceals him from his pursuers A-6, A-6",
+      "text": "A, an outlaw on the run, takes refuge with an enemy, A-3, who feels bound by \"honor among thieves.\" A-3 hides him from the police, A-6",
       "text_part2": "",
       "lead_ups": [
         "1209a",
@@ -25033,7 +25034,7 @@ const PLOTTO_DATA = {
     },
     "884b": {
       "id": "884b",
-      "text": "A, an agnostic, is caught in a terrific storm. A, an agnostic, is persuaded into a belief in God by B when, together, they escape a terrible danger through prayer",
+      "text": "A, an agnostic, finds himself in mortal danger with B. When they come through safely after praying together, B persuades him to believe in God",
       "text_part2": "",
       "lead_ups": [
         "579a",
@@ -25055,7 +25056,7 @@ const PLOTTO_DATA = {
     },
     "885a": {
       "id": "885a",
-      "text": "B, while carrying out a venture, is rescued from imminent danger by A. A, unable to rescue himself from danger incurred in saving B, is in turn rescued by B",
+      "text": "A rescues B from imminent danger during her venture, then finds himself trapped by the very risk he took. B returns the favor and rescues him",
       "text_part2": "",
       "lead_ups": [
         "666",
@@ -25076,7 +25077,7 @@ const PLOTTO_DATA = {
     },
     "885b": {
       "id": "885b",
-      "text": "B, held prisoner in the room of a high building, rescues herself using the fire escape.",
+      "text": "B, held captive in a room on an upper floor, escapes by climbing down the fire escape",
       "text_part2": "",
       "lead_ups": [
         "144",
@@ -25188,7 +25189,7 @@ const PLOTTO_DATA = {
     },
     "889": {
       "id": "889",
-      "text": "A, recovering his reason after it has long been obscured, relates a strange story of his experiences, a story which his friends find it difficult to believe",
+      "text": "A, regaining his sanity after a long period of confusion, tells a strange story of his experiences that his friends find hard to believe",
       "text_part2": "",
       "lead_ups": [
         "115",
@@ -25212,7 +25213,7 @@ const PLOTTO_DATA = {
     },
     "890": {
       "id": "890",
-      "text": "B, engaged in carrying out a secret venture, finds herself in danger and calls upon a stranger, A-4, for aid",
+      "text": "B is on a secret mission when she finds herself in danger and calls on a stranger, A-4, for help",
       "text_part2": "",
       "lead_ups": [
         "87",
@@ -25234,7 +25235,7 @@ const PLOTTO_DATA = {
     },
     "891": {
       "id": "891",
-      "text": "B's escort to a dance, A-3, gets into a fight with another man, A. B saves A from a knife in the hands of his enemy, A-3",
+      "text": "B goes to a dance with A-3, who gets into a fight with another man, A. When A-3 pulls a knife, B saves A",
       "text_part2": "",
       "lead_ups": [
         "32",
@@ -25297,7 +25298,7 @@ const PLOTTO_DATA = {
     },
     "894": {
       "id": "894",
-      "text": "A, robbed by A-5 and wishing to save him from the law, declares to A-6, the officer who has arrested A-5, that he gave A-5 the stolen property in his possession",
+      "text": "A, robbed by A-5, wants to save him from the law. He tells the arresting officer, A-6, that the \"stolen\" property was a gift",
       "text_part2": "",
       "lead_ups": [
         "613",
@@ -25339,7 +25340,7 @@ const PLOTTO_DATA = {
     },
     "896": {
       "id": "896",
-      "text": "B learns that her son, SN, is suspected of having committed a crime. B knows that her son, SN, is innocent of the crime of which he is accused, and she knows who is guilty, but this knowledge makes the task of protecting SN dangerous and difficult",
+      "text": "B learns that her son, SN, is suspected of a crime. She knows he is innocent and who is guilty, but that knowledge makes protecting him dangerous and difficult",
       "text_part2": "",
       "lead_ups": [
         "467",
