@@ -14914,7 +14914,7 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "473",
-        "894b",
+        "894",
         "395",
         "435a"
       ],
@@ -22959,7 +22959,7 @@ const PLOTTO_DATA = {
     },
     "805": {
       "id": "805",
-      "text": "A seeks to help A-4, an old man in misfortune. A, seeking to help a stranger, A-4, meets with an unpleasant experience",
+      "text": "A tries to help a stranger, A-4, an old man in trouble, but pays for it with an unpleasant experience",
       "text_part2": "",
       "lead_ups": [
         "600",
@@ -22980,7 +22980,7 @@ const PLOTTO_DATA = {
     },
     "806": {
       "id": "806",
-      "text": "A, walking in the street, sees B-4, a stranger, weeping. A, giving aid to a stranger, B-4, later regrets his impulsiveness",
+      "text": "A, walking down the street, sees B-4, a stranger, weeping. He impulsively offers help, and later regrets it",
       "text_part2": "",
       "lead_ups": [
         "162b",
@@ -23005,7 +23005,7 @@ const PLOTTO_DATA = {
     },
     "807": {
       "id": "807",
-      "text": "A, trying to be of service to his friend, A-2, is suspected of treachery by A-2",
+      "text": "A tries to help his friend, A-2, but A-2 suspects him of betraying him",
       "text_part2": "",
       "lead_ups": [
         "906",
@@ -23050,7 +23050,7 @@ const PLOTTO_DATA = {
     },
     "808b": {
       "id": "808b",
-      "text": "A is older and more experienced than B and seeks to advise her wisely and help her avoid making mistakes. B resents the superior attitude assumed by A",
+      "text": "A, who is older and wiser than B, offers her advice to keep her from making mistakes. B takes it as condescension and resents him",
       "text_part2": "",
       "lead_ups": [
         "747",
@@ -23074,7 +23074,7 @@ const PLOTTO_DATA = {
     },
     "809": {
       "id": "809",
-      "text": "A seeks to help A-5 in a certain venture. A, seeking to help A-5, does not know that A-5 is a crook",
+      "text": "A helps A-5 with a certain venture, not knowing that A-5 is a crook",
       "text_part2": "",
       "lead_ups": [
         "599",
@@ -23096,7 +23096,7 @@ const PLOTTO_DATA = {
     },
     "810": {
       "id": "810",
-      "text": "A is old, feels washed-up, and thinks he's a failure. His son SN wins a grueling college contest and tells A it was the thought of his unbeaten father that drove him. A finds new purpose in his work because his son believes in him.",
+      "text": "A is old and feels like a failure. When his son SN wins a grueling college contest and says it was his father's example that drove him, A finds new purpose in his work",
       "text_part2": "",
       "lead_ups": [
         "461",
@@ -23132,7 +23132,7 @@ const PLOTTO_DATA = {
     },
     "812a": {
       "id": "812a",
-      "text": "B, sympathetic and generous, befriends a needy stranger, A-4, but is involved in an unpleasant complication as a result",
+      "text": "B, kind and generous, befriends a needy stranger, A-4, and ends up caught in an unpleasant complication",
       "text_part2": "",
       "lead_ups": [
         "646",
@@ -23151,7 +23151,7 @@ const PLOTTO_DATA = {
     },
     "812b": {
       "id": "812b",
-      "text": "B's father, F-B, fails in his attempt to subdue and control A, a 'wild' and unmanageable youth left in his charge. B, when her father, F-B, fails in a venture, takes the venture off his hands",
+      "text": "B agrees to take charge of A, a youth so unmanageable that her father and guardian, F-B, has given up on him",
       "text_part2": "",
       "lead_ups": [
         "982a",
@@ -23172,12 +23172,12 @@ const PLOTTO_DATA = {
     },
     "813": {
       "id": "813",
-      "text": "A seeks to protect his son, SN, from what he believes will be disgrace and dishonor for himself",
+      "text": "A fears that his son, SN, is acting disgracefully. He tries to shield SN from the consequences",
       "text_part2": "",
       "lead_ups": [
         "425",
         "551",
-        "894c"
+        "894"
       ],
       "carry_ons": [
         "821",
@@ -23192,7 +23192,7 @@ const PLOTTO_DATA = {
     },
     "814": {
       "id": "814",
-      "text": "A succeeds in a venture secretly devised by B as a test for his abilities",
+      "text": "A succeeds at a venture that B secretly set up as a test of his abilities",
       "text_part2": "",
       "lead_ups": [
         "114",
@@ -23212,7 +23212,7 @@ const PLOTTO_DATA = {
     },
     "815a": {
       "id": "815a",
-      "text": "A is overtaken by A-4, a fugitive who is being pursued by A-6, an officer of the law. A's sympathy goes out to A-4, a fugitive from the law, and he attempts to rescue him",
+      "text": "A meets A-4, a fugitive running from an officer of the law, A-6. A sympathizes with A-4 and tries to help him escape",
       "text_part2": "",
       "lead_ups": [
         "598",
@@ -23238,7 +23238,7 @@ const PLOTTO_DATA = {
     },
     "815b": {
       "id": "815b",
-      "text": "A, having lived recklessly and fallen on hard times, returns home to his father, F-A, a wiser and better man than when he left. His father freely forgives him",
+      "text": "A, having lived recklessly and fallen on hard times, returns home to his father, F-A, a wiser and better man. F-A forgives him",
       "text_part2": "",
       "lead_ups": [
         "611b",
@@ -23276,7 +23276,7 @@ const PLOTTO_DATA = {
     },
     "816b": {
       "id": "816b",
-      "text": "A's friend, B, is in a foreign country, alone, homesick and discouraged. B, in a foreign country, unexpectedly meets A, a friend from 'home'",
+      "text": "B, alone and homesick in a foreign country, unexpectedly runs into A, a friend from home",
       "text_part2": "",
       "lead_ups": [
         "647",
@@ -23341,7 +23341,7 @@ const PLOTTO_DATA = {
     },
     "818b": {
       "id": "818b",
-      "text": "A, a hoodlum, rescues B from an attack by footpads. B befriends A, picks him out of the gutter and makes a man of him",
+      "text": "A, a street tough, saves B from an attack by muggers. She takes him under her wing and helps him make something of himself",
       "text_part2": "",
       "lead_ups": [
         "887b",
@@ -23361,7 +23361,7 @@ const PLOTTO_DATA = {
     },
     "818c": {
       "id": "818c",
-      "text": "A finds a small child, CH, on the beach after a shipwreck. A takes CH, a foundling, into his heart and his home and rears her as his own child",
+      "text": "A finds a small child, CH, alone on the beach after a shipwreck, and brings her home to raise as his own",
       "text_part2": "",
       "lead_ups": [
         "905",
@@ -23380,7 +23380,7 @@ const PLOTTO_DATA = {
     },
     "818d": {
       "id": "818d",
-      "text": "A rescues a baby, CH, from death in a shipwreck. A, unable to learn anything about a foundling, CH, adopts the child as his own",
+      "text": "A rescues a baby, CH, from a shipwreck. When he can't learn who the child is or where she came from, he adopts her as his own",
       "text_part2": "",
       "lead_ups": [
         "898",
@@ -23425,7 +23425,7 @@ const PLOTTO_DATA = {
     },
     "820": {
       "id": "820",
-      "text": "A learns that his friend, A-2, is accused of a crime. A, learning that his friend, A-2, is accused of a crime, seeks to prove his innocence",
+      "text": "A learns that his friend A-2 has been accused of a crime and sets out to prove his innocence",
       "text_part2": "",
       "lead_ups": [
         "898",
@@ -23445,7 +23445,7 @@ const PLOTTO_DATA = {
     },
     "821": {
       "id": "821",
-      "text": "A's son, SN, is arrested for committing a crime. A seeks to save his son, SN, from misfortune and becomes involved in an unpleasant complication",
+      "text": "A's son, SN, is arrested for a crime. In trying to save him, A gets caught up in an ugly complication of his own",
       "text_part2": "",
       "lead_ups": [
         "623",
@@ -23489,7 +23489,7 @@ const PLOTTO_DATA = {
     },
     "823": {
       "id": "823",
-      "text": "A is a ne'er-do-well. His friend A-2 made something of himself. When A-2 is unjustly condemned to die, A swaps places with him in the cell and dies in his stead.",
+      "text": "A is a drifter who has never amounted to much. His friend A-2 has made something of himself. When A-2 is unjustly sentenced to death, A switches places with him in the cell and dies in his place",
       "text_part2": "",
       "lead_ups": [
         "918a",
@@ -23568,7 +23568,7 @@ const PLOTTO_DATA = {
     },
     "827": {
       "id": "827",
-      "text": "A, a sprinter, is losing a race because he hears his dead friend A-2 calling for help. Spectator A-8 snaps him out of it with a shout, breaking the trance.",
+      "text": "A, in the middle of a high-stakes moment, is thrown by the sound of his dead friend A-2 calling for help. A-8, a bystander, breaks the trance with a shout",
       "text_part2": "",
       "lead_ups": [
         "711c",
@@ -23593,7 +23593,7 @@ const PLOTTO_DATA = {
     },
     "828": {
       "id": "828",
-      "text": "A, working undercover, manages to prove B's innocence of a certain crime, and in doing so proves the guilt of B-5, a criminal who closely resembles B",
+      "text": "A, working undercover, proves B's innocence of a crime, and in doing so exposes B-5, a criminal who closely resembles B",
       "text_part2": "",
       "lead_ups": [
         "16a",
@@ -23660,7 +23660,7 @@ const PLOTTO_DATA = {
     },
     "831": {
       "id": "831",
-      "text": "A, ill and starving, receives food and money from his friend, A-2. A-2 tells his friend, A, in confidence, that he is a bootlegger",
+      "text": "A, ill and starving, is helped with food and money by his friend A-2. A-2 confides that he makes his living illegally",
       "text_part2": "",
       "lead_ups": [
         "1024",
@@ -23680,7 +23680,7 @@ const PLOTTO_DATA = {
     },
     "832": {
       "id": "832",
-      "text": "A steals money from his employer, A-9, to help his friend, A-2, over a financial crisis, intending to make good the shortage when A-2 gets back on his feet and repays the loan. A tells his friend, A-2, that he has stolen money from A-9 in order to help A-2",
+      "text": "To save his friend A-2 from financial ruin, A secretly takes money from his employer, A-9, intending to replace it once A-2 repays the loan. He tells A-2 what he's done",
       "text_part2": "",
       "lead_ups": [
         "754",
@@ -23705,7 +23705,7 @@ const PLOTTO_DATA = {
     },
     "833": {
       "id": "833",
-      "text": "A sifts the circumstantial evidence of a crime in an attempt to discover the perpetrator",
+      "text": "A pieces together circumstantial evidence to find out who committed a crime",
       "text_part2": "",
       "lead_ups": [
         "1334c",
@@ -23724,7 +23724,7 @@ const PLOTTO_DATA = {
     },
     "834": {
       "id": "834",
-      "text": "A, becoming secretly aware of the plans for a holdup, endeavors to prevent it",
+      "text": "A learns of a planned holdup and tries to prevent it",
       "text_part2": "",
       "lead_ups": [
         "1214",
@@ -23742,7 +23742,7 @@ const PLOTTO_DATA = {
     },
     "835": {
       "id": "835",
-      "text": "A overhears a chance conversation and secures information of the utmost value. A, by chance, overhears a conversation that gives him material for a literary masterpiece",
+      "text": "By chance, A overhears a conversation that hands him the idea for a bestseller",
       "text_part2": "",
       "lead_ups": [
         "115",
@@ -23816,7 +23816,7 @@ const PLOTTO_DATA = {
     },
     "838": {
       "id": "838",
-      "text": "To help his friend, A-2, A puts aside his principles and gets involved in a distasteful scheme",
+      "text": "To help his friend A-2, A abandons his principles and gets mixed up in an unethical scheme",
       "text_part2": "",
       "lead_ups": [
         "220",
@@ -23880,7 +23880,7 @@ const PLOTTO_DATA = {
     },
     "841": {
       "id": "841",
-      "text": "A discovers secretly that his friend, A-2, has committed suicide. A seeks to save the family of A-2 from shame and disgrace because of a reckless act committed by A-2",
+      "text": "A learns that his friend A-2 has taken his own life after a reckless act, and tries to protect A-2's family from the shame and disgrace",
       "text_part2": "",
       "lead_ups": [
         "313",
@@ -23919,7 +23919,7 @@ const PLOTTO_DATA = {
     },
     "842b": {
       "id": "842b",
-      "text": "A rescues a child, CH, from [1] a burning house, [2] a speeding train, [3] a racing automobile [4] or a cattle stampede. A, in performing a rescue, cripples himself for life",
+      "text": "A rescues a child, CH, from a burning house, a speeding train, a runaway car or a stampede, and is seriously and permanently injured",
       "text_part2": "",
       "lead_ups": [
         "257b",
@@ -23954,7 +23954,7 @@ const PLOTTO_DATA = {
     },
     "844a": {
       "id": "844a",
-      "text": "B, an attractive married woman, clever and influential, seeks diversion by helping her friend, A",
+      "text": "B, an attractive married woman, clever and influential, looks for something to occupy her and decides to help her friend, A",
       "text_part2": "",
       "lead_ups": [
         "850a",
@@ -23975,7 +23975,7 @@ const PLOTTO_DATA = {
     },
     "844b": {
       "id": "844b",
-      "text": "B's friend, B-2, seeks to save A, B's fiance, from the wiles of a designing woman, B-3, and restore him to B. B's friend, B-2, seeks to save B's lover, A, from a designing woman, B-3, by winning A away from B-3",
+      "text": "A, B's fiancé, is being drawn in by a manipulative woman, B-3. B's friend, B-2, steps in to win him away from B-3 and bring him back to B",
       "text_part2": "",
       "lead_ups": [
         "256",
@@ -24019,7 +24019,7 @@ const PLOTTO_DATA = {
     },
     "846": {
       "id": "846",
-      "text": "A's friend, A-2, falls from exhaustion while engaged in a venture. A completes a task for A-2, his friend, which A-2 was unable to finish",
+      "text": "A-2 collapses from exhaustion in the middle of a task, and his friend A finishes it for him",
       "text_part2": "",
       "lead_ups": [
         "710",
@@ -24039,7 +24039,7 @@ const PLOTTO_DATA = {
     },
     "847": {
       "id": "847",
-      "text": "A, a rough frontiersman in a rough frontier camp, undertakes the care of an orphan baby, CH",
+      "text": "A, a rugged frontiersman in a rough camp, takes in an orphaned baby, CH, and cares for her",
       "text_part2": "",
       "lead_ups": [
         "911",
@@ -24058,7 +24058,7 @@ const PLOTTO_DATA = {
     },
     "848a": {
       "id": "848a",
-      "text": "A, seeking to help B, who is in distress, meets with unpleasant complications",
+      "text": "A tries to help B, who is in distress, and runs into unpleasant complications",
       "text_part2": "",
       "lead_ups": [
         "74b",
@@ -24079,7 +24079,7 @@ const PLOTTO_DATA = {
     },
     "848b": {
       "id": "848b",
-      "text": "A rescues B, who has been attacked by a huge snake. B, attacked by a huge snake, suffers a psychic shock",
+      "text": "A rescues B from an attack by a huge snake, but B is left badly shaken by the experience",
       "text_part2": "",
       "lead_ups": [
         "974",
@@ -24100,7 +24100,7 @@ const PLOTTO_DATA = {
     },
     "849": {
       "id": "849",
-      "text": "B, in charge of a booth at a charity bazaar, seeks to prevent B-4 from buying a certain object, X, on which she seems to have set her heart",
+      "text": "B, running a booth at a charity fundraiser, tries to keep B-4 from buying a certain object, X, which B-4 seems determined to have",
       "text_part2": "",
       "lead_ups": [
         "173",
@@ -24120,7 +24120,7 @@ const PLOTTO_DATA = {
     },
     "850a": {
       "id": "850a",
-      "text": "B discovers in backward A a promise of great things, and attempts to guide him to a high goal",
+      "text": "B recognizes potential in A, who has been written off by everyone else, and works to guide him toward a worthy goal",
       "text_part2": "",
       "lead_ups": [
         "85a",
@@ -24144,7 +24144,7 @@ const PLOTTO_DATA = {
     },
     "850b": {
       "id": "850b",
-      "text": "B seeks to rescue A from a life of dissipation and make a man of him. B picks A out of the gutter and gives him employment",
+      "text": "B sets out to save A from a life of wasted days and bad habits, and gives him a job to get him started",
       "text_part2": "",
       "lead_ups": [
         "818b",
@@ -27806,7 +27806,7 @@ const PLOTTO_DATA = {
     },
     "1001a": {
       "id": "1001a",
-      "text": "A sees that the only way to get rich is a scheme he finds distasteful",
+      "text": "A sees that the only way to get rich is through an unethical scheme",
       "text_part2": "",
       "lead_ups": [
         "127a",
