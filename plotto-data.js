@@ -1624,7 +1624,8 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "417",
-        "557",
+        "557a",
+        "557b",
         "368a"
       ],
       "group": "Love and Courtship",
@@ -2318,7 +2319,8 @@ const PLOTTO_DATA = {
         "68",
         "90a",
         "60",
-        "84"
+        "84a",
+        "84b"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Beginnings",
@@ -3056,7 +3058,8 @@ const PLOTTO_DATA = {
         "10b"
       ],
       "carry_ons": [
-        "40",
+        "40a",
+        "40b",
         "153",
         "333"
       ],
@@ -3198,10 +3201,12 @@ const PLOTTO_DATA = {
       "text": "A secretly wronged B, the woman he loved, and cleverly holds on to his good standing in society while leaving her to bear the heartbreak and judgment alone",
       "text_part2": "",
       "lead_ups": [
-        "28",
+        "28a",
+        "28b",
         "658",
         "1306",
-        "8"
+        "8a",
+        "8b"
       ],
       "carry_ons": [
         "50",
@@ -3251,7 +3256,8 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "100",
-        "222",
+        "222a",
+        "222b",
         "132",
         "240"
       ],
@@ -3819,7 +3825,8 @@ const PLOTTO_DATA = {
         "223",
         "225",
         "228",
-        "246"
+        "246a",
+        "246b"
       ],
       "carry_ons": [
         "1368",
@@ -3866,7 +3873,8 @@ const PLOTTO_DATA = {
         "678"
       ],
       "carry_ons": [
-        "221",
+        "221a",
+        "221b",
         "224",
         "247"
       ],
@@ -3989,7 +3997,8 @@ const PLOTTO_DATA = {
         "14b",
         "14c",
         "925",
-        "949"
+        "949a",
+        "949b"
       ],
       "carry_ons": [
         "359",
@@ -4167,7 +4176,8 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "250",
-        "918",
+        "918a",
+        "918b",
         "926"
       ],
       "carry_ons": [
@@ -4266,7 +4276,8 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "49",
-        "585"
+        "585a",
+        "585b"
       ],
       "carry_ons": [
         "82a",
@@ -4470,7 +4481,9 @@ const PLOTTO_DATA = {
       "text": "B tells A, the man she loves, that she'll leave him unless he overcomes his lack of drive and finally commits himself to making something of his life",
       "text_part2": "",
       "lead_ups": [
-        "125",
+        "125a",
+        "125b",
+        "125c",
         "291",
         "595",
         "748"
@@ -4650,7 +4663,8 @@ const PLOTTO_DATA = {
         "1181"
       ],
       "carry_ons": [
-        "84",
+        "84a",
+        "84b",
         "235",
         "286",
         "80a",
@@ -4782,7 +4796,6 @@ const PLOTTO_DATA = {
         "695b"
       ],
       "carry_ons": [
-        "628",
         "628",
         "637",
         "296",
@@ -5064,7 +5077,8 @@ const PLOTTO_DATA = {
         "209",
         "351a",
         "352b",
-        "884"
+        "884a",
+        "884b"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Misadventures",
@@ -5142,8 +5156,7 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "885a",
-        "997a",
-        "885a"
+        "997a"
       ],
       "carry_ons": [
         "157",
@@ -5356,7 +5369,8 @@ const PLOTTO_DATA = {
         "954"
       ],
       "carry_ons": [
-        "152",
+        "152a",
+        "152b",
         "211",
         "69",
         "214",
@@ -5542,7 +5556,8 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "146",
-        "885"
+        "885a",
+        "885b"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Misadventures",
@@ -5560,8 +5575,7 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "916",
         "954",
-        "923",
-        "954"
+        "923"
       ],
       "carry_ons": [
         "389",
@@ -5705,7 +5719,8 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "7a",
-        "1377"
+        "1377a",
+        "1377b"
       ],
       "carry_ons": [
         "182b",
@@ -5946,7 +5961,8 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "177",
         "178",
-        "182",
+        "182a",
+        "182b",
         "212a"
       ],
       "carry_ons": [
@@ -5977,7 +5993,6 @@ const PLOTTO_DATA = {
         "75b",
         "899",
         "925",
-        "75b",
         "239"
       ],
       "group": "Love and Courtship",
@@ -6492,7 +6507,8 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "1343",
-        "1364",
+        "1364a",
+        "1364b",
         "1384",
         "355",
         "1243",
@@ -6930,7 +6946,8 @@ const PLOTTO_DATA = {
         "207",
         "148",
         "361b",
-        "377",
+        "377a",
+        "377b",
         "378"
       ],
       "group": "Love and Courtship",
@@ -7067,8 +7084,7 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "1075a",
         "1075b",
-        "898",
-        "1075a"
+        "898"
       ],
       "carry_ons": [
         "921",
@@ -7343,7 +7359,8 @@ const PLOTTO_DATA = {
       "carry_ons": [
         "1095",
         "953",
-        "870",
+        "870a",
+        "870b",
         "851",
         "364b",
         "865"
@@ -7559,7 +7576,8 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "43",
-        "47",
+        "47a",
+        "47b",
         "57",
         "742",
         "758",
@@ -7641,7 +7659,8 @@ const PLOTTO_DATA = {
       "text": "A hopes, by a surgical operation on his skull, to be made immune from the 'master passion'",
       "text_part2": "",
       "lead_ups": [
-        "71",
+        "71a",
+        "71b",
         "131",
         "1078",
         "1356"
@@ -8063,7 +8082,8 @@ const PLOTTO_DATA = {
         "732"
       ],
       "carry_ons": [
-        "718",
+        "718a",
+        "718b",
         "705",
         "246b",
         "363a",
@@ -8158,7 +8178,8 @@ const PLOTTO_DATA = {
         "1c",
         "1227b",
         "1227c",
-        "1237"
+        "1237a",
+        "1237b"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Rejection",
@@ -8648,7 +8669,6 @@ const PLOTTO_DATA = {
       "carry_ons": [
         "993",
         "88",
-        "993",
         "1207"
       ],
       "group": "Love and Courtship",
@@ -9874,7 +9894,8 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "233",
         "220",
-        "330"
+        "330a",
+        "330b"
       ],
       "carry_ons": [
         "130",
@@ -10034,7 +10055,8 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "917",
-        "922",
+        "922a",
+        "922b",
         "246b"
       ],
       "group": "Love and Courtship",
@@ -10506,7 +10528,6 @@ const PLOTTO_DATA = {
       "carry_ons": [
         "126",
         "623",
-        "126",
         "701"
       ],
       "group": "Love and Courtship",
@@ -10897,7 +10918,8 @@ const PLOTTO_DATA = {
         "181a",
         "851a",
         "375",
-        "44"
+        "44a",
+        "44b"
       ],
       "group": "Love and Courtship",
       "subgroup": "Marriage",
@@ -11246,7 +11268,8 @@ const PLOTTO_DATA = {
         "245",
         "305",
         "1051",
-        "1052"
+        "1052a",
+        "1052b"
       ],
       "carry_ons": [
         "431",
@@ -11489,7 +11512,8 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "659",
-        "1260"
+        "1260a",
+        "1260b"
       ],
       "carry_ons": [
         "403",
@@ -11908,7 +11932,6 @@ const PLOTTO_DATA = {
         "1009b"
       ],
       "carry_ons": [
-        "1067",
         "1067",
         "1068",
         "518"
@@ -12340,7 +12363,8 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "49",
         "437",
-        "548",
+        "548a",
+        "548b",
         "572"
       ],
       "carry_ons": [
@@ -12407,7 +12431,8 @@ const PLOTTO_DATA = {
       "text": "B is the second wife of A, a widower. A, thinking he has been disloyal to his first wife, B-3, makes B unhappy by his brooding",
       "text_part2": "",
       "lead_ups": [
-        "486",
+        "486a",
+        "486b",
         "474",
         "578b"
       ],
@@ -12545,7 +12570,8 @@ const PLOTTO_DATA = {
         "469",
         "532a",
         "1293b",
-        "445",
+        "445a",
+        "445b",
         "442",
         "446a",
         "446b",
@@ -12770,10 +12796,13 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "429a",
-        "848",
-        "876",
+        "848a",
+        "848b",
+        "876a",
+        "876b",
         "1209b",
-        "246"
+        "246a",
+        "246b"
       ],
       "group": "Married Life",
       "subgroup": "",
@@ -12973,7 +13002,8 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "423a",
-        "385",
+        "385a",
+        "385b",
         "520",
         "502"
       ],
@@ -13057,7 +13087,8 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "572",
-        "719",
+        "719a",
+        "719b",
         "770a",
         "540"
       ],
@@ -13079,7 +13110,8 @@ const PLOTTO_DATA = {
         "997b"
       ],
       "carry_ons": [
-        "484",
+        "484a",
+        "484b",
         "929",
         "488a"
       ],
@@ -13123,8 +13155,10 @@ const PLOTTO_DATA = {
         "155"
       ],
       "carry_ons": [
-        "167",
-        "486"
+        "167a",
+        "167b",
+        "486a",
+        "486b"
       ],
       "group": "Married Life",
       "subgroup": "",
@@ -13208,7 +13242,8 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "378",
-        "385",
+        "385a",
+        "385b",
         "403"
       ],
       "group": "Married Life",
@@ -13545,7 +13580,8 @@ const PLOTTO_DATA = {
       "text": "B, in her extreme youth, was lured into marriage with a criminal, A-5. A-5, a criminal, is killed, and B, his widow, leaves home and goes to a distant country. B marries A, a man of wealth and high social standing, and keeps her black past a close secret",
       "text_part2": "",
       "lead_ups": [
-        "90",
+        "90a",
+        "90b",
         "59",
         "20a",
         "20c",
@@ -13573,7 +13609,6 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "450",
         "550",
-        "450",
         "1204",
         "502"
       ],
@@ -13596,7 +13631,8 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "398b",
         "411b",
-        "445",
+        "445a",
+        "445b",
         "433b",
         "583b"
       ],
@@ -13951,7 +13987,8 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "408",
         "420",
-        "491"
+        "491a",
+        "491b"
       ],
       "carry_ons": [
         "419",
@@ -16068,7 +16105,8 @@ const PLOTTO_DATA = {
       "text": "A, husband of B, vanishes mysteriously. A, husband of B, and B-3 both vanish mysteriously at the same time. Gossip has it that A, husband of B, has eloped with B-3",
       "text_part2": "",
       "lead_ups": [
-        "719",
+        "719a",
+        "719b",
         "770a",
         "743b"
       ],
@@ -16449,7 +16487,8 @@ const PLOTTO_DATA = {
         "400",
         "434b",
         "438",
-        "503"
+        "503a",
+        "503b"
       ],
       "group": "Married Life",
       "subgroup": "",
@@ -16487,7 +16526,8 @@ const PLOTTO_DATA = {
       "text": "A, unhappily married to B, falls in love with B-3, a girl much younger than himself. A, married to B and in love with B-3, takes a long journey in an attempt to forget B-3",
       "text_part2": "",
       "lead_ups": [
-        "486",
+        "486a",
+        "486b",
         "1073"
       ],
       "carry_ons": [
@@ -16553,7 +16593,6 @@ const PLOTTO_DATA = {
         "470",
         "477",
         "441",
-        "477",
         "503a"
       ],
       "carry_ons": [],
@@ -16862,9 +16901,12 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "1318",
-        "1319",
+        "1319a",
+        "1319b",
         "1322",
-        "1323"
+        "1323a",
+        "1323b",
+        "1323c"
       ],
       "group": "Married Life",
       "subgroup": "",
@@ -16900,7 +16942,8 @@ const PLOTTO_DATA = {
       "text": "A seeks craftily to be revenged upon his wife, B, for falling in love with A-3, the man who has befriended her",
       "text_part2": "",
       "lead_ups": [
-        "466",
+        "466a",
+        "466b",
         "503a",
         "554"
       ],
@@ -17017,7 +17060,9 @@ const PLOTTO_DATA = {
         "660a",
         "719a",
         "750",
-        "770"
+        "770a",
+        "770b",
+        "770c"
       ],
       "carry_ons": [
         "540",
@@ -17083,7 +17128,8 @@ const PLOTTO_DATA = {
         "572",
         "734",
         "1368",
-        "548"
+        "548a",
+        "548b"
       ],
       "carry_ons": [
         "913",
@@ -17550,7 +17596,8 @@ const PLOTTO_DATA = {
         "577"
       ],
       "carry_ons": [
-        "922",
+        "922a",
+        "922b",
         "984"
       ],
       "group": "Married Life",
@@ -18101,7 +18148,8 @@ const PLOTTO_DATA = {
         "1013"
       ],
       "carry_ons": [
-        "997",
+        "997a",
+        "997b",
         "1007",
         "1160",
         "1168"
@@ -18142,7 +18190,8 @@ const PLOTTO_DATA = {
         "1248"
       ],
       "carry_ons": [
-        "1220",
+        "1220a",
+        "1220b",
         "1228",
         "1325"
       ],
@@ -18526,7 +18575,8 @@ const PLOTTO_DATA = {
       "text": "A mistakenly supposes his son, SN, to have perished in a tragic accident",
       "text_part2": "",
       "lead_ups": [
-        "611",
+        "611a",
+        "611b",
         "928b"
       ],
       "carry_ons": [
@@ -18904,7 +18954,8 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "781",
-        "880",
+        "880a",
+        "880b",
         "918a",
         "918b"
       ],
@@ -19026,8 +19077,7 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "737b",
-        "737c",
-        "737b"
+        "737c"
       ],
       "carry_ons": [
         "648",
@@ -19111,7 +19161,8 @@ const PLOTTO_DATA = {
         "628",
         "770b",
         "770c",
-        "977"
+        "977a",
+        "977b"
       ],
       "carry_ons": [
         "746",
@@ -19587,7 +19638,8 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "410",
         "447",
-        "557",
+        "557a",
+        "557b",
         "597",
         "667"
       ],
@@ -19901,7 +19953,6 @@ const PLOTTO_DATA = {
       "carry_ons": [
         "244",
         "728",
-        "728",
         "901"
       ],
       "group": "Enterprise",
@@ -20121,7 +20172,6 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "713",
-        "728",
         "728",
         "1419a"
       ],
@@ -21069,8 +21119,7 @@ const PLOTTO_DATA = {
         "425",
         "813",
         "821",
-        "800",
-        "821"
+        "800"
       ],
       "carry_ons": [
         "790b",
@@ -21354,7 +21403,8 @@ const PLOTTO_DATA = {
       "carry_ons": [
         "879",
         "188b",
-        "880"
+        "880a",
+        "880b"
       ],
       "group": "Enterprise",
       "subgroup": "Misfortune",
@@ -21396,7 +21446,6 @@ const PLOTTO_DATA = {
       "carry_ons": [
         "221a",
         "264",
-        "221a",
         "738",
         "746",
         "872",
@@ -22405,8 +22454,7 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "668",
         "33",
-        "670",
-        "33"
+        "670"
       ],
       "carry_ons": [
         "420",
@@ -22824,9 +22872,7 @@ const PLOTTO_DATA = {
         "669",
         "738",
         "741",
-        "738",
-        "324",
-        "738"
+        "324"
       ],
       "group": "Enterprise",
       "subgroup": "Mistaken Judgment",
@@ -22886,7 +22932,8 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "792a",
-        "1166"
+        "1166a",
+        "1166b"
       ],
       "group": "Enterprise",
       "subgroup": "Mistaken Judgment",
@@ -22993,7 +23040,9 @@ const PLOTTO_DATA = {
         "804",
         "778",
         "1214",
-        "1227"
+        "1227a",
+        "1227b",
+        "1227c"
       ],
       "carry_ons": [
         "21",
@@ -23182,7 +23231,9 @@ const PLOTTO_DATA = {
         "866",
         "998",
         "1161",
-        "1163"
+        "1163a",
+        "1163b",
+        "1163c"
       ],
       "group": "Enterprise",
       "subgroup": "Helpfulness",
@@ -23647,7 +23698,6 @@ const PLOTTO_DATA = {
         "753",
         "601",
         "631",
-        "601",
         "654",
         "628",
         "730"
@@ -23842,8 +23892,7 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "313",
         "705",
-        "720",
-        "705"
+        "720"
       ],
       "carry_ons": [
         "868",
@@ -24178,7 +24227,8 @@ const PLOTTO_DATA = {
         "1418b"
       ],
       "carry_ons": [
-        "1342",
+        "1342a",
+        "1342b",
         "1082b",
         "1418b",
         "1374",
@@ -24200,8 +24250,7 @@ const PLOTTO_DATA = {
         "1346",
         "596",
         "1303",
-        "1290a",
-        "596"
+        "1290a"
       ],
       "carry_ons": [
         "884a",
@@ -24592,7 +24641,10 @@ const PLOTTO_DATA = {
         "669",
         "784",
         "817",
-        "818"
+        "818a",
+        "818b",
+        "818c",
+        "818d"
       ],
       "carry_ons": [],
       "group": "Enterprise",
@@ -24713,7 +24765,9 @@ const PLOTTO_DATA = {
         "662",
         "664",
         "719a",
-        "179"
+        "179a",
+        "179b",
+        "179c"
       ],
       "carry_ons": [
         "367b",
@@ -24796,7 +24850,6 @@ const PLOTTO_DATA = {
         "687"
       ],
       "carry_ons": [
-        "714",
         "714",
         "197"
       ],
@@ -24913,7 +24966,8 @@ const PLOTTO_DATA = {
         "928b"
       ],
       "carry_ons": [
-        "928",
+        "928a",
+        "928b",
         "499a",
         "790b"
       ],
@@ -25107,7 +25161,6 @@ const PLOTTO_DATA = {
         "1132",
         "1291b",
         "1195",
-        "1291b",
         "1345"
       ],
       "group": "Enterprise",
@@ -25125,9 +25178,7 @@ const PLOTTO_DATA = {
         "1418a",
         "1427a",
         "1436",
-        "1427a",
         "1441a",
-        "1427a",
         "1426b"
       ],
       "carry_ons": [
@@ -25430,7 +25481,8 @@ const PLOTTO_DATA = {
         "991",
         "1079",
         "1124",
-        "1148",
+        "1148a",
+        "1148b",
         "1150"
       ],
       "carry_ons": [
@@ -25456,8 +25508,7 @@ const PLOTTO_DATA = {
       "carry_ons": [
         "1143b",
         "1386b",
-        "1408",
-        "1386b"
+        "1408"
       ],
       "group": "Enterprise",
       "subgroup": "Idealism",
@@ -25612,7 +25663,6 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "698",
         "914",
-        "914",
         "918a"
       ],
       "carry_ons": [
@@ -25726,7 +25776,6 @@ const PLOTTO_DATA = {
       "carry_ons": [
         "237",
         "635",
-        "635",
         "708",
         "864",
         "1199",
@@ -25829,7 +25878,8 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "940",
         "949a",
-        "960",
+        "960a",
+        "960b",
         "1082a"
       ],
       "carry_ons": [
@@ -26451,7 +26501,9 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "121",
         "244",
-        "179",
+        "179a",
+        "179b",
+        "179c",
         "162b",
         "665"
       ],
@@ -27105,9 +27157,7 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "922b",
         "820",
-        "922b",
         "859",
-        "922b",
         "824"
       ],
       "carry_ons": [
@@ -27151,7 +27201,6 @@ const PLOTTO_DATA = {
         "921"
       ],
       "carry_ons": [
-        "31",
         "31",
         "763",
         "563c",
@@ -27397,7 +27446,6 @@ const PLOTTO_DATA = {
         "1001b",
         "1019",
         "1044a",
-        "1001b",
         "1041"
       ],
       "carry_ons": [],
@@ -27420,7 +27468,8 @@ const PLOTTO_DATA = {
       "carry_ons": [
         "608",
         "1438b",
-        "793"
+        "793a",
+        "793b"
       ],
       "group": "Enterprise",
       "subgroup": "Obligation",
@@ -27548,7 +27597,6 @@ const PLOTTO_DATA = {
         "714",
         "197",
         "957a",
-        "1433b",
         "1082b",
         "24a",
         "181c",
@@ -27589,8 +27637,7 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "601",
         "705",
-        "606",
-        "705"
+        "606"
       ],
       "carry_ons": [
         "88",
@@ -27718,8 +27765,7 @@ const PLOTTO_DATA = {
         "1277a",
         "1232",
         "998",
-        "923",
-        "1232"
+        "923"
       ],
       "carry_ons": [],
       "group": "Enterprise",
@@ -27952,8 +27998,7 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "775",
-        "14212c",
-        "775"
+        "14212c"
       ],
       "carry_ons": [
         "610",
@@ -28110,7 +28155,6 @@ const PLOTTO_DATA = {
         "1174",
         "1175a",
         "1175b",
-        "1174",
         "1222a",
         "1282"
       ],
@@ -28131,8 +28175,7 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "817",
         "1011",
-        "1013",
-        "1011"
+        "1013"
       ],
       "carry_ons": [],
       "group": "Enterprise",
@@ -28250,8 +28293,7 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "769",
         "836",
-        "265b",
-        "836"
+        "265b"
       ],
       "carry_ons": [
         "603a",
@@ -28294,8 +28336,7 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "136",
-        "280a",
-        "136"
+        "280a"
       ],
       "group": "Enterprise",
       "subgroup": "Obligation",
@@ -28735,9 +28776,6 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "1255b",
-        "1255b",
-        "1040",
-        "1255b",
         "1040"
       ],
       "group": "Enterprise",
@@ -28780,7 +28818,6 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "390",
-        "390",
         "594c"
       ],
       "group": "Enterprise",
@@ -28799,7 +28836,6 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "1444",
         "1364a",
-        "1444",
         "1384"
       ],
       "carry_ons": [
@@ -29048,8 +29084,7 @@ const PLOTTO_DATA = {
       "carry_ons": [
         "928b",
         "1291a",
-        "1461c",
-        "928b"
+        "1461c"
       ],
       "group": "Enterprise",
       "subgroup": "Chance",
@@ -29085,7 +29120,6 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "245",
         "1051",
-        "245",
         "1054",
         "801",
         "828"
@@ -29110,7 +29144,6 @@ const PLOTTO_DATA = {
         "674",
         "953",
         "750",
-        "953",
         "755",
         "1378"
       ],
@@ -29211,7 +29244,8 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "768",
         "1134",
-        "1418"
+        "1418a",
+        "1418b"
       ],
       "carry_ons": [
         "769",
@@ -29341,7 +29375,8 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "866",
-        "1309"
+        "1309a",
+        "1309b"
       ],
       "group": "Enterprise",
       "subgroup": "Personal Limitations",
@@ -29399,7 +29434,8 @@ const PLOTTO_DATA = {
         "378",
         "466a",
         "557b",
-        "842",
+        "842a",
+        "842b",
         "945"
       ],
       "carry_ons": [
@@ -30261,8 +30297,7 @@ const PLOTTO_DATA = {
         "1149",
         "622",
         "674",
-        "821",
-        "1149"
+        "821"
       ],
       "carry_ons": [],
       "group": "Enterprise",
@@ -30326,7 +30361,6 @@ const PLOTTO_DATA = {
       "carry_ons": [
         "1391",
         "1455b",
-        "1391",
         "1461b",
         "1103"
       ],
@@ -30535,7 +30569,6 @@ const PLOTTO_DATA = {
       "carry_ons": [
         "1353",
         "1433b",
-        "1353",
         "918b"
       ],
       "group": "Enterprise",
@@ -30654,7 +30687,6 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "73",
-        "422b",
         "422b"
       ],
       "carry_ons": [
@@ -30682,7 +30714,6 @@ const PLOTTO_DATA = {
         "761a",
         "779",
         "1326",
-        "779",
         "364d"
       ],
       "group": "Enterprise",
@@ -31111,8 +31142,7 @@ const PLOTTO_DATA = {
         "601",
         "638",
         "1128a",
-        "1455a",
-        "1128a"
+        "1455a"
       ],
       "carry_ons": [
         "918a",
@@ -31332,7 +31362,6 @@ const PLOTTO_DATA = {
         "1433b",
         "1330",
         "1336",
-        "1433b",
         "1363"
       ],
       "group": "Enterprise",
@@ -31538,7 +31567,6 @@ const PLOTTO_DATA = {
       "carry_ons": [
         "801",
         "1192",
-        "1192",
         "224"
       ],
       "group": "Enterprise",
@@ -31581,8 +31609,7 @@ const PLOTTO_DATA = {
         "724",
         "816a",
         "707",
-        "787",
-        "816a"
+        "787"
       ],
       "carry_ons": [
         "711a",
@@ -31852,7 +31879,9 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "635",
-        "1291"
+        "1291a",
+        "1291b",
+        "1291c"
       ],
       "group": "Enterprise",
       "subgroup": "Simulation",
@@ -32128,7 +32157,6 @@ const PLOTTO_DATA = {
       "carry_ons": [
         "31",
         "1461a",
-        "1461a",
         "1461c"
       ],
       "group": "Enterprise",
@@ -32321,7 +32349,6 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "1076",
         "70",
-        "1459",
         "1459"
       ],
       "carry_ons": [
@@ -33864,7 +33891,8 @@ const PLOTTO_DATA = {
         "1265a"
       ],
       "carry_ons": [
-        "1255",
+        "1255a",
+        "1255b",
         "1261",
         "1272"
       ],
@@ -34122,7 +34150,6 @@ const PLOTTO_DATA = {
         "1168",
         "1277b",
         "1288",
-        "1168",
         "1265a",
         "1272",
         "1275"
@@ -34180,7 +34207,6 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "98",
         "554",
-        "1311",
         "1311",
         "1325"
       ],
@@ -34699,7 +34725,8 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "983",
-        "997",
+        "997a",
+        "997b",
         "1011"
       ],
       "carry_ons": [
@@ -34839,7 +34866,6 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "830",
-        "1199",
         "1199",
         "1432"
       ],
@@ -35122,8 +35148,7 @@ const PLOTTO_DATA = {
       "carry_ons": [
         "1308",
         "1309a",
-        "1293c",
-        "1309a"
+        "1293c"
       ],
       "group": "Enterprise",
       "subgroup": "Transgression",
@@ -35263,7 +35288,9 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "1277a",
         "1282",
-        "1285",
+        "1285a",
+        "1285b",
+        "1285c",
         "1289b"
       ],
       "carry_ons": [
@@ -35561,7 +35588,8 @@ const PLOTTO_DATA = {
         "1216",
         "1260a",
         "1264",
-        "1265",
+        "1265a",
+        "1265b",
         "1269",
         "1288"
       ],
@@ -35668,7 +35696,8 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "780",
-        "1319"
+        "1319a",
+        "1319b"
       ],
       "group": "Enterprise",
       "subgroup": "Revenge",
@@ -35725,8 +35754,7 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "887b",
-        "300",
-        "887b"
+        "300"
       ],
       "carry_ons": [
         "653",
@@ -36307,7 +36335,8 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "1357",
         "1374",
-        "1389"
+        "1389a",
+        "1389b"
       ],
       "carry_ons": [
         "265a",
@@ -36506,8 +36535,7 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "1266",
-        "1267a",
-        "1266"
+        "1267a"
       ],
       "group": "Enterprise",
       "subgroup": "Mystery",
@@ -36743,7 +36771,8 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "586",
         "600",
-        "1342"
+        "1342a",
+        "1342b"
       ],
       "carry_ons": [
         "1354a",
@@ -36910,7 +36939,8 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "1374",
-        "1377"
+        "1377a",
+        "1377b"
       ],
       "group": "Enterprise",
       "subgroup": "Mystery",
@@ -37077,7 +37107,7 @@ const PLOTTO_DATA = {
         "1222a",
         "1413a",
         "1456a",
-        "1413"
+        "1413b"
       ],
       "group": "Enterprise",
       "subgroup": "Mystery",
@@ -37118,7 +37148,8 @@ const PLOTTO_DATA = {
       "carry_ons": [
         "919c",
         "1021b",
-        "1016"
+        "1016a",
+        "1016b"
       ],
       "group": "Enterprise",
       "subgroup": "Mystery",
@@ -37243,10 +37274,8 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "1380",
-        "1380",
         "114",
-        "1075a",
-        "1380"
+        "1075a"
       ],
       "carry_ons": [
         "1075b",
@@ -37508,7 +37537,8 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "233",
-        "1389",
+        "1389a",
+        "1389b",
         "1400"
       ],
       "carry_ons": [
@@ -37757,8 +37787,7 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "1427b",
         "1444",
-        "1459",
-        "1444"
+        "1459"
       ],
       "carry_ons": [
         "1411",
@@ -37963,7 +37992,6 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "675",
-        "1080",
         "1080"
       ],
       "carry_ons": [
@@ -38880,7 +38908,9 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "1325",
-        "1290"
+        "1290a",
+        "1290b",
+        "1290c"
       ],
       "group": "Enterprise",
       "subgroup": "Mystery",
@@ -38940,9 +38970,7 @@ const PLOTTO_DATA = {
         "1283",
         "1293b",
         "1384",
-        "1384",
         "1394",
-        "1384",
         "1400"
       ],
       "carry_ons": [],
