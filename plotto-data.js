@@ -3749,7 +3749,7 @@ const PLOTTO_DATA = {
     },
     "86": {
       "id": "86",
-      "text": "For reasons of her own, B, who is single, pretends to be engaged to a made-up person, AX, and has the engagement announcement published in a newspaper",
+      "text": "B, who is single, invents a fiancé, AX, and has the engagement announced in the newspaper",
       "text_part2": "",
       "lead_ups": [
         "32",
@@ -6497,7 +6497,7 @@ const PLOTTO_DATA = {
     },
     "188a": {
       "id": "188a",
-      "text": "For reasons of her own, B agrees to marry A only if she loses to him in a contest of skill, though she's fully capable of beating him if she wants to",
+      "text": "B tells A she'll marry him only if he beats her in a contest of skill, though she could easily beat him if she wanted to",
       "text_part2": "",
       "lead_ups": [
         "85a",
@@ -6565,7 +6565,7 @@ const PLOTTO_DATA = {
     },
     "190": {
       "id": "190",
-      "text": "For reasons of her own, B proposes marriage to A, though neither of them is actually in love with the other",
+      "text": "Due to circumstances, B proposes marriage to A, though neither of them is in love with the other",
       "text_part2": "",
       "lead_ups": [
         "641",
@@ -7633,7 +7633,7 @@ const PLOTTO_DATA = {
     },
     "230": {
       "id": "230",
-      "text": "A, for reasons of his own, pretends to fall in love with B, but ends his pretense by really falling in love",
+      "text": "A pretends to be in love with B, but the pretense becomes real when he truly falls for her",
       "text_part2": "",
       "lead_ups": [
         "656",
@@ -13209,7 +13209,7 @@ const PLOTTO_DATA = {
     },
     "434a": {
       "id": "434a",
-      "text": "A's wife, B, seems to have an 'affair' with another man, A-3. A is manoeuvered by A-3 into gambling with money not his own, and losing it",
+      "text": "A's wife, B, seems to have an 'affair' with another man, A-3. A is maneuvered by A-3 into gambling with money not his own, and losing it",
       "text_part2": "",
       "lead_ups": [
         "553",
@@ -13231,7 +13231,7 @@ const PLOTTO_DATA = {
     },
     "434b": {
       "id": "434b",
-      "text": "A is craftily manoeuvered into misfortune by A-3. A, in the power of A-3, is compelled to divorce his wife, B",
+      "text": "A is craftily maneuvered into misfortune by A-3. A, in the power of A-3, is compelled to divorce his wife, B",
       "text_part2": "",
       "lead_ups": [
         "433b",
@@ -14373,7 +14373,7 @@ const PLOTTO_DATA = {
     },
     "479": {
       "id": "479",
-      "text": "B suffers betrayal at the hands of A, her husband by a secret marriage. B is accidentally killed by a series of manoeuvers set in motion by her husband, A",
+      "text": "B suffers betrayal at the hands of A, her husband by a secret marriage. B is accidentally killed by a series of maneuvers set in motion by her husband, A",
       "text_part2": "",
       "lead_ups": [
         "382",
@@ -16037,7 +16037,7 @@ const PLOTTO_DATA = {
     },
     "538": {
       "id": "538",
-      "text": "A, husband of B, enroute to his home in the country, is caught in a storm and is out all night. A, absent from home all night, finds on reaching home in the morning, that his wife, B, is missing. A mistakenly supposes that his wife, B, has eloped with A-3",
+      "text": "A, husband of B, en route to his home in the country, is caught in a storm and is out all night. A, absent from home all night, finds on reaching home in the morning, that his wife, B, is missing. A mistakenly supposes that his wife, B, has eloped with A-3",
       "text_part2": "",
       "lead_ups": [
         "438",
@@ -18901,7 +18901,7 @@ const PLOTTO_DATA = {
     },
     "637": {
       "id": "637",
-      "text": "A audacously robs an ancient temple of its treasure. He's caught red-handed and turned over to the law for punishment",
+      "text": "A audaciously robs an ancient temple of its treasure. He's caught red-handed and turned over to the law for punishment",
       "text_part2": "",
       "lead_ups": [
         "778",
@@ -21432,7 +21432,7 @@ const PLOTTO_DATA = {
     },
     "740": {
       "id": "740",
-      "text": "B is a strange, wild creature, marked at birth by an unfortunate experience of her mother, M-B's. B is shunned and ostracised because of a misfortune for which she is not responsible",
+      "text": "B is a strange, wild creature, marked at birth by an unfortunate experience of her mother, M-B's. B is shunned and ostracized because of a misfortune for which she is not responsible",
       "text_part2": "",
       "lead_ups": [
         "15a",
@@ -22702,7 +22702,7 @@ const PLOTTO_DATA = {
     },
     "795": {
       "id": "795",
-      "text": "Through deception, A is tricked into believing he’s achieved his greatest ambition.",
+      "text": "Through deception, A is tricked into believing he's achieved his greatest ambition.",
       "text_part2": "",
       "lead_ups": [
         "110-3",
@@ -22744,7 +22744,7 @@ const PLOTTO_DATA = {
     },
     "797": {
       "id": "797",
-      "text": "A, a fugitive who vanished for years, returns home incognito to find his daughter, D-A, still treasuring his memory as a goos man.",
+      "text": "A, a fugitive who vanished for years, returns home incognito to find his daughter, D-A, still treasuring his memory as a good man.",
       "text_part2": "",
       "lead_ups": [
         "930",
@@ -22784,7 +22784,7 @@ const PLOTTO_DATA = {
     },
     "799": {
       "id": "799",
-      "text": "A forces his way into B’s room. She’s unmarried. To protect herself, she calls the police, A-6.",
+      "text": "A forces his way into B's room. She's unmarried. To protect herself, she calls the police, A-6.",
       "text_part2": "",
       "lead_ups": [
         "24b",
@@ -23100,7 +23100,7 @@ const PLOTTO_DATA = {
     },
     "810": {
       "id": "810",
-      "text": "A is old, feels washed-up, and thinks he’s a failure. His son SN wins a grueling college contest and tells A it was the thought of his unbeaten father that drove him. A finds new purpose in his work because his son believes in him.",
+      "text": "A is old, feels washed-up, and thinks he's a failure. His son SN wins a grueling college contest and tells A it was the thought of his unbeaten father that drove him. A finds new purpose in his work because his son believes in him.",
       "text_part2": "",
       "lead_ups": [
         "461",
@@ -23121,7 +23121,7 @@ const PLOTTO_DATA = {
     },
     "811": {
       "id": "811",
-      "text": "A is a miser. Facing death, he’s lured into charity. When he recovers, he regrets his generosity — until he realizes people love him for it. Charmed by his new popularity, he keeps giving. The miser undergoes a total character transformation.",
+      "text": "A is a miser. Facing death, he's lured into charity. When he recovers, he regrets his generosity — until he realizes people love him for it. Charmed by his new popularity, he keeps giving. The miser undergoes a total character transformation.",
       "text_part2": "",
       "lead_ups": [
         "751-1",
@@ -23405,7 +23405,7 @@ const PLOTTO_DATA = {
     },
     "819": {
       "id": "819",
-      "text": "A is a burglar. He wants to help B, an old friend. He breaks into a building to rob it, but finds B’s husband A-5 dead at his desk — suicide, after embezzling, with a confession note. To spare B the shame, A destroys the note, cracks the safe himself, and takes the fall for the robbery.",
+      "text": "A is a burglar. He wants to help B, an old friend. He breaks into a building to rob it, but finds B's husband A-5 dead at his desk — suicide, after embezzling, with a confession note. To spare B the shame, A destroys the note, cracks the safe himself, and takes the fall for the robbery.",
       "text_part2": "",
       "lead_ups": [
         "646",
@@ -23493,7 +23493,7 @@ const PLOTTO_DATA = {
     },
     "823": {
       "id": "823",
-      "text": "A is a ne’er-do-well. His friend A-2 made something of himself. When A-2 is unjustly condemned to die, A swaps places with him in the cell and dies in his stead.",
+      "text": "A is a ne'er-do-well. His friend A-2 made something of himself. When A-2 is unjustly condemned to die, A swaps places with him in the cell and dies in his stead.",
       "text_part2": "",
       "lead_ups": [
         "918a",
@@ -23644,7 +23644,7 @@ const PLOTTO_DATA = {
     },
     "830": {
       "id": "830",
-      "text": "A’s friend A-2 is being swindled by A-5, a fake spiritualist. A exposes A-5 and threatens him with arrest until he returns every dollar.",
+      "text": "A's friend A-2 is being swindled by A-5, a fake spiritualist. A exposes A-5 and threatens him with arrest until he returns every dollar.",
       "text_part2": "",
       "lead_ups": [
         "474",
@@ -23939,7 +23939,7 @@ const PLOTTO_DATA = {
     },
     "843": {
       "id": "843",
-      "text": "B is certain her friend B-2 is making a terrible mistake. B-2 won’t listen, so B decides to fix it herself — in secret.",
+      "text": "B is certain her friend B-2 is making a terrible mistake. B-2 won't listen, so B decides to fix it herself — in secret.",
       "text_part2": "",
       "lead_ups": [
         "59",
@@ -24169,7 +24169,7 @@ const PLOTTO_DATA = {
     },
     "851": {
       "id": "851",
-      "text": "A saves B from danger — a wild animal, a burning ship, drowning, a train wreck, a car crash, or a plane on a runway — but only by taking the danger on himself. A can’t escape the peril he took for B.",
+      "text": "A saves B from danger — a wild animal, a burning ship, drowning, a train wreck, a car crash, or a plane on a runway — but only by taking the danger on himself. A can't escape the peril he took for B.",
       "text_part2": "",
       "lead_ups": [
         "87",
@@ -24389,7 +24389,7 @@ const PLOTTO_DATA = {
     },
     "861": {
       "id": "861",
-      "text": "A comes from a world far removed from B’s. He rescues her from an accident — and a moment of poor judgment drags him into an ugly mess.",
+      "text": "A comes from a world far removed from B's. He rescues her from an accident — and a moment of poor judgment drags him into an ugly mess.",
       "text_part2": "",
       "lead_ups": [
         "718a",
@@ -24570,7 +24570,7 @@ const PLOTTO_DATA = {
     },
     "868": {
       "id": "868",
-      "text": "A destroys his friend A-2’s suicide note. He makes it look like A-2 died of a contagious disease instead.",
+      "text": "A destroys his friend A-2's suicide note. He makes it look like A-2 died of a contagious disease instead.",
       "text_part2": "",
       "lead_ups": [
         "601",
@@ -24821,7 +24821,7 @@ const PLOTTO_DATA = {
     },
     "877": {
       "id": "877",
-      "text": "A is a sheriff. He’s ordered to hang his friend A-2. A believes A-2 is innocent, so he stalls the execution — praying for a miracle.",
+      "text": "A is a sheriff. He's ordered to hang his friend A-2. A believes A-2 is innocent, so he stalls the execution — praying for a miracle.",
       "text_part2": "",
       "lead_ups": [
         "895",
@@ -24956,7 +24956,7 @@ const PLOTTO_DATA = {
     },
     "881": {
       "id": "881",
-      "text": "A gives up happiness because he thinks he owes his son, SN, a debt. SN learns a hidden truth about A’s past and convinces him to fix his mistake — and reclaim his life.",
+      "text": "A gives up happiness because he thinks he owes his son, SN, a debt. SN learns a hidden truth about A's past and convinces him to fix his mistake — and reclaim his life.",
       "text_part2": "",
       "lead_ups": [
         "813",
@@ -24977,7 +24977,7 @@ const PLOTTO_DATA = {
     },
     "882": {
       "id": "882",
-      "text": "A’s charity is about to collapse. A is a reformed gambler. To save it, he goes back to rigged card games.",
+      "text": "A's charity is about to collapse. A is a reformed gambler. To save it, he goes back to rigged card games.",
       "text_part2": "",
       "lead_ups": [
         "946",
@@ -25169,7 +25169,7 @@ const PLOTTO_DATA = {
     },
     "888": {
       "id": "888",
-      "text": "A endures a bizarre ordeal among people gripped by hypnotic delusion. He finds a dead victim’s notebook — A-8 — that explains the secret. Using it, A breaks the delusion and saves the others.",
+      "text": "A endures a bizarre ordeal among people gripped by hypnotic delusion. He finds a dead victim's notebook — A-8 — that explains the secret. Using it, A breaks the delusion and saves the others.",
       "text_part2": "",
       "lead_ups": [
         "1418a",
@@ -25386,7 +25386,7 @@ const PLOTTO_DATA = {
     },
     "898": {
       "id": "898",
-      "text": "A lives for himself — ‘Number One’ always comes first. He’s selfish, miserly, and realizes it’s why he’ll never be happy.",
+      "text": "A lives for himself — 'Number One' always comes first. He's selfish, miserly, and realizes it's why he'll never be happy.",
       "text_part2": "",
       "lead_ups": [
         "106",
@@ -25429,7 +25429,7 @@ const PLOTTO_DATA = {
     },
     "900": {
       "id": "900",
-      "text": "A’s imagination creates disasters that don’t exist. Running from them, he causes real ones. Even when he gets everything he wanted, he’s still empty — the problem was in him all along.",
+      "text": "A's imagination creates disasters that don't exist. Running from them, he causes real ones. Even when he gets everything he wanted, he's still empty — the problem was in him all along.",
       "text_part2": "",
       "lead_ups": [
         "1330",
@@ -25535,7 +25535,7 @@ const PLOTTO_DATA = {
     },
     "905": {
       "id": "905",
-      "text": "A’s pride won’t let him stop the family charity, even though he’s broke. He lies, sacrifices, and schemes just to keep up the illusion.",
+      "text": "A's pride won't let him stop the family charity, even though he's broke. He lies, sacrifices, and schemes just to keep up the illusion.",
       "text_part2": "",
       "lead_ups": [
         "656",
@@ -25554,7 +25554,7 @@ const PLOTTO_DATA = {
     },
     "906": {
       "id": "906",
-      "text": "A learns his friend A-2 embezzled funds. A-2 has a family and responsibilities; A doesn’t. So A runs, taking the blame to protect him.",
+      "text": "A learns his friend A-2 embezzled funds. A-2 has a family and responsibilities; A doesn't. So A runs, taking the blame to protect him.",
       "text_part2": "",
       "lead_ups": [
         "157",
@@ -25636,7 +25636,7 @@ const PLOTTO_DATA = {
     },
     "910": {
       "id": "910",
-      "text": "A just wants to be his daughter D-A’s friend — to make her happy. But he’s old-fashioned. She’s modern. They can’t connect.",
+      "text": "A just wants to be his daughter D-A's friend — to make her happy. But he's old-fashioned. She's modern. They can't connect.",
       "text_part2": "",
       "lead_ups": [
         "736",
@@ -25932,7 +25932,7 @@ const PLOTTO_DATA = {
     },
     "920": {
       "id": "920",
-      "text": "A is humble, living by menial work. He loses a piece of art he made — unsigned. Experts find it, call it a masterpiece, and beg the anonymous genius to come forward for fame and fortune. A’s ideal is ‘art for art’s sake.’ He stays silent.",
+      "text": "A is humble, living by menial work. He loses a piece of art he made — unsigned. Experts find it, call it a masterpiece, and beg the anonymous genius to come forward for fame and fortune. A's ideal is 'art for art's sake.' He stays silent.",
       "text_part2": "",
       "lead_ups": [
         "718a",
@@ -26319,7 +26319,7 @@ const PLOTTO_DATA = {
     },
     "937": {
       "id": "937",
-      "text": "A believes he’s morally superior. Stranded in a brutal, isolated place, that belief crumbles. Weakness creeps in. Every day tests his ideals.",
+      "text": "A believes he's morally superior. Stranded in a brutal, isolated place, that belief crumbles. Weakness creeps in. Every day tests his ideals.",
       "text_part2": "",
       "lead_ups": [
         "687",
@@ -26379,7 +26379,7 @@ const PLOTTO_DATA = {
     },
     "940": {
       "id": "940",
-      "text": "A is rich and powerful, but he feels his money hides who he really is. To prove himself, he enlists as a private — though he could’ve been an officer.",
+      "text": "A is rich and powerful, but he feels his money hides who he really is. To prove himself, he enlists as a private — though he could've been an officer.",
       "text_part2": "",
       "lead_ups": [
         "939",
@@ -26472,7 +26472,7 @@ const PLOTTO_DATA = {
     },
     "944": {
       "id": "944",
-      "text": "A is ‘old school’ — a gentleman. He endures disaster after disaster with quiet dignity. The world calls him a poor failure. He calls his suffering a blessing, and never abandons his ideals.",
+      "text": "A is 'old school' — a gentleman. He endures disaster after disaster with quiet dignity. The world calls him a poor failure. He calls his suffering a blessing, and never abandons his ideals.",
       "text_part2": "",
       "lead_ups": [
         "171",
@@ -26682,7 +26682,7 @@ const PLOTTO_DATA = {
     },
     "953": {
       "id": "953",
-      "text": "A, for reasons of his own, craves peace and quiet. A, desiring peace and quiet, finds his ideal retreat in a vacant house, and there he secretly takes up his quarters",
+      "text": "A, longing for peace and quiet, finds the ideal retreat in a vacant house and secretly moves in",
       "text_part2": "",
       "lead_ups": [
         "74a",
@@ -27417,7 +27417,7 @@ const PLOTTO_DATA = {
     },
     "983": {
       "id": "983",
-      "text": "A, in order to get A-8 into his power, craftily manoeuvers him heavily into debt. A hopes to secure A-8's help in an undertaking by offering to free him from debt",
+      "text": "A, in order to get A-8 into his power, craftily maneuvers him heavily into debt. A hopes to secure A-8's help in an undertaking by offering to free him from debt",
       "text_part2": "",
       "lead_ups": [
         "433b",
@@ -27669,7 +27669,7 @@ const PLOTTO_DATA = {
     },
     "995": {
       "id": "995",
-      "text": "B spends years on a lonely mission: to clear her father F-B’s name of dishonor.",
+      "text": "B spends years on a lonely mission: to clear her father F-B's name of dishonor.",
       "text_part2": "",
       "lead_ups": [
         "747",
@@ -27793,7 +27793,7 @@ const PLOTTO_DATA = {
     },
     "1000": {
       "id": "1000",
-      "text": "A’s family pride is their land — kept intact for generations. Broke and desperate, he sells it.",
+      "text": "A's family pride is their land — kept intact for generations. Broke and desperate, he sells it.",
       "text_part2": "",
       "lead_ups": [
         "905",
@@ -27870,7 +27870,7 @@ const PLOTTO_DATA = {
     },
     "1003": {
       "id": "1003",
-      "text": "A is forced to commit a crime. He’s not a criminal — and he can’t do it.",
+      "text": "A is forced to commit a crime. He's not a criminal — and he can't do it.",
       "text_part2": "",
       "lead_ups": [
         "818a",
@@ -27970,7 +27970,7 @@ const PLOTTO_DATA = {
     },
     "1007": {
       "id": "1007",
-      "text": "A’s duty is unbearable: he must kill his friend A-2. A-2 is terminal, in agony, and begging for it. A-2 is also B’s brother — and B means everything to A.",
+      "text": "A's duty is unbearable: he must kill his friend A-2. A-2 is terminal, in agony, and begging for it. A-2 is also B's brother — and B means everything to A.",
       "text_part2": "",
       "lead_ups": [
         "132",
@@ -28200,7 +28200,7 @@ const PLOTTO_DATA = {
     },
     "1017": {
       "id": "1017",
-      "text": "A is a lawman. A-5 is his prisoner. They’re lost in the desert with one canteen. A is old; A-5 is young, and his crime has extenuating circumstances. They draw lots for the water. A cheats so A-5 wins. A-5 takes it and leaves A to die.",
+      "text": "A is a lawman. A-5 is his prisoner. They're lost in the desert with one canteen. A is old; A-5 is young, and his crime has extenuating circumstances. They draw lots for the water. A cheats so A-5 wins. A-5 takes it and leaves A to die.",
       "text_part2": "",
       "lead_ups": [
         "712",
@@ -28325,7 +28325,7 @@ const PLOTTO_DATA = {
     },
     "1022": {
       "id": "1022",
-      "text": "A’s enemy, A-3, saves his life. The price: A’s life now belongs to A-3, to claim whenever he wants.",
+      "text": "A's enemy, A-3, saves his life. The price: A's life now belongs to A-3, to claim whenever he wants.",
       "text_part2": "",
       "lead_ups": [
         "136",
@@ -28366,7 +28366,7 @@ const PLOTTO_DATA = {
     },
     "1024": {
       "id": "1024",
-      "text": "A was young and rich. He burned through it living wild. Now he’s broke. Clawing his way back to ‘Easy Street’ won’t be easy.",
+      "text": "A was young and rich. He burned through it living wild. Now he's broke. Clawing his way back to 'Easy Street' won't be easy.",
       "text_part2": "",
       "lead_ups": [
         "718b",
@@ -28494,7 +28494,7 @@ const PLOTTO_DATA = {
     },
     "1030": {
       "id": "1030",
-      "text": "A is innocent, but the police have him on a false charge. He needs to be free now for something urgent — he can’t wait for a trial.",
+      "text": "A is innocent, but the police have him on a false charge. He needs to be free now for something urgent — he can't wait for a trial.",
       "text_part2": "",
       "lead_ups": [
         "608",
@@ -30478,7 +30478,7 @@ const PLOTTO_DATA = {
     },
     "1116": {
       "id": "1116",
-      "text": "A is hastening across the ocean on a fast steamer in order to carry out an important venture. A, engaged in an important venture, is delayed in midocean by an accident to his steamer; the vessel's wireless is out of commission and A faces failure in a pet undertaking",
+      "text": "A is hastening across the ocean on a fast steamer in order to carry out an important venture. A, engaged in an important venture, is delayed in mid-ocean by an accident to his steamer; the vessel's wireless is out of commission and A faces failure in a pet undertaking",
       "text_part2": "",
       "lead_ups": [
         "97",
@@ -34064,7 +34064,7 @@ const PLOTTO_DATA = {
     },
     "1260b": {
       "id": "1260b",
-      "text": "A, rich and unscrupulous, craftily manoeuvers A-8 into debt. A, manoeuvering A-8 into debt, offers to cancel the debt if A-8 will agree to a certain proposition",
+      "text": "A, rich and unscrupulous, craftily maneuvers A-8 into debt. A, maneuvering A-8 into debt, offers to cancel the debt if A-8 will agree to a certain proposition",
       "text_part2": "",
       "lead_ups": [
         "380",
