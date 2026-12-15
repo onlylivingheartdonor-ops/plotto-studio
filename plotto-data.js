@@ -9826,7 +9826,6 @@ const PLOTTO_DATA = {
         "1062"
       ],
       "carry_ons": [
-        "311",
         "114",
         "125a"
       ],
@@ -12167,7 +12166,6 @@ const PLOTTO_DATA = {
         "408",
         "462",
         "443",
-        "394",
         "417",
         "478"
       ],
@@ -19321,8 +19319,7 @@ const PLOTTO_DATA = {
         "619",
         "681a",
         "724",
-        "763",
-        "655"
+        "763"
       ],
       "group": "Enterprise",
       "subgroup": "Misfortune",
@@ -19682,7 +19679,6 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "672",
-        "671",
         "764",
         "807",
         "841"
@@ -27312,7 +27308,7 @@ const PLOTTO_DATA = {
     },
     "979": {
       "id": "979",
-      "text": "A has innocently caused a number of people to invest money in a worthless venture. A, having innocently caused a number of people to lose money in a venture, feels that he cannot rest content until, by his own efforts, he recovers the money for the losers and restores it",
+      "text": "A unknowingly leads a number of people into a bad investment, and feels responsible for their losses. He won't rest until he has paid them back through his own work",
       "text_part2": "",
       "lead_ups": [
         "747",
@@ -27333,7 +27329,7 @@ const PLOTTO_DATA = {
     },
     "980": {
       "id": "980",
-      "text": "A, by undertaking an obligation finds himself threatened by misfortune. A, by concealment and stratagem, transfers a dangerous obligation to A-8, a stranger",
+      "text": "A finds that an obligation he took on has become a threat to him. By deceiving A-8, a stranger, he passes it along",
       "text_part2": "",
       "lead_ups": [
         "1382a",
@@ -27355,7 +27351,7 @@ const PLOTTO_DATA = {
     },
     "981": {
       "id": "981",
-      "text": "A, in return for a service A-2 has rendered him, agrees to grant any favor A-2 may ask that is within his power",
+      "text": "A owes A-2 for a service, and promises to do whatever A-2 asks in return, if he can",
       "text_part2": "",
       "lead_ups": [
         "830",
@@ -27375,7 +27371,7 @@ const PLOTTO_DATA = {
     },
     "982a": {
       "id": "982a",
-      "text": "A agrees to take in hand and control an incorrigible youth, NW, who has proved too hard a problem for his uncle and guardian, A's friend, A-2",
+      "text": "A agrees to take charge of NW, a youth so unmanageable that his uncle and guardian, A's friend A-2, has given up on him",
       "text_part2": "",
       "lead_ups": [
         "611a",
@@ -27396,7 +27392,7 @@ const PLOTTO_DATA = {
     },
     "982b": {
       "id": "982b",
-      "text": "A, a bachelor, undertakes to care for CH, the child of his married sister, SR-A, while SR-A is away on a vacation",
+      "text": "While his sister, SR-A, is away on vacation, A, a bachelor, babysits her child, CH",
       "text_part2": "",
       "lead_ups": [
         "193",
@@ -27417,7 +27413,7 @@ const PLOTTO_DATA = {
     },
     "983": {
       "id": "983",
-      "text": "A, in order to get A-8 into his power, craftily maneuvers him heavily into debt. A hopes to secure A-8's help in an undertaking by offering to free him from debt",
+      "text": "A craftily maneuvers A-8 deep into debt so he can control him. He then offers to erase the debt in exchange for A-8's help with an undertaking",
       "text_part2": "",
       "lead_ups": [
         "433b",
@@ -27437,7 +27433,7 @@ const PLOTTO_DATA = {
     },
     "984": {
       "id": "984",
-      "text": "A, after B dies, carries out honorably the distasteful obligation to travel",
+      "text": "After B's death, A honors his word and goes abroad, whatever it costs him",
       "text_part2": "",
       "lead_ups": [
         "1001b",
@@ -27455,7 +27451,7 @@ const PLOTTO_DATA = {
     },
     "985": {
       "id": "985",
-      "text": "A is threatened with misfortune because of a mysterious parcel, which he has obligingly taken from A-4, a stranger, and promised to deliver",
+      "text": "A agrees to deliver a mysterious package for a stranger, A-4, and soon finds himself in danger because of it",
       "text_part2": "",
       "lead_ups": [
         "793b",
@@ -27477,7 +27473,7 @@ const PLOTTO_DATA = {
     },
     "986": {
       "id": "986",
-      "text": "A, a detective, returns B, a criminal, to the scene of her crime for trial and punishment. B, a criminal who has undergone a character change and become an honest woman, is given her liberty by the jury before whom she is tried",
+      "text": "A, a detective, brings B, a criminal, back to the scene of her crime to stand trial. B has since reformed, and the jury sets her free",
       "text_part2": "",
       "lead_ups": [
         "16a",
@@ -27520,7 +27516,7 @@ const PLOTTO_DATA = {
     },
     "988": {
       "id": "988",
-      "text": "A's friend, A-2, was the father of B; and when A-2 died, A promised him he would care for B as though she were his own child. A is disloyal to B, his ward",
+      "text": "A promises his dying friend, A-2, that he'll care for A-2's daughter, B, as his own. Instead, A betrays her trust",
       "text_part2": "",
       "lead_ups": [
         "1023",
@@ -27540,7 +27536,7 @@ const PLOTTO_DATA = {
     },
     "989": {
       "id": "989",
-      "text": "A's promise to his mother, M-A, prevents him from undertaking a cherished venture",
+      "text": "A's promise to his mother, M-A, keeps him from pursuing something he deeply wants to do",
       "text_part2": "",
       "lead_ups": [
         "697a",
@@ -27561,7 +27557,7 @@ const PLOTTO_DATA = {
     },
     "990": {
       "id": "990",
-      "text": "A's whole family worked so that he could get a technical education. He feels it's his duty to work at a job he dislikes, in order to repay them for their sacrifice",
+      "text": "A's family made great sacrifices for his education. Out of duty to repay them, he stays in a career he doesn't like",
       "text_part2": "",
       "lead_ups": [
         "258",
@@ -27580,7 +27576,7 @@ const PLOTTO_DATA = {
     },
     "991": {
       "id": "991",
-      "text": "A, unable to pursue a cherished ambition because of family obligations, settles for getting as close to it as he can. He seeks out theoretical, 'armchair' adventure, the thrill of adventure experienced secondhand through travel books",
+      "text": "A's family obligations keep him from the adventures he dreams of, so he becomes an armchair adventurer",
       "text_part2": "",
       "lead_ups": [
         "513",
@@ -27609,7 +27605,7 @@ const PLOTTO_DATA = {
     },
     "992": {
       "id": "992",
-      "text": "B makes a great personal sacrifice to fulfill her duty to live with her father, F-B, and make a home for him",
+      "text": "B sacrifices her own plans to live with her father, F-B, and make a home for him",
       "text_part2": "",
       "lead_ups": [
         "268",
@@ -27629,7 +27625,7 @@ const PLOTTO_DATA = {
     },
     "993": {
       "id": "993",
-      "text": "B's father, F-B, dies heavily involved in debt. B, the only child of her father, F-B, considers herself in honor bound to pay the debts of the deceased F-B, and undertakes a strange venture in order to carry out the obligation",
+      "text": "F-B dies owing a great deal of money, and his only child, B, feels she must repay it. She takes on an unconventional venture to do so",
       "text_part2": "",
       "lead_ups": [
         "601",
@@ -27649,7 +27645,7 @@ const PLOTTO_DATA = {
     },
     "994": {
       "id": "994",
-      "text": "B, a widow, finds her happiness in being independent. B, a widow, is compelled by family obligations to live with a married son, SN",
+      "text": "B, a widow, is happiest living independently, but family obligations force her to move in with her married son, SN",
       "text_part2": "",
       "lead_ups": [
         "574b",
@@ -27669,7 +27665,7 @@ const PLOTTO_DATA = {
     },
     "995": {
       "id": "995",
-      "text": "B spends years on a lonely mission: to clear her father F-B's name of dishonor.",
+      "text": "B devotes years to a lonely effort to restore her father F-B's good name",
       "text_part2": "",
       "lead_ups": [
         "747",
@@ -27690,7 +27686,7 @@ const PLOTTO_DATA = {
     },
     "996": {
       "id": "996",
-      "text": "B's mother, M-B, denies herself the necessities of life in fulfilling her duty to educate B",
+      "text": "B's mother, M-B, sacrifices nearly everything she has to see that B is educated",
       "text_part2": "",
       "lead_ups": [
         "285",
@@ -27711,7 +27707,7 @@ const PLOTTO_DATA = {
     },
     "997a": {
       "id": "997a",
-      "text": "A, on his sacred honor, has promised his friend, A-2, that he will do whatever A-2 shall require of him",
+      "text": "A makes an unconditional promise to his friend A-2: whatever A-2 asks, A will do",
       "text_part2": "",
       "lead_ups": [
         "830",
@@ -27734,7 +27730,7 @@ const PLOTTO_DATA = {
     },
     "997b": {
       "id": "997b",
-      "text": "A has $500,000. A rich relative, U, bequeaths a million dollars to A, provided he shall spend his half-million within a year. A, with a half million dollars must be 'broke' within a year, and he must not give away any money nor spend a cent foolishly",
+      "text": "U, a rich relative, will leave A double his fortune if A can spend all of it within a year, without giving any away or spending a cent foolishly",
       "text_part2": "",
       "lead_ups": [
         "925",
@@ -27761,7 +27757,6 @@ const PLOTTO_DATA = {
         "613",
         "1277a",
         "1232",
-        "998",
         "923"
       ],
       "carry_ons": [],
@@ -27774,7 +27769,7 @@ const PLOTTO_DATA = {
     },
     "999": {
       "id": "999",
-      "text": "A's nephew and ward, NW, is wild and reckless and A is unable to manage him. A passes his unmanageable nephew and ward, NW, along to a friend in the West, A-2, who declares that he will either kill NW or tame him",
+      "text": "A's nephew and ward, NW, is wild and reckless, and A can't control him. A sends him west to a friend, A-2, who vows to either tame him or break him",
       "text_part2": "",
       "lead_ups": [
         "611a",
@@ -27811,7 +27806,7 @@ const PLOTTO_DATA = {
     },
     "1001a": {
       "id": "1001a",
-      "text": "A finds it necessary to carry out a certain distasteful scheme if he would attain wealth",
+      "text": "A sees that the only way to get rich is a scheme he finds distasteful",
       "text_part2": "",
       "lead_ups": [
         "127a",
@@ -27830,7 +27825,7 @@ const PLOTTO_DATA = {
     },
     "1001b": {
       "id": "1001b",
-      "text": "A is to inherit a fortune from his uncle, U, on condition that he shall never leave his native land. B, an enemy of U who has left a fortune to A on condition that he shall never travel abroad, wins a promise from A that he will travel abroad after she dies",
+      "text": "A stands to inherit from his uncle, U, if he never leaves his native land. After he promises B, U's enemy, that he'll travel abroad once she's gone, he has to choose between the promise and the fortune",
       "text_part2": "",
       "lead_ups": [
         "117",
@@ -27850,7 +27845,7 @@ const PLOTTO_DATA = {
     },
     "1002": {
       "id": "1002",
-      "text": "A is a woman-hater. A, against his wish and inclination, becomes the guardian of a beautiful young woman, B",
+      "text": "A is a confirmed bachelor who wants nothing to do with women. Against his wishes, he becomes the guardian of a beautiful young woman, B",
       "text_part2": "",
       "lead_ups": [
         "106",
@@ -27870,7 +27865,7 @@ const PLOTTO_DATA = {
     },
     "1003": {
       "id": "1003",
-      "text": "A is forced to commit a crime. He's not a criminal — and he can't do it.",
+      "text": "Someone demands that A commit a crime. He's no criminal, and when it comes to it, he can't do it",
       "text_part2": "",
       "lead_ups": [
         "818a",
@@ -27887,7 +27882,7 @@ const PLOTTO_DATA = {
     },
     "1004": {
       "id": "1004",
-      "text": "A, a doctor who is also a crook, is returning at night from a successful burglary job, when he is hastily summoned to attend a very sick person, A-8",
+      "text": "A is a doctor and a crook. Returning at night from a burglary, he's called to treat A-8, who is gravely ill, and he can't refuse without giving himself away",
       "text_part2": "",
       "lead_ups": [
         "249",
@@ -27909,7 +27904,7 @@ const PLOTTO_DATA = {
     },
     "1005": {
       "id": "1005",
-      "text": "A and BR-A are twin brothers with the same likes and dislikes, but honor a painful obligation to live apart",
+      "text": "A and BR-A, twin brothers with the same tastes, keep a painful promise to live apart",
       "text_part2": "",
       "lead_ups": [
         "913",
@@ -27930,7 +27925,7 @@ const PLOTTO_DATA = {
     },
     "1006a": {
       "id": "1006a",
-      "text": "A, a lawyer, does his unpleasant duty and defends a criminal, A-5",
+      "text": "A, a lawyer, takes on the defense of a criminal, A-5, out of professional duty",
       "text_part2": "",
       "lead_ups": [
         "446b",
@@ -27970,7 +27965,7 @@ const PLOTTO_DATA = {
     },
     "1007": {
       "id": "1007",
-      "text": "A's duty is unbearable: he must kill his friend A-2. A-2 is terminal, in agony, and begging for it. A-2 is also B's brother — and B means everything to A.",
+      "text": "A feels bound to end the life of his friend, A-2, who is terminally ill, in agony and begging for release. A-2 is also the brother of B, and B means everything to A",
       "text_part2": "",
       "lead_ups": [
         "132",
@@ -27991,7 +27986,7 @@ const PLOTTO_DATA = {
     },
     "1008": {
       "id": "1008",
-      "text": "A, the trusted butler in A-9's household, is secretly a criminal. Using his position as a cover for his schemes, he robs his employer's wife, B, of her jewels and disappears in the dead of night",
+      "text": "A, a trusted employee in A-9's household, uses his position to rob his employer's wife, B, of her jewels, then disappears in the night",
       "text_part2": "",
       "lead_ups": [
         "775",
@@ -28012,7 +28007,7 @@ const PLOTTO_DATA = {
     },
     "1009a": {
       "id": "1009a",
-      "text": "B, a widow, wishes to be independent and to have a home of her own; but there are certain obligations at war with her desire",
+      "text": "B, a widow, wants independence and a home of her own, but her obligations stand in the way",
       "text_part2": "",
       "lead_ups": [
         "908",
@@ -28030,7 +28025,7 @@ const PLOTTO_DATA = {
     },
     "1009b": {
       "id": "1009b",
-      "text": "B, a widow, has given all her money to her son, SN. B, penniless, is compelled to live with her son, SN",
+      "text": "After giving all her money to her son, SN, B, a widow, has no choice but to live with him",
       "text_part2": "",
       "lead_ups": [
         "531",
@@ -28050,7 +28045,7 @@ const PLOTTO_DATA = {
     },
     "1010": {
       "id": "1010",
-      "text": "B, ordered by thieves, A-5, A-5, A-5, to open a safe belonging to A, refuses in spite of threats against her life",
+      "text": "Thieves order B to open A's safe. Out of loyalty to A, she refuses, even under threats against her life",
       "text_part2": "",
       "lead_ups": [
         "152b",
@@ -28064,8 +28059,7 @@ const PLOTTO_DATA = {
       "subgroup": "Obligation",
       "characters": [
         "B",
-        "A",
-        "A-5"
+        "A"
       ]
     },
     "1011": {
@@ -28126,7 +28120,7 @@ const PLOTTO_DATA = {
     },
     "1014": {
       "id": "1014",
-      "text": "A, a cashier responsible for the funds of the firm employing him, is ordered by A-5, junior partner of the firm, to give him secretly a large sum of the firm's money",
+      "text": "A-5, a junior partner, orders A, the firm's cashier, to illegally give him a large sum of the company's money",
       "text_part2": "",
       "lead_ups": [
         "171",
@@ -28167,7 +28161,7 @@ const PLOTTO_DATA = {
     },
     "1016a": {
       "id": "1016a",
-      "text": "A, a police officer, has captured a criminal, A-5. Bound by professional duty to arrest him, but bound personally to help him, A resolves the impossible conflict the only way he can see: by taking his own life",
+      "text": "A, a police officer, captures a criminal, A-5. Duty demands that he arrest him, but he feels personally bound to help him. In trying to resolve the dilemma, A sacrifices his life",
       "text_part2": "",
       "lead_ups": [
         "817",
@@ -28184,7 +28178,7 @@ const PLOTTO_DATA = {
     },
     "1016b": {
       "id": "1016b",
-      "text": "A, an army officer, has a friend, A-2, one of the enemy and a spy brought before him for punishment by court-martial. A's friend, A-2, rescues A from a heartbreaking situation by killing himself",
+      "text": "A, an army officer, must preside over the court-martial of his friend A-2, an enemy spy. To spare A the heartbreak of passing sentence, A-2 takes his own life",
       "text_part2": "",
       "lead_ups": [
         "972",
@@ -28221,7 +28215,7 @@ const PLOTTO_DATA = {
     },
     "1018": {
       "id": "1018",
-      "text": "A, the son of F-A, feels it his duty to sell all his property in order to help pay the debts of the deceased F-A",
+      "text": "A, son of the late F-A, feels duty-bound to sell all his property to settle his father's debts",
       "text_part2": "",
       "lead_ups": [
         "606",
@@ -28241,7 +28235,7 @@ const PLOTTO_DATA = {
     },
     "1019": {
       "id": "1019",
-      "text": "A is the recipient of anonymous threats of violence if he tries to carry out an obligation. A, threatened anonymously with violence if he carries out an obligation, proceeds boldly with what he believes to be his duty",
+      "text": "Despite anonymous threats of violence, A boldly carries out what he believes is his duty",
       "text_part2": "",
       "lead_ups": [
         "791",
@@ -28285,7 +28279,7 @@ const PLOTTO_DATA = {
     },
     "1021a": {
       "id": "1021a",
-      "text": "A, as a favor to his friend, A-2, promises to undertake a certain venture. A promises his friend, A-2, to undertake a certain venture, and then forgets his promise",
+      "text": "A promises his friend A-2 that he'll undertake a certain venture, but forgets his promise",
       "text_part2": "",
       "lead_ups": [
         "769",
@@ -28306,7 +28300,7 @@ const PLOTTO_DATA = {
     },
     "1021b": {
       "id": "1021b",
-      "text": "A and A-2 are as Damon and Pythias, David and Jonathan. A and A-2 have their ideal of friendship challenged by an unusual experience",
+      "text": "A and A-2 are closer than brothers. An unusual experience puts their ideal of friendship to the test",
       "text_part2": "",
       "lead_ups": [
         "716",
@@ -28325,7 +28319,7 @@ const PLOTTO_DATA = {
     },
     "1022": {
       "id": "1022",
-      "text": "A's enemy, A-3, saves his life. The price: A's life now belongs to A-3, to claim whenever he wants.",
+      "text": "A's enemy, A-3, saves A's life, then claims a life debt: A must do whatever he asks, whenever he asks",
       "text_part2": "",
       "lead_ups": [
         "136",
@@ -35558,8 +35552,7 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "695b",
-        "696",
-        "1312"
+        "696"
       ],
       "carry_ons": [
         "1372a",
