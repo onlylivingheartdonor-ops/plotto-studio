@@ -5275,7 +5275,7 @@ const PLOTTO_DATA = {
     },
     "144": {
       "id": "144",
-      "text": "B, held by enemies of A, is forced to do their bidding to protect A, the man she loves",
+      "text": "B, held by enemies of A, must do as they say to protect A, the man she loves",
       "text_part2": "",
       "lead_ups": [
         "646",
@@ -5690,7 +5690,7 @@ const PLOTTO_DATA = {
     },
     "160": {
       "id": "160",
-      "text": "A has a rival, A-3, who seems to be able to do anything due to his self-confidence",
+      "text": "A has a rival, A-3, whose confidence allows him to do almost anything",
       "text_part2": "",
       "lead_ups": [
         "171",
@@ -5778,7 +5778,7 @@ const PLOTTO_DATA = {
     },
     "163": {
       "id": "163",
-      "text": "B learns that her lover, A, has fallen into desperate troubles",
+      "text": "B learns that her lover, A, has fallen into a desperate situation",
       "text_part2": "",
       "lead_ups": [
         "114",
@@ -7747,7 +7747,7 @@ const PLOTTO_DATA = {
     },
     "234b": {
       "id": "234b",
-      "text": "A, a bold fellow, is in love with B and in disfavor with B's parents, F-B and M-B. He induces her to elope with him",
+      "text": "A is in love with B, but B's parents, F-B and M-B disapprove of him. He talks her into taking a trip with him, and they elope on the journey",
       "text_part2": "",
       "lead_ups": [
         "260a",
@@ -7901,7 +7901,7 @@ const PLOTTO_DATA = {
     },
     "241": {
       "id": "241",
-      "text": "B, is disapproved of by F-A, the father of A, the man with whom she is in love. She disguises herself and tries to impress F-A with her character and charm",
+      "text": "B is in love with A, but his father F-A disapproves. She disguises herself and tries to impress F-A with her character and charm",
       "text_part2": "",
       "lead_ups": [
         "220",
@@ -8297,7 +8297,7 @@ const PLOTTO_DATA = {
     },
     "257a": {
       "id": "257a",
-      "text": "A falls in love with B, but cannot tell his love, because, in his situation, it is wrong",
+      "text": "A falls in love with B; but because of his situation, A is unable to have a relationship with her",
       "text_part2": "",
       "lead_ups": [
         "6a",
@@ -8388,7 +8388,7 @@ const PLOTTO_DATA = {
     },
     "260a": {
       "id": "260a",
-      "text": "A loves B, but is rejected for a rival, A-3, who, known to A but unknown to B, is a transgressor",
+      "text": "A is in love with B, but she rejects him for a rival, A-3. A has damaging information about A-3 that B does not",
       "text_part2": "",
       "lead_ups": [
         "59",
@@ -8428,7 +8428,7 @@ const PLOTTO_DATA = {
     },
     "261": {
       "id": "261",
-      "text": "B, despondent over the apparent failure of a romance, decides to marry, A-3, whom she does not love",
+      "text": "B's romance apparently goes wrong. As a consequence, she decides to marry A-3, whom she does not love",
       "text_part2": "",
       "lead_ups": [
         "262a",
@@ -9165,7 +9165,7 @@ const PLOTTO_DATA = {
     },
     "288": {
       "id": "288",
-      "text": "A is afraid he's inherited the dark traits of an ancestor, and because of that fear, doesn't dare ask B, the woman he loves, to marry him",
+      "text": "A fears he's inherited the dark traits of an ancestor. As a result, he doesn't dare ask B to marry him",
       "text_part2": "",
       "lead_ups": [
         "720",
@@ -9502,7 +9502,7 @@ const PLOTTO_DATA = {
     },
     "300": {
       "id": "300",
-      "text": "A is in love with B; and B is engaged to A-3\u2014a fact which A suddenly discovers",
+      "text": "A is in love with B; but B is engaged to A-3—a fact which A suddenly discovers",
       "text_part2": "",
       "lead_ups": [
         "299",
@@ -10608,7 +10608,7 @@ const PLOTTO_DATA = {
     },
     "340": {
       "id": "340",
-      "text": "B, who loves A and is beloved by him, loses him to B-3 through the wily strategy of B-3",
+      "text": "B loves A, and is loved by him in return. B-3 steals him away from B through underhanded means",
       "text_part2": "",
       "lead_ups": [
         "41a",
@@ -12140,7 +12140,7 @@ const PLOTTO_DATA = {
     },
     "393": {
       "id": "393",
-      "text": "A is haunted by memories of his former sweetheart, B-3, which leads him to leave his wife, B, in search of her. Once reuinited, he realizes that his romantic ideals were an illusion, and he returns to his B, a better and wiser man",
+      "text": "A is haunted by memories of a former sweetheart, B-3. He leaves his wife, B, to find her. Once reunited, he discovers that his romantic notions were unrealistic, and he returns to B a better and wiser man",
       "text_part2": "",
       "lead_ups": [
         "421",
@@ -12405,7 +12405,7 @@ const PLOTTO_DATA = {
     },
     "404": {
       "id": "404",
-      "text": "B, after a loveless marriage with A-3, obtains a divorce and begins searching for A, the man she loves and from whom she became estranged",
+      "text": "B, in a loveless marriage with A-3, obtains a divorce and begins searching for A, the man she loves and from whom she became estranged",
       "text_part2": "",
       "lead_ups": [
         "261",
@@ -20183,7 +20183,7 @@ const PLOTTO_DATA = {
     },
     "694": {
       "id": "694",
-      "text": "B is riding alone through a wilderness country. B, riding alone through a wilderness country, is thrown from her horse and sprains her ankle. The horse runs away, and B is left helpless in an uninhabited region",
+      "text": "B, riding alone through a wilderness country, is thrown from her horse and sprains her ankle. The horse runs away, and B is left helpless in an uninhabited region",
       "text_part2": "",
       "lead_ups": [
         "470",
@@ -25519,7 +25519,7 @@ const PLOTTO_DATA = {
     },
     "904": {
       "id": "904",
-      "text": "A, a very moral man, while visiting a distant land, finds himself under the influence of B, who draws out his lower instincts",
+      "text": "A, a very moral man, finds himself in a strange place, where his weaker instincts are drawn out by B",
       "text_part2": "",
       "lead_ups": [
         "197",
@@ -26937,7 +26937,7 @@ const PLOTTO_DATA = {
     },
     "963": {
       "id": "963",
-      "text": "A trades in his low ideals for higher ones, and struggles in vain to live up to them. But even though he never quite achieves his cherished ambition, the effort itself changes him for the better",
+      "text": "A exchanges his low ideals for higher ones, and struggles in vain to live up to them. Even though he never quite achieves his goal, the effort itself changes him for the better",
       "text_part2": "",
       "lead_ups": [
         "322b",
@@ -29551,7 +29551,7 @@ const PLOTTO_DATA = {
     },
     "1075a": {
       "id": "1075a",
-      "text": "A, struggling hopelessly against a character weakness, forms a platonic friendship for B",
+      "text": "A, struggling hopelessly against a character weakness, forms a platonic friendship with B",
       "text_part2": "",
       "lead_ups": [
         "850b",
@@ -31478,7 +31478,7 @@ const PLOTTO_DATA = {
     },
     "1155": {
       "id": "1155",
-      "text": "B, learns that her friend, A, is desperately deep in debt. Secretly, she pays his debts for him",
+      "text": "B learns that her friend, A, is deep in debt. She secretly pays all his debts",
       "text_part2": "",
       "lead_ups": [
         "163",
