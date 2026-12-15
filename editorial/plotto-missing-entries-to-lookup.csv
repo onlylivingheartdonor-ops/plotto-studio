@@ -1,0 +1,13 @@
+﻿Missing ID,Referenced By,Field,Context (the entry that references it),Text from book (fill in)
+21a,101b,carry_ons,"A is a sentimental sort, unattached but longing for love. A poet by nature, he stays open and hopeful, waiting to be struck by love when it comes",
+21b,101b,carry_ons,"A is a sentimental sort, unattached but longing for love. A poet by nature, he stays open and hopeful, waiting to be struck by love when it comes",
+21c,101b,carry_ons,"A is a sentimental sort, unattached but longing for love. A poet by nature, he stays open and hopeful, waiting to be struck by love when it comes",
+21d,101b,carry_ons,"A is a sentimental sort, unattached but longing for love. A poet by nature, he stays open and hopeful, waiting to be struck by love when it comes",
+21e,101b,carry_ons,"A is a sentimental sort, unattached but longing for love. A poet by nature, he stays open and hopeful, waiting to be struck by love when it comes",
+389a,476a,lead_ups,"B, wife of A, is craftily persuaded by A-3, the 'other man' in a 'love triangle,' to elope with him",
+389b,476a,lead_ups,"B, wife of A, is craftily persuaded by A-3, the 'other man' in a 'love triangle,' to elope with him",
+76a,575,carry_ons,"A becomes aware of the impending death of his wife, B",
+76b,575,carry_ons,"A becomes aware of the impending death of his wife, B",
+126a,757,lead_ups,"A, confronting a hard and dangerous duty, is suddenly taken very ill and compelled to go to bed",
+126b,757,lead_ups,"A, confronting a hard and dangerous duty, is suddenly taken very ill and compelled to go to bed",
+146a (possibly a typo for 1461a?),2a,carry_ons,"A, a poor clerk, scrapes together money to fund a temporary taste of high society","SEE NOTE: 1461a already appears earlier in this same carry_ons array -- please check book entry 146a directly; if it does not exist, we will treat this as a duplicate typo instead"
