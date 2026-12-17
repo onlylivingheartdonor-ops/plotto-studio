@@ -31084,7 +31084,7 @@ const PLOTTO_DATA = {
     },
     "1140": {
       "id": "1140",
-      "text": "A, publicly, is honest and prosperous, but privately he is a transgressor. A desires a piece of ground on which to build a mansion. The ground is owned by A-8, a poor man, in whose family it has been for generations. Influenced by family sentiment, A-8 refuses to sell",
+      "text": "A, a respected and prosperous man with a secret criminal side, wants to build a mansion on ground that has belonged to A-8's poor family for generations. A-8 refuses to sell, for sentimental reasons.",
       "text_part2": "",
       "lead_ups": [
         "898",
@@ -31128,7 +31128,7 @@ const PLOTTO_DATA = {
     },
     "1142a": {
       "id": "1142a",
-      "text": "A, lying in his coffin just before burial, wakes from a deep trance that had looked like death. He puts weights in the coffin, closes it, and secretly slips out of the house",
+      "text": "A wakes in his coffin, just before burial, from a deep trance that looked like death. He weights the coffin, closes it, and secretly slips out of the house.",
       "text_part2": "",
       "lead_ups": [
         "557a",
@@ -31265,7 +31265,7 @@ const PLOTTO_DATA = {
     },
     "1147": {
       "id": "1147",
-      "text": "A, poor, at the request of a rich man, A-8, leaves with A-8 a valuable object, X, which he has in his possession and wishes to sell. A calls on A-8 for a valuable object, X, which A had left with A-8, in the hope of making a sale; but A-8 declares A never left X with him, and has A ejected from the premises",
+      "text": "A, poor, entrusts a valuable object, X, to A-8, a rich man who says he may buy it. When A returns to collect it, A-8 claims A never left anything with him and has him thrown out.",
       "text_part2": "",
       "lead_ups": [
         "758",
@@ -31287,7 +31287,7 @@ const PLOTTO_DATA = {
     },
     "1148a": {
       "id": "1148a",
-      "text": "A desires to get away frequently to the city and have his 'fling' with boon companions but fears the gossip of the rural community in which he lives. A, wishing to carry out a venture that would cause gossip, puts gossip to sleep by inventing a fictitious relative, AX, who is always in trouble and always calling on A to help him out",
+      "text": "A, living in a small rural community, wants to get away often for a 'fling' in the city but fears the talk it would cause. He gets ahead of the gossip by inventing a fictitious relative, AX, whose constant troubles supply his excuse.",
       "text_part2": "",
       "lead_ups": [
         "486a",
@@ -31307,7 +31307,7 @@ const PLOTTO_DATA = {
     },
     "1148b": {
       "id": "1148b",
-      "text": "A, an innocent transgressor under ban of the law, owes a large sum of money which he must pay. A, a fugitive from the law, assumes a fictitious character and an alias and wins a large sum of money in a certain venture",
+      "text": "A, a fugitive from the law for a transgression he committed innocently, must pay off a large debt. He takes an alias and a false persona and wins the money in a certain venture.",
       "text_part2": "",
       "lead_ups": [
         "979",
@@ -31327,8 +31327,9 @@ const PLOTTO_DATA = {
     },
     "1149": {
       "id": "1149",
-      "text": "A is a lad away from home, very unhappy because he does not receive letters from home as all his other young friends do. A, lonely, and never receiving any letters from his home folk, writes letters to himself and shows them to his friends",
+      "text": "A, a lonely young man away from home, is unhappy that he never gets letters from home like his friends do. He writes letters to himself and shows them around.",
       "text_part2": "",
+      "modern_equivalent": "A is away from home and miserable because, unlike his friends, he never hears from his family. To hide it, he sends himself texts and voicemails from \"home\" and lets his friends see them.",
       "lead_ups": [
         "466a",
         "1108",
@@ -31344,7 +31345,7 @@ const PLOTTO_DATA = {
     },
     "1150": {
       "id": "1150",
-      "text": "A is a coward who seeks, by arrogant boasting, to convince everybody that he is a hero",
+      "text": "A is a coward who tries to pass as a hero through loud, arrogant boasting.",
       "text_part2": "",
       "lead_ups": [
         "1061",
@@ -31365,7 +31366,7 @@ const PLOTTO_DATA = {
     },
     "1151": {
       "id": "1151",
-      "text": "B pretends not to know about a compromising event in her past. To avoid slander and gossip, and to protect her daughter, D-A, who's about to marry into wealth and social standing, she works to keep a possible scandal quiet",
+      "text": "B pretends not to know about a compromising event in her past, and works to keep it quiet so gossip won't harm her daughter, D-A, who is about to marry into wealth and social standing.",
       "text_part2": "",
       "lead_ups": [
         "644",
@@ -31386,7 +31387,7 @@ const PLOTTO_DATA = {
     },
     "1152": {
       "id": "1152",
-      "text": "B is the owner of a gem so valuable that she fears to wear it in public; so she keeps it in a strong box and wears a replica of it which is of comparatively little value. The fact that she owns the real stone is well known, and the counterfeit is supposed to be the original",
+      "text": "B is afraid to wear her priceless gem in public, so she locks it away and wears an inexpensive copy instead. It is common knowledge that she owns the real stone, so everyone takes the copy for the original.",
       "text_part2": "",
       "lead_ups": [
         "778",
@@ -31405,7 +31406,7 @@ const PLOTTO_DATA = {
     },
     "1153": {
       "id": "1153",
-      "text": "B fails in an undertaking dear to her heart. B, failing in an undertaking dear to her heart, seeks to make others think she has succeeded",
+      "text": "B fails at something that means a great deal to her, and works to make everyone believe she succeeded.",
       "text_part2": "",
       "lead_ups": [
         "335",
@@ -31492,7 +31493,7 @@ const PLOTTO_DATA = {
     },
     "1156": {
       "id": "1156",
-      "text": "B innocently commits a transgression. B, innocently committing a transgression, for fear of the law keeps the transgression a close secret",
+      "text": "B commits a transgression without meaning to, and fear of the law keeps her silent about it.",
       "text_part2": "",
       "lead_ups": [
         "645",
@@ -31511,7 +31512,7 @@ const PLOTTO_DATA = {
     },
     "1157": {
       "id": "1157",
-      "text": "B is forced to cry on cue, and A hits her to make her grief look more convincing",
+      "text": "B is forced to cry on cue to lure sympathy in a scam, and A hits her to make her grief look more convincing.",
       "text_part2": "",
       "lead_ups": [
         "1159",
@@ -31551,7 +31552,7 @@ const PLOTTO_DATA = {
     },
     "1159": {
       "id": "1159",
-      "text": "B fakes being hit by a car to collect damages from its owner, A-4",
+      "text": "B stages being struck by a car so she can sue its driver, A-4, for damages.",
       "text_part2": "",
       "lead_ups": [
         "1033",
@@ -31661,7 +31662,7 @@ const PLOTTO_DATA = {
     },
     "1163b": {
       "id": "1163b",
-      "text": "A unloads upon A-4 certain romantic affairs which he (A) finds distasteful",
+      "text": "A has A-4 take over the romantic involvements that A finds distasteful.",
       "text_part2": "",
       "lead_ups": [
         "101a",
@@ -31720,7 +31721,7 @@ const PLOTTO_DATA = {
     },
     "1165": {
       "id": "1165",
-      "text": "A is an art collector. X1 and X2 are very rare and valuable art objects, the only two of their kind in the world. A owns one, X1, and buys what he believes is an exact duplicate, X2, from A-5, only to discover he's bought back X1 itself, which the scheming A-5 had stolen from his collection",
+      "text": "A, an art collector, owns X1, one of only two such rare and valuable art objects in the world. A-5 sells him what A believes is the other, X2, but it is really X1, stolen from A's own collection.",
       "text_part2": "",
       "lead_ups": [
         "1145",
@@ -31779,7 +31780,7 @@ const PLOTTO_DATA = {
     },
     "1167": {
       "id": "1167",
-      "text": "A, for worthy purposes, plays the role of a fictitious criminal, A-5. A, for worthy purposes playing the role of a fictitious criminal, A-5, is sought by the police for a crime committed by the real A-5",
+      "text": "A, for worthy purposes, plays the role of an invented criminal, A-5. A real criminal fitting the description turns up, and the police go after A for the crime the real A-5 committed.",
       "text_part2": "",
       "lead_ups": [
         "598",
@@ -31838,7 +31839,7 @@ const PLOTTO_DATA = {
     },
     "1170": {
       "id": "1170",
-      "text": "A, wealthy and of high social standing, desires adventures in the underworld. A, desiring adventures in the underworld and unable to realize his desire in his own character, assumes a fictitious character",
+      "text": "A, a wealthy member of high society, craves adventures in the underworld but can't have them as himself, so he invents another identity.",
       "text_part2": "",
       "lead_ups": [
         "485",
@@ -31936,7 +31937,7 @@ const PLOTTO_DATA = {
     },
     "1174": {
       "id": "1174",
-      "text": "A and A-2 are crooks, seeking escape through the closing net of the law. A and A-2, crooks trying for a 'get-away' after a successful 'job,' slip through the police net, A-6, A-6, A-6, when A disguises himself as a woman",
+      "text": "A and A-2 escape the police, A-6, A-6, and A-6, after a successful crime when A disguises himself as a woman.",
       "text_part2": "",
       "lead_ups": [
         "1165",
@@ -31998,7 +31999,7 @@ const PLOTTO_DATA = {
     },
     "1176": {
       "id": "1176",
-      "text": "A, a crook, is trapped and surrounded by officers of the law, A-6, A-6, A-6. A, a crook trapped and surrounded by officers of the law, A-6, A-6, A-6, escapes by pretending to be another A-6 who is hunting for himself",
+      "text": "A, a crook, is trapped by the police, A-6, A-6, and A-6, and slips away by passing himself off as another officer, A-6.",
       "text_part2": "",
       "lead_ups": [
         "610",
@@ -32058,7 +32059,7 @@ const PLOTTO_DATA = {
     },
     "1179": {
       "id": "1179",
-      "text": "A is a criminal who is posing as an officer of the law hunting for another criminal. A, a criminal, poses as an officer of the law looking for A-5, another criminal. Authorities pick up A-5, turn him over to A, and A starts with his prisoner for the scene of A-5's crime—and his own",
+      "text": "A, a criminal, poses as an officer of the law hunting A-5, a former partner in crime who betrayed him. When the authorities hand A-5 over, A starts off with his prisoner for the scene of their crime.",
       "text_part2": "",
       "lead_ups": [
         "866",
@@ -32079,7 +32080,7 @@ const PLOTTO_DATA = {
     },
     "1180": {
       "id": "1180",
-      "text": "A, a crook, impersonates a celebrated novelist, A-4, to get past the difficulties of a certain venture. Posing as A-4, he heads to a small town and becomes the toast of a ladies' literary society",
+      "text": "A, a crook, poses as a celebrated novelist, A-4, as cover for a scheme of his own. In a small town, he becomes the toast of the local book club.",
       "text_part2": "",
       "lead_ups": [
         "1146",
@@ -32119,7 +32120,7 @@ const PLOTTO_DATA = {
     },
     "1182": {
       "id": "1182",
-      "text": "A, through no fault of his own, is estranged from his parents, F-A and M-A. A, estranged from his parents, F-A and M-A, effects a reconciliation with them by proving his worth in an assumed character as an Unknown",
+      "text": "A is estranged from his parents, F-A and M-A, through no fault of his own. Under an assumed identity, he proves his worth to them and brings about a reconciliation.",
       "text_part2": "",
       "lead_ups": [
         "608",
@@ -32140,7 +32141,7 @@ const PLOTTO_DATA = {
     },
     "1183": {
       "id": "1183",
-      "text": "Wanting to put his troubles behind him, A drops his own name and takes on the identity of a deceased friend, A-2. A-2's sister, SR, not knowing her brother has died, starts corresponding with A, believing him to be her brother",
+      "text": "A, wanting a fresh start, assumes the identity of his late friend, A-2. A-2's sister, SR, unaware of her brother's death, starts a correspondence with A, believing she is writing to her brother.",
       "text_part2": "",
       "lead_ups": [
         "695a",
@@ -32162,7 +32163,7 @@ const PLOTTO_DATA = {
     },
     "1184": {
       "id": "1184",
-      "text": "A's high social standing conflicts with a venture he wants to pursue. To go ahead with his plans, he finds he has to hide his identity",
+      "text": "A, of high social standing, can't pursue his goal openly. To go ahead with his plans, he hides who he is.",
       "text_part2": "",
       "lead_ups": [
         "420",
@@ -32201,7 +32202,7 @@ const PLOTTO_DATA = {
     },
     "1186": {
       "id": "1186",
-      "text": "A wants to rebuild the life he's wasted through reckless living, this time living up to admirable ideals. Pursuing a worthy venture, he changes his name and moves somewhere he's unknown",
+      "text": "A, having wasted his life on reckless living, changes his name and moves somewhere he's unknown to start over and live a more honorable life.",
       "text_part2": "",
       "lead_ups": [
         "249",
@@ -32219,7 +32220,7 @@ const PLOTTO_DATA = {
     },
     "1187": {
       "id": "1187",
-      "text": "A is a poor clerk who, with a limited capital, dons a dress suit and takes a brief 'fling' in high society",
+      "text": "A, a poor clerk, puts on a dress suit and uses his limited funds for a brief 'fling' in high society.",
       "text_part2": "",
       "lead_ups": [
         "513",
@@ -32238,7 +32239,7 @@ const PLOTTO_DATA = {
     },
     "1188": {
       "id": "1188",
-      "text": "A, to secure relief from desperate misfortunes, pretends to be a victim of lost identity. A, pretending to be a victim of lost identity, appeals to the police and is given food and shelter while the authorities try to discover who he is and where he comes from",
+      "text": "A, in desperate straits, feigns amnesia and appeals to the authorities, who give him food and shelter while they try to discover who he is and where he comes from.",
       "text_part2": "",
       "lead_ups": [
         "680a",
@@ -32257,7 +32258,7 @@ const PLOTTO_DATA = {
     },
     "1189": {
       "id": "1189",
-      "text": "A is a captured criminal who, when the detective who has him in charge, A-6, suddenly dies, appropriates the clothes and belongings of A-6 and seeks to escape by impersonating him",
+      "text": "A is a captured criminal. When his guard, the detective A-6, suddenly dies, A takes A-6's clothes and belongings and seeks to escape by impersonating him.",
       "text_part2": "",
       "lead_ups": [
         "637",
@@ -32279,7 +32280,7 @@ const PLOTTO_DATA = {
     },
     "1190": {
       "id": "1190",
-      "text": "A, a tramp, pretends to be a missionary to have better luck panhandling",
+      "text": "A, a drifter, pretends to be a missionary to have better luck panhandling.",
       "text_part2": "",
       "lead_ups": [
         "1169",
@@ -32318,7 +32319,7 @@ const PLOTTO_DATA = {
     },
     "1192": {
       "id": "1192",
-      "text": "A, a confederate of B's, seeks damages from A-4, the owner of an automobile that apparently injures B",
+      "text": "B fakes being hit by a car driven by A-4, and her confederate, A, presses A-4 for damages.",
       "text_part2": "",
       "lead_ups": [
         "1159",
@@ -32337,7 +32338,7 @@ const PLOTTO_DATA = {
     },
     "1193": {
       "id": "1193",
-      "text": "A takes on a disguise and a false name to get a job with A-3, hoping to gather certain information. When he's caught posing under a false identity, he has to flee for his life",
+      "text": "A goes undercover in A-3's employ, using a disguise and a false name to gather information. When he is caught, he has to flee for his life.",
       "text_part2": "",
       "lead_ups": [
         "1076",
@@ -32357,7 +32358,7 @@ const PLOTTO_DATA = {
     },
     "1194": {
       "id": "1194",
-      "text": "A is a thief who has an honest profession which he uses as a 'cover' for his dishonest practices. He wants to steal a large sum of money from a dying man, A-8",
+      "text": "A, a thief, hides behind an honest profession and plans to steal a large sum from a dying man, A-8.",
       "text_part2": "",
       "lead_ups": [
         "1004",
@@ -32396,7 +32397,7 @@ const PLOTTO_DATA = {
     },
     "1196": {
       "id": "1196",
-      "text": "A is mistaken by B for her son, SN. A, mistaken by a dying woman, B, for her son, SN, altruistically fosters the delusion in order to give B a few last moments of earthly comfort",
+      "text": "A is taken by B, a dying woman, for her son, SN. Out of compassion, he lets the delusion stand to comfort her in her final moments.",
       "text_part2": "",
       "lead_ups": [
         "636",
@@ -32437,7 +32438,7 @@ const PLOTTO_DATA = {
     },
     "1198": {
       "id": "1198",
-      "text": "Wanting to see what obstacles a certain person will face and how he'll react, A takes on a fictitious identity and ends up in very real trouble himself",
+      "text": "A, too well known to observe anyone without being recognized, takes a fictitious identity to see how a person handles obstacles, and ends up in very real trouble himself.",
       "text_part2": "",
       "lead_ups": [
         "598",
@@ -32456,7 +32457,7 @@ const PLOTTO_DATA = {
     },
     "1199": {
       "id": "1199",
-      "text": "A is a wanderer 'under a cloud' who returns as an Unknown to his home town, scene of his youthful transgressions. A, returning to his home town as an Unknown, prevents a bank holdup",
+      "text": "A returns incognito to his home town, where he had a troubled past, and prevents a bank holdup.",
       "text_part2": "",
       "lead_ups": [
         "205",
@@ -32476,7 +32477,7 @@ const PLOTTO_DATA = {
     },
     "1200": {
       "id": "1200",
-      "text": "A, a crook, assumes the role of an honest, cultured gentlemen, A-8. A, a crook, assuming the role of an honest, cultured gentlemen, A-8, undergoes experiences which break down his nerve and exhaust his resourcefulness",
+      "text": "A, a crook posing as an honest, cultured gentleman, A-8, goes through experiences that shatter his nerve and drain his resourcefulness.",
       "text_part2": "",
       "lead_ups": [
         "59",
@@ -32496,7 +32497,7 @@ const PLOTTO_DATA = {
     },
     "1201": {
       "id": "1201",
-      "text": "A's cousin, CN, has long been mysteriously missing. A's uncle, U, dies and leaves A's cousin, CN, a large estate. A impersonates CN",
+      "text": "A's cousin, CN, has long been mysteriously missing. When their uncle, U, dies and leaves CN a large estate, A impersonates CN.",
       "text_part2": "",
       "lead_ups": [
         "1414a",
@@ -32516,7 +32517,7 @@ const PLOTTO_DATA = {
     },
     "1202a": {
       "id": "1202a",
-      "text": "A plays the role of a 'rube' so successfully that he defeats the purpose for which he undertook the impersonation",
+      "text": "A plays a naive country bumpkin so convincingly that he defeats the purpose of his own impersonation.",
       "text_part2": "",
       "lead_ups": [
         "1168",
@@ -32534,7 +32535,7 @@ const PLOTTO_DATA = {
     },
     "1202b": {
       "id": "1202b",
-      "text": "A, wealthy, entertains his friends lavishly; consequently, he counts his friends by scores. A, wealthy, as a test of his friends' loyalty, pretends to lose his wealth; then he tries to borrow, but not one of his former friends will lend him so much as a plugged nickel, or even notice him in the street as he passes",
+      "text": "A, wealthy and a lavish host, counts his friends by the score. To test their loyalty, he pretends to lose his wealth. Not one of them will lend him a cent, or even notice him in the street.",
       "text_part2": "",
       "lead_ups": [
         "926",
@@ -32552,8 +32553,9 @@ const PLOTTO_DATA = {
     },
     "1203": {
       "id": "1203",
-      "text": "B seeks to convince the home folks that she is a celebrity when she is really a failure. B sends newspaper clippings regarding a celebrity, B-4, to the home folks, and pretends that she is B-4 under a stage or pen name",
+      "text": "B has failed, but she makes her family believe she is a celebrity. She mails them newspaper clippings about B-4 and says B-4 is her stage or pen name.",
       "text_part2": "",
+      "modern_equivalent": "B has failed, but she makes her family believe she is an online celebrity. She sends them links to B-4's videos and articles and says B-4 is her screen name or pen name.",
       "lead_ups": [
         "635",
         "1153"
@@ -32592,7 +32594,7 @@ const PLOTTO_DATA = {
     },
     "1205": {
       "id": "1205",
-      "text": "B does not know that her brother, BR-B, is dead. She corresponds with a man, A, who pretends to be BR-B. B, after corresponding with A, whom she supposes to be her brother, BR-B, calls on A unannounced and discovers A's deception",
+      "text": "B, unaware that her brother, BR-B, has died, keeps up a correspondence with A, who is posing as BR-B. When she visits unannounced, she discovers A's deception.",
       "text_part2": "",
       "lead_ups": [
         "1160",
@@ -32612,7 +32614,7 @@ const PLOTTO_DATA = {
     },
     "1206": {
       "id": "1206",
-      "text": "B, carrying out a venture in a large department store, finds it endangered by A-6, a detective. Faultlessly dressed, she escapes him by stepping into the store's display window and posing as a life-size wax mannequin, one of several figures modeling the latest suits and coats",
+      "text": "B, caught up in a questionable scheme in a large department store, is tracked by A-6, a detective. Faultlessly dressed, she escapes by stepping into the window display and posing as a life-size mannequin among the others modeling the latest suits and coats.",
       "text_part2": "",
       "lead_ups": [
         "784",
@@ -32632,7 +32634,7 @@ const PLOTTO_DATA = {
     },
     "1207": {
       "id": "1207",
-      "text": "B can't get hired for the kind of work done by men, so she disguises herself as a boy",
+      "text": "B, refused jobs traditionally held by men, disguises herself as a young man to get work.",
       "text_part2": "",
       "lead_ups": [
         "745",
@@ -32652,7 +32654,7 @@ const PLOTTO_DATA = {
     },
     "1208": {
       "id": "1208",
-      "text": "B is impersonating B-2. In the midst of the impersonation, B-2, at a distance, is injured in an accident and expected to die. Great newspaper publicity is given the incident",
+      "text": "B is in the middle of impersonating B-2 when B-2, at a distance, is badly injured in an accident and not expected to live. The incident makes headlines.",
       "text_part2": "",
       "lead_ups": [
         "1172",
