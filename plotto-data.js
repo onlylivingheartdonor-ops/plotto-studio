@@ -25363,7 +25363,7 @@ const PLOTTO_DATA = {
     },
     "897": {
       "id": "897",
-      "text": "A becomes so famous it crushes him. He escapes to solitude — then realizes he misses the applause. He regrets running.",
+      "text": "A is crushed by his own fame and flees to solitude, only to discover he misses the applause.",
       "text_part2": "",
       "lead_ups": [
         "618",
@@ -25386,7 +25386,7 @@ const PLOTTO_DATA = {
     },
     "898": {
       "id": "898",
-      "text": "A lives for himself — 'Number One' always comes first. He's selfish, miserly, and realizes it's why he'll never be happy.",
+      "text": "A always puts himself first. Selfish and miserly, he finally sees that this is why he will never be happy.",
       "text_part2": "",
       "lead_ups": [
         "106",
@@ -25410,7 +25410,7 @@ const PLOTTO_DATA = {
     },
     "899": {
       "id": "899",
-      "text": "A is wealthy and greedy, only happy when he's adding to his fortune. He ends up losing everything by grasping after trivial gains",
+      "text": "A is wealthy and greedy, and he is happy only when his fortune is growing. Chasing trivial gains, he loses everything.",
       "text_part2": "",
       "lead_ups": [
         "99",
@@ -25429,8 +25429,8 @@ const PLOTTO_DATA = {
     },
     "900": {
       "id": "900",
-      "text": "A's imagination creates disasters that don't exist. Running from them, he causes real ones. Even when he gets everything he wanted, he's still empty — the problem was in him all along.",
-      "text_part2": "",
+      "text": "A's overactive imagination sends him fleeing from imagined misfortunes straight into real ones.",
+      "text_part2": "Even with everything he thought he needed to be happy, A finds that something is still missing, and the lack is in himself.",
       "lead_ups": [
         "1330",
         "1350"
@@ -25448,7 +25448,7 @@ const PLOTTO_DATA = {
     },
     "901": {
       "id": "901",
-      "text": "A believes his own culture is superior to that of the people he's come to live among. Over time he immerses himself in their way of life and falls in love with and marries B, a woman from the community",
+      "text": "A believes his own culture is superior to that of the people he has come to live among. Over time he immerses himself in their way of life, falls in love with B, a woman of the community, and marries her.",
       "text_part2": "",
       "lead_ups": [
         "687",
@@ -25469,7 +25469,7 @@ const PLOTTO_DATA = {
     },
     "902": {
       "id": "902",
-      "text": "A has a passion for a certain pastime: [1] card games, [2] billiards, [3] tennis, [4] bowling, and he becomes so absorbed in his trifling game that big events, demanding his immediate attention, are neglected with disastrous results",
+      "text": "A's passion for a pastime \u2014 [1] card games, [2] billiards, [3] tennis, [4] bowling \u2014 is so absorbing that he neglects urgent matters, with disastrous results.",
       "text_part2": "",
       "lead_ups": [
         "675",
@@ -25496,7 +25496,7 @@ const PLOTTO_DATA = {
     },
     "903": {
       "id": "903",
-      "text": "A is a conscientious artist, whose ideal is Truth. A, hired by B to paint her portrait, puts so much character and so little beauty into his work that B is deeply offended",
+      "text": "A, a conscientious artist devoted to Truth, is hired by B to paint her portrait. He puts so much character and so little beauty into it that she is deeply offended.",
       "text_part2": "",
       "lead_ups": [
         "850a",
@@ -25516,7 +25516,7 @@ const PLOTTO_DATA = {
     },
     "904": {
       "id": "904",
-      "text": "A, a very moral man, finds himself in a strange place, where his weaker instincts are drawn out by B",
+      "text": "A, a very moral man, finds himself in a strange place where B draws out his weaker instincts.",
       "text_part2": "",
       "lead_ups": [
         "197",
@@ -25535,7 +25535,7 @@ const PLOTTO_DATA = {
     },
     "905": {
       "id": "905",
-      "text": "A's pride won't let him stop the family charity, even though he's broke. He lies, sacrifices, and schemes just to keep up the illusion.",
+      "text": "A's pride won't let him give up the family charity, even though he is broke. He lies, sacrifices and schemes to keep up the illusion.",
       "text_part2": "",
       "lead_ups": [
         "656",
@@ -25554,7 +25554,7 @@ const PLOTTO_DATA = {
     },
     "906": {
       "id": "906",
-      "text": "A learns his friend A-2 embezzled funds. A-2 has a family and responsibilities; A doesn't. So A runs, taking the blame to protect him.",
+      "text": "A learns that his friend A-2, a family man, has embezzled funds. A, who has no such ties, flees and takes the blame in his place.",
       "text_part2": "",
       "lead_ups": [
         "157",
@@ -25578,7 +25578,7 @@ const PLOTTO_DATA = {
     },
     "907": {
       "id": "907",
-      "text": "A spends his life searching for a noble ideal and dies thinking he failed. He never knows: his relentless search made him the ideal.",
+      "text": "A searches all his life for a truly good man and dies believing he failed, never realizing that he had become that man himself.",
       "text_part2": "",
       "lead_ups": [
         "918a",
@@ -25596,7 +25596,7 @@ const PLOTTO_DATA = {
     },
     "908": {
       "id": "908",
-      "text": "B is a selfish, hard-hearted, worldly-minded woman who seeks to live for herself alone. She wonders why she is not happy and contented",
+      "text": "B is selfish, hard-hearted and worldly, and she lives for herself alone. She wonders why she is not happy.",
       "text_part2": "",
       "lead_ups": [
         "65",
@@ -25616,7 +25616,7 @@ const PLOTTO_DATA = {
     },
     "909": {
       "id": "909",
-      "text": "B indirectly causes the death of her brother, BR-B, by opposing a discreditable scheme he was attempting to carry out. B dies a broken-hearted victim of her own high ideals",
+      "text": "B opposes a dishonorable scheme of her brother, BR-B, and unwittingly brings about his death. She dies heartbroken, a victim of her own high ideals.",
       "text_part2": "",
       "lead_ups": [
         "649",
@@ -25636,7 +25636,7 @@ const PLOTTO_DATA = {
     },
     "910": {
       "id": "910",
-      "text": "A just wants to be his daughter D-A's friend — to make her happy. But he's old-fashioned. She's modern. They can't connect.",
+      "text": "A, an old-fashioned father, longs to be a friend to his daughter, D-A, and make her happy, but their outlooks are so different that they can't connect.",
       "text_part2": "",
       "lead_ups": [
         "736",
@@ -25655,7 +25655,7 @@ const PLOTTO_DATA = {
     },
     "911": {
       "id": "911",
-      "text": "A seeks happiness in his love for a child, CH, but for certain reasons finds it difficult to realize his desire",
+      "text": "A seeks happiness in his love for a child, CH, but circumstances make it hard for him to realize his hope.",
       "text_part2": "",
       "lead_ups": [
         "698",
@@ -25678,7 +25678,7 @@ const PLOTTO_DATA = {
     },
     "912a": {
       "id": "912a",
-      "text": "A's consuming desire is for friendship, for some one with whom he may associate and converse; but he is old and ugly, and no one pays him any attention",
+      "text": "A longs for a friend, someone to talk with and keep company, but he is old and unattractive, and no one notices him.",
       "text_part2": "",
       "lead_ups": [
         "695a",
@@ -25698,7 +25698,7 @@ const PLOTTO_DATA = {
     },
     "912b": {
       "id": "912b",
-      "text": "A becomes reconciled with an enemy, A-3, when A-3 renders him a service",
+      "text": "A makes peace with his enemy, A-3, after A-3 does him a service.",
       "text_part2": "",
       "lead_ups": [
         "1311",
@@ -25717,7 +25717,7 @@ const PLOTTO_DATA = {
     },
     "913": {
       "id": "913",
-      "text": "A, suffering misfortune, seeks happiness in the companionship of A-2 and in playing golf",
+      "text": "A, overtaken by misfortune, looks for consolation in his friendship with A-2 and in a shared pastime.",
       "text_part2": "",
       "lead_ups": [
         "379",
@@ -25743,7 +25743,7 @@ const PLOTTO_DATA = {
     },
     "914": {
       "id": "914",
-      "text": "A is a gambler, cheating his way through life. He complicates things for himself by taking in an abandoned baby, CH",
+      "text": "A, a gambler who cheats his way through life, chooses to take in an abandoned baby, CH, and complicates his life considerably.",
       "text_part2": "",
       "lead_ups": [
         "817",
@@ -25763,7 +25763,7 @@ const PLOTTO_DATA = {
     },
     "915": {
       "id": "915",
-      "text": "A flees to a foreign country to escape the consequences of a transgression. A, a fugitive in a foreign land, becomes so homesick for his own country that he has to return",
+      "text": "A flees abroad to escape the law, but he is so homesick that he has to return.",
       "text_part2": "",
       "lead_ups": [
         "623",
@@ -25786,7 +25786,7 @@ const PLOTTO_DATA = {
     },
     "916": {
       "id": "916",
-      "text": "B, living in an isolated place, craves excitement to feel happy",
+      "text": "B lives in an isolated place and craves excitement to be happy.",
       "text_part2": "",
       "lead_ups": [
         "60",
@@ -25808,7 +25808,7 @@ const PLOTTO_DATA = {
     },
     "917": {
       "id": "917",
-      "text": "A vanishes and then resurfaces under a false name \u2014 hiding who he is to chase a goal his old friends would mock",
+      "text": "A disappears from his old life and returns under an assumed name, pursuing a goal his old friends would ridicule.",
       "text_part2": "",
       "lead_ups": [
         "512",
@@ -25827,7 +25827,7 @@ const PLOTTO_DATA = {
     },
     "918a": {
       "id": "918a",
-      "text": "A wants to rebuild the life he's wasted through reckless living, this time living up to admirable ideals. In carrying out a worthy venture, he changes his name and goes somewhere he's unknown",
+      "text": "A, having wasted his life on reckless living, changes his name and goes somewhere he's unknown to start over and live by higher principles.",
       "text_part2": "",
       "lead_ups": [
         "80a",
@@ -25848,7 +25848,7 @@ const PLOTTO_DATA = {
     },
     "918b": {
       "id": "918b",
-      "text": "A undergoes a tragic experience which results in a beneficial character change",
+      "text": "A's tragic experience improves his character.",
       "text_part2": "",
       "lead_ups": [
         "718b",
@@ -25870,7 +25870,7 @@ const PLOTTO_DATA = {
     },
     "919a": {
       "id": "919a",
-      "text": "A, a soldier, disappears from the ranks. A, a soldier, disappears from the ranks and dies secretly and heroically for an ideal of duty; but he is reported 'a deserter under fire'",
+      "text": "A, a soldier, disappears from the ranks and dies secretly and heroically out of duty, but he is reported as a deserter under fire.",
       "text_part2": "",
       "lead_ups": [
         "940",
@@ -25891,7 +25891,7 @@ const PLOTTO_DATA = {
     },
     "919b": {
       "id": "919b",
-      "text": "A, a soldier, is a deserter under fire but falsely reported 'missing in action'. A, after long years of wandering as an outcast, returns as an Unknown to his own home",
+      "text": "A, a soldier, deserts under fire and is falsely reported \"missing in action.\" Years later, after wandering as an outcast, he returns home incognito.",
       "text_part2": "",
       "lead_ups": [
         "930",
@@ -25912,7 +25912,7 @@ const PLOTTO_DATA = {
     },
     "919c": {
       "id": "919c",
-      "text": "A, a soldier, is reported 'a deserter under fire'. A, a soldier facing a large force of the enemy, fights against overwhelming odds until he is killed",
+      "text": "A, a soldier, is reported as a deserter under fire. In fact, facing a large enemy force, he fights against overwhelming odds until he is killed.",
       "text_part2": "",
       "lead_ups": [
         "615",
@@ -25932,7 +25932,7 @@ const PLOTTO_DATA = {
     },
     "920": {
       "id": "920",
-      "text": "A is humble, living by menial work. He loses a piece of art he made — unsigned. Experts find it, call it a masterpiece, and beg the anonymous genius to come forward for fame and fortune. A's ideal is 'art for art's sake.' He stays silent.",
+      "text": "A, a humble man living by menial work, loses an unsigned piece of art he made. Experts find it, hail it as a masterpiece, and urge the anonymous genius to come forward for fame and fortune. True to his ideal of \"art for art's sake,\" A stays silent.",
       "text_part2": "",
       "lead_ups": [
         "718a",
@@ -25952,7 +25952,7 @@ const PLOTTO_DATA = {
     },
     "921": {
       "id": "921",
-      "text": "B, in order to right a wrong in her past, establishes a new identity and lives an honest and admirable life",
+      "text": "B builds a new identity to atone for a past wrong and lives an honorable life.",
       "text_part2": "",
       "lead_ups": [
         "279",
@@ -25971,7 +25971,7 @@ const PLOTTO_DATA = {
     },
     "922a": {
       "id": "922a",
-      "text": "A has low ideals, but changes them abruptly for high ideals. A searches everywhere for a Good Man, whom he envisions and personifies, but who evades him",
+      "text": "A, abruptly turning from low ideals to high ones, searches in vain for the man who matches his vision of perfect goodness.",
       "text_part2": "",
       "lead_ups": [
         "578a",
@@ -25991,7 +25991,7 @@ const PLOTTO_DATA = {
     },
     "922b": {
       "id": "922b",
-      "text": "A has high ideals but, on suffering misfortune, he changes his high ideals for low ideals. A becomes a 'bum,' an outcast and a wanderer",
+      "text": "A, once idealistic, loses his ideals in the face of misfortune and becomes an outcast and a wanderer.",
       "text_part2": "",
       "lead_ups": [
         "158",
@@ -26009,7 +26009,7 @@ const PLOTTO_DATA = {
     },
     "923": {
       "id": "923",
-      "text": "A, a crook trying to 'go straight,' is compelled by A-5, the leader of his old gang, to take part in a crime",
+      "text": "A, a crook trying to go straight, is forced by A-5, the leader of his old gang, to take part in a crime.",
       "text_part2": "",
       "lead_ups": [
         "224",
@@ -26028,7 +26028,7 @@ const PLOTTO_DATA = {
     },
     "924a": {
       "id": "924a",
-      "text": "A, wealthy, desires with all his heart to live as a poor man. A, wealthy and desiring to live as a poor man, finds that his wealth makes it impossible",
+      "text": "A, a wealthy man, longs with all his heart to live as a poor man, but finds that his wealth makes it impossible.",
       "text_part2": "",
       "lead_ups": [
         "700",
@@ -26046,7 +26046,7 @@ const PLOTTO_DATA = {
     },
     "924b": {
       "id": "924b",
-      "text": "A, wealthy, seeks to lead a life of idleness and luxurious leisure. A is wealthy, and his ideal life is a life of leisure—but he meets with an experience that challenges his ideal",
+      "text": "A, wealthy and devoted to a life of luxurious leisure, meets with an experience that challenges his ideal.",
       "text_part2": "",
       "lead_ups": [
         "898",
@@ -26064,7 +26064,7 @@ const PLOTTO_DATA = {
     },
     "925": {
       "id": "925",
-      "text": "A is a 'man of the world,' relentlessly looking out for 'Number One' and having little regard for others. A grievously wrongs his friend, A-2, and is taught a beneficial lesson when A-2 freely forgives him",
+      "text": "A is a worldly man who relentlessly looks out for himself and has little regard for others. He grievously wrongs his friend, A-2, and learns a beneficial lesson when A-2 freely forgives him.",
       "text_part2": "",
       "lead_ups": [
         "139",
@@ -26085,7 +26085,7 @@ const PLOTTO_DATA = {
     },
     "926": {
       "id": "926",
-      "text": "A wants to be a benefactor to humanity. Pursuing that ideal leads him into something horrifying.",
+      "text": "A's ideal of being a benefactor to humanity leads him into a horrifying situation.",
       "text_part2": "",
       "lead_ups": [
         "954",
@@ -26105,7 +26105,7 @@ const PLOTTO_DATA = {
     },
     "927": {
       "id": "927",
-      "text": "A seeks to throw open his home to friends and strangers alike, and be generously hospitable, but certain unpleasant conditions make it difficult",
+      "text": "A wants to be generously hospitable and open his home to friends and strangers alike, but unpleasant circumstances get in the way.",
       "text_part2": "",
       "lead_ups": [
         "926",
@@ -26123,7 +26123,7 @@ const PLOTTO_DATA = {
     },
     "928a": {
       "id": "928a",
-      "text": "A, in a spirit of altruism, befriends all in need. A is never too busy to give aid to others and, because of it, he has an unpleasant experience",
+      "text": "A is never too busy to help anyone in need, and his generosity brings him an unpleasant experience.",
       "text_part2": "",
       "lead_ups": [
         "764",
@@ -26146,7 +26146,7 @@ const PLOTTO_DATA = {
     },
     "928b": {
       "id": "928b",
-      "text": "A, proud of his son SN, watches him die a shameful, inglorious death that brings dishonor and sorrow",
+      "text": "A, proud of his son, SN, watches him die an inglorious death that brings shame and grief.",
       "text_part2": "",
       "lead_ups": [
         "800",
@@ -26165,7 +26165,7 @@ const PLOTTO_DATA = {
     },
     "929": {
       "id": "929",
-      "text": "A, believing poverty the key to happiness, changes his ideals when he finds himself wealthy, and happy as he had never been in the days of his poverty",
+      "text": "A believes poverty is the key to happiness. When he becomes wealthy, he is happier than he ever was in poverty, and he gives up that belief.",
       "text_part2": "",
       "lead_ups": [
         "431",
@@ -26181,7 +26181,7 @@ const PLOTTO_DATA = {
     },
     "930": {
       "id": "930",
-      "text": "B builds a monument to her father, F-B, whom she mistakenly thinks is dead, and whose memory is to her a source of pride and honor",
+      "text": "B builds a monument to her father, F-B, whom she mistakenly believes dead and whose memory is a source of pride and honor to her.",
       "text_part2": "",
       "lead_ups": [
         "919b",
@@ -26200,7 +26200,7 @@ const PLOTTO_DATA = {
     },
     "931": {
       "id": "931",
-      "text": "B is happy in her mistaken ideals. B is compelled to challenge the value of her ideals when she sees her mother, M-B, pursuing them",
+      "text": "B is content with her mistaken ideals until she watches her mother, M-B, pursue them and is forced to question their value.",
       "text_part2": "",
       "lead_ups": [
         "65",
@@ -26222,7 +26222,7 @@ const PLOTTO_DATA = {
     },
     "932": {
       "id": "932",
-      "text": "A is a writer who plans to work up a pet idea into a story. A, a writer, before he begins work on a story, wishes to make sure that the tale he has in mind will be interesting to the general public. He plans to settle the question by a secret venture",
+      "text": "A, a writer, wants to make sure that a pet idea he plans to turn into a story will interest the general public before he begins. He plans to settle the question through a secret test.",
       "text_part2": "",
       "lead_ups": [
         "1111a",
@@ -26241,7 +26241,7 @@ const PLOTTO_DATA = {
     },
     "933": {
       "id": "933",
-      "text": "B decides that there is more to be gained by suffering defeat in a venture than by being successful",
+      "text": "B decides that she has more to gain from failing at a venture than from succeeding.",
       "text_part2": "",
       "lead_ups": [
         "104",
@@ -26259,7 +26259,7 @@ const PLOTTO_DATA = {
     },
     "934": {
       "id": "934",
-      "text": "A, father of SN, gives up his own happiness to stay true to what he sees as his duty, and to save SN from disgrace",
+      "text": "A, a father, sacrifices his own happiness to do what he sees as his duty and to spare his son, SN, from disgrace.",
       "text_part2": "",
       "lead_ups": [
         "181b",
@@ -26280,7 +26280,7 @@ const PLOTTO_DATA = {
     },
     "935": {
       "id": "935",
-      "text": "A, penniless, exchanges ten years of servitude for a college education",
+      "text": "Penniless, A agrees to ten years of servitude in exchange for a college education.",
       "text_part2": "",
       "lead_ups": [
         "718b",
@@ -26299,7 +26299,7 @@ const PLOTTO_DATA = {
     },
     "936": {
       "id": "936",
-      "text": "A's cherished dream is the sea and far-flung adventures, but he can't pursue it because he's stuck at a desk job to support himself and his dependents",
+      "text": "A dreams of the sea and far-flung adventures, but he is stuck at a desk job supporting himself and his dependents.",
       "text_part2": "",
       "lead_ups": [
         "512",
@@ -26319,7 +26319,7 @@ const PLOTTO_DATA = {
     },
     "937": {
       "id": "937",
-      "text": "A believes he's morally superior. Stranded in a brutal, isolated place, that belief crumbles. Weakness creeps in. Every day tests his ideals.",
+      "text": "A believes he is morally superior until he is stranded in a brutal, isolated place, where weakness creeps in and every day tests his ideals.",
       "text_part2": "",
       "lead_ups": [
         "687",
@@ -26341,7 +26341,7 @@ const PLOTTO_DATA = {
     },
     "938": {
       "id": "938",
-      "text": "A is a clever craftsman who struggles to earn a living while upholding his ideals. A, if he chooses, could win vast wealth by sacrificing his high principles",
+      "text": "A, a clever craftsman, struggles to earn a living because he is committed to quality, though he could win vast wealth by cutting corners.",
       "text_part2": "",
       "lead_ups": [
         "941",
@@ -26359,7 +26359,7 @@ const PLOTTO_DATA = {
     },
     "939": {
       "id": "939",
-      "text": "A looks for the good in bad situations, drawing lessons and even inspiration for contentment from his own misfortunes and his time spent among wrongdoers",
+      "text": "A looks for the good in bad situations and finds lessons, and even contentment, in his own misfortunes and his time among criminals.",
       "text_part2": "",
       "lead_ups": [
         "485",
@@ -26379,7 +26379,7 @@ const PLOTTO_DATA = {
     },
     "940": {
       "id": "940",
-      "text": "A is rich and powerful, but he feels his money hides who he really is. To prove himself, he enlists as a private — though he could've been an officer.",
+      "text": "A, rich and powerful, feels that his money hides who he really is. To prove himself, he enlists as a private, though he could have been an officer.",
       "text_part2": "",
       "lead_ups": [
         "939",
@@ -26398,7 +26398,7 @@ const PLOTTO_DATA = {
     },
     "941": {
       "id": "941",
-      "text": "A seeks, through idealism, to be content with life in spite of a grinding poverty that makes life wretched",
+      "text": "A seeks a life of contentment through worthy goals and ambitions, despite a grinding poverty that threatens to make his life wretched.",
       "text_part2": "",
       "lead_ups": [
         "171",
@@ -26417,7 +26417,7 @@ const PLOTTO_DATA = {
     },
     "942": {
       "id": "942",
-      "text": "A has fallen on hard times, with luck running against him in every way. Even so, he holds onto his high ideals through all his ups and downs",
+      "text": "A, brought low by a constant string of bad luck, retains his idealism through it all.",
       "text_part2": "",
       "lead_ups": [
         "903",
@@ -26436,7 +26436,7 @@ const PLOTTO_DATA = {
     },
     "943a": {
       "id": "943a",
-      "text": "A would rather starve to death than compromise his ideals to gain wealth",
+      "text": "A would rather starve than give up his ideals to get rich.",
       "text_part2": "",
       "lead_ups": [
         "700",
@@ -26452,7 +26452,7 @@ const PLOTTO_DATA = {
     },
     "943b": {
       "id": "943b",
-      "text": "A, a prisoner, chooses to die rather than betray his own loyalty to win his freedom",
+      "text": "A, a prisoner, chooses death over freedom if the price is betraying someone he is loyal to.",
       "text_part2": "",
       "lead_ups": [
         "824",
@@ -26472,7 +26472,7 @@ const PLOTTO_DATA = {
     },
     "944": {
       "id": "944",
-      "text": "A is 'old school' — a gentleman. He endures disaster after disaster with quiet dignity. The world calls him a poor failure. He calls his suffering a blessing, and never abandons his ideals.",
+      "text": "A, an old-school gentleman, endures disaster after disaster with quiet dignity. The world calls him a failure, but he calls his suffering a blessing and never compromises his honesty or his integrity.",
       "text_part2": "",
       "lead_ups": [
         "171",
@@ -26493,7 +26493,7 @@ const PLOTTO_DATA = {
     },
     "945": {
       "id": "945",
-      "text": "B was judged by the world to be morally compromised, but in her own eyes, she was striving for the best and noblest life she could. Through her magnetic personality and the sincerity of her convictions, she won people over, and was praised by everyone after she died",
+      "text": "The world judges B to be morally compromised, but she believes she is living the best life she can. Her magnetic personality and sincere convictions win people over, and everyone praises her after she dies.",
       "text_part2": "",
       "lead_ups": [
         "121",
@@ -26515,7 +26515,7 @@ const PLOTTO_DATA = {
     },
     "946": {
       "id": "946",
-      "text": "B, having previously done wrong, tries to live down her unfortunate past by exemplary conduct",
+      "text": "B tries to put a past wrong behind her by living an exemplary life.",
       "text_part2": "",
       "lead_ups": [
         "162b",
@@ -26537,7 +26537,7 @@ const PLOTTO_DATA = {
     },
     "947": {
       "id": "947",
-      "text": "B seeks to remain a good woman despite a corrupting, morally bankrupt environment around her",
+      "text": "B struggles to stay a good woman in a corrupt, morally bankrupt environment.",
       "text_part2": "",
       "lead_ups": [
         "96",
@@ -26557,7 +26557,7 @@ const PLOTTO_DATA = {
     },
     "948": {
       "id": "948",
-      "text": "B's parents, M-B and F-B, are looked down on as poor and disreputable, but B herself struggles for an education that will lift her out of the squalid poverty she was born into",
+      "text": "B's parents, M-B and F-B, are looked down on as poor and disreputable, but B struggles to get an education that will lift her out of the poverty she was born into.",
       "text_part2": "",
       "lead_ups": [
         "947",
@@ -26578,7 +26578,7 @@ const PLOTTO_DATA = {
     },
     "949a": {
       "id": "949a",
-      "text": "A's own restless whims, as he searches for happiness, lead him to stray from the strict path of duty",
+      "text": "In his search for happiness, A's restless whims lead him away from his duty.",
       "text_part2": "",
       "lead_ups": [
         "395",
@@ -26599,7 +26599,7 @@ const PLOTTO_DATA = {
     },
     "949b": {
       "id": "949b",
-      "text": "A is a police magistrate with lofty humanitarian ideals. A, a police magistrate who wishes to know more of the private lives of those who are brought before him for judgment, disguises himself as a 'bum' and plunges into the underworld",
+      "text": "A, a municipal judge, wants to understand the lives of the people who come before him in court. He disguises himself as a drifter and goes undercover in the underworld.",
       "text_part2": "",
       "lead_ups": [
         "246b",
@@ -26620,7 +26620,7 @@ const PLOTTO_DATA = {
     },
     "950": {
       "id": "950",
-      "text": "A doesn't understand the world as well as he thinks he does, and it holds him back. He believes he'd be happier as a lawyer than a doctor, a general rather than a private, his own boss rather than someone's employee, and that he could do more good outside the priesthood than in it",
+      "text": "A's poor grasp of the world holds him back. He's convinced he'd be happier as a lawyer than a doctor, a general than a private, or a boss than an employee, and that he could do more good outside the priesthood.",
       "text_part2": "",
       "lead_ups": [
         "1082b",
@@ -26642,7 +26642,7 @@ const PLOTTO_DATA = {
     },
     "951": {
       "id": "951",
-      "text": "A wants to escape his tortured conscience, but the only way out will bring suffering and ruin.",
+      "text": "A can't live with his guilt, but the only way to find peace is to confess, and confessing will bring him suffering and ruin.",
       "text_part2": "",
       "lead_ups": [
         "68",
@@ -26663,7 +26663,7 @@ const PLOTTO_DATA = {
     },
     "952": {
       "id": "952",
-      "text": "A's ambition, one that's necessary to his happiness, is to disappear from everyone who knows him. He leaves his coat on a cliff at the seaside, drops his hat in a stunted tree below, and vanishes from the life he once knew",
+      "text": "A believes he can only be happy if he disappears from everyone who knows him. He leaves his coat on a seaside cliff and his hat in a stunted tree below, and vanishes from his old life.",
       "text_part2": "",
       "lead_ups": [
         "465",
@@ -26704,7 +26704,7 @@ const PLOTTO_DATA = {
     },
     "954": {
       "id": "954",
-      "text": "A, through some trick of imagination, becomes dissatisfied with his life and surroundings. Discontented and rebellious, he just wishes to be happy",
+      "text": "A only wants to be happy, but he lets his imagination run free and grows dissatisfied and rebellious toward his life and surroundings.",
       "text_part2": "",
       "lead_ups": [
         "106",
@@ -26723,7 +26723,7 @@ const PLOTTO_DATA = {
     },
     "955": {
       "id": "955",
-      "text": "A, a highwayman, is robbing the mails. He opens a letter that falls into his hands, and discovers information that sends him on an altruistic undertaking",
+      "text": "A, a criminal in the middle of a crime, comes across a letter or note and reads it. What it says sends him off to help someone in trouble.",
       "text_part2": "",
       "modern_equivalent": "A, a thief, opens a letter that falls into his hands, and discovers information that sends him on an errand to do good",
       "lead_ups": [
@@ -26745,7 +26745,7 @@ const PLOTTO_DATA = {
     },
     "956": {
       "id": "956",
-      "text": "B volunteers to nurse a sick person, A-8, when no one else will undertake the work. A-8 is ill of a disease that is contagious and deadly. B, nursing A-8, contracts a contagious disease and dies",
+      "text": "B volunteers to nurse A-8 when no one else will, though his illness is contagious and deadly. She catches it from him and dies.",
       "text_part2": "",
       "lead_ups": [
         "279",
@@ -26763,7 +26763,7 @@ const PLOTTO_DATA = {
     },
     "957a": {
       "id": "957a",
-      "text": "A becomes so wealthy and powerful that, blinded by arrogance and his own mistaken ideals, he asks: 'Is there any god greater than I?'",
+      "text": "A becomes so wealthy and powerful that, blinded by arrogance, he begins to think he is greater than God.",
       "text_part2": "",
       "lead_ups": [
         "898",
@@ -26782,7 +26782,7 @@ const PLOTTO_DATA = {
     },
     "957b": {
       "id": "957b",
-      "text": "A is a general in the army. A, a general in the army, is engaged in an unimportant venture, and he is so absorbed in it that he gives no attention to the attacking enemy. A's troops are defeated",
+      "text": "A, a general, gets so wrapped up in an unimportant pursuit that he pays no attention to the enemy's attack, and his troops are defeated.",
       "text_part2": "",
       "lead_ups": [
         "902"
@@ -26799,8 +26799,9 @@ const PLOTTO_DATA = {
     },
     "957c": {
       "id": "957c",
-      "text": "A is captain of a steamship, racing across the Atlantic in an attempt to cut down the time of the passage. A refuses to delay his important venture long enough to rescue A-4, a person in distress and facing death",
+      "text": "A, a steamship captain racing across the Atlantic, refuses to stop for A-4, who is adrift in a small boat and facing death.",
       "text_part2": "",
+      "modern_equivalent": "A, racing a deadline in a ship, helicopter or other craft, refuses to divert for A-4, who is stranded at sea or on an island and facing death.",
       "lead_ups": [
         "692",
         "719b"
@@ -26817,7 +26818,7 @@ const PLOTTO_DATA = {
     },
     "958": {
       "id": "958",
-      "text": "A rejects the common belief that poverty causes unhappiness, believing instead that it's the true source of happiness. He struggles against every effort to make him wealthy",
+      "text": "A refuses to accept that poverty causes unhappiness. He believes it's the true source of happiness and resists every attempt to make him rich.",
       "text_part2": "",
       "lead_ups": [
         "748",
@@ -26838,7 +26839,7 @@ const PLOTTO_DATA = {
     },
     "959": {
       "id": "959",
-      "text": "A, held back by systemic barriers, aspires to the same opportunities everyone else takes for granted",
+      "text": "A is held back by barriers (systemic or personal) and longs for the same opportunities everyone else takes for granted.",
       "text_part2": "",
       "lead_ups": [
         "861",
@@ -26859,7 +26860,7 @@ const PLOTTO_DATA = {
     },
     "960a": {
       "id": "960a",
-      "text": "A is a soldier, eager to fight but who is commanded to retreat before a superior force of the enemy. A receives orders from his superiors which he considers discreditable",
+      "text": "A is a soldier who wants to fight, but his superiors order him to retreat from a stronger enemy force. He considers the order dishonorable.",
       "text_part2": "",
       "lead_ups": [
         "922a",
@@ -26878,7 +26879,7 @@ const PLOTTO_DATA = {
     },
     "960b": {
       "id": "960b",
-      "text": "A is a general in the army. A, a general, when the enemy attack, is engaged in an unimportant venture, and he is so absorbed in it that he will not give it up. A's troops are defeated",
+      "text": "A, a general, gets so wrapped up in an unimportant pursuit that he won't give it up even when the enemy attacks, and his troops are defeated.",
       "text_part2": "",
       "lead_ups": [
         "902"
@@ -26896,7 +26897,7 @@ const PLOTTO_DATA = {
     },
     "961": {
       "id": "961",
-      "text": "A's pride rebels against losing his family's land to poverty",
+      "text": "A is too proud to accept losing his family's land to poverty, so he'll do whatever it takes to save it.",
       "text_part2": "",
       "lead_ups": [
         "606",
@@ -26914,7 +26915,7 @@ const PLOTTO_DATA = {
     },
     "962": {
       "id": "962",
-      "text": "B, who finds her happiness in a beautiful garden, learns that the garden is about to be destroyed",
+      "text": "B finds her happiness in a beautiful garden, but she learns it's about to be destroyed.",
       "text_part2": "",
       "lead_ups": [
         "740",
@@ -26934,7 +26935,7 @@ const PLOTTO_DATA = {
     },
     "963": {
       "id": "963",
-      "text": "A exchanges his low ideals for higher ones, and struggles in vain to live up to them. Even though he never quite achieves his goal, the effort itself changes him for the better",
+      "text": "A decides to live by higher principles and keeps falling short, but the struggle itself changes him for the better.",
       "text_part2": "",
       "lead_ups": [
         "322b",
@@ -26956,7 +26957,7 @@ const PLOTTO_DATA = {
     },
     "964a": {
       "id": "964a",
-      "text": "A learns of an old prophecy and, without quite realizing it, starts trying to become like the legendary figure at the heart of it",
+      "text": "A learns of an old prophecy and, without realizing it, begins to model himself on the legendary figure at its center.",
       "text_part2": "",
       "lead_ups": [
         "839",
@@ -26976,7 +26977,7 @@ const PLOTTO_DATA = {
     },
     "964b": {
       "id": "964b",
-      "text": "A, a transgressor, returns to his home as an Unknown after a long absence, and meets his daughter, D-A. A, a transgressor, learning that his daughter, D-A, thinks he is dead, and that his character was high and noble, does not reveal his identity but leaves D-A happy in her mistaken ideals",
+      "text": "A, a man with a shameful past, returns home unrecognized after a long absence and meets his daughter, D-A. She thinks he's dead and remembers him as a good and noble man, so he keeps his identity secret and lets her go on believing it.",
       "text_part2": "",
       "lead_ups": [
         "540",
@@ -26996,7 +26997,7 @@ const PLOTTO_DATA = {
     },
     "965": {
       "id": "965",
-      "text": "A's one desire is to win a great honor he doesn't actually deserve, and he feels he can't be happy without it",
+      "text": "A is sure he can't be happy without winning a great honor, but he doesn't have the talent or the character to earn it.",
       "text_part2": "",
       "lead_ups": [
         "1060",
@@ -27017,7 +27018,7 @@ const PLOTTO_DATA = {
     },
     "966": {
       "id": "966",
-      "text": "A has set his heart on achieving something beyond his abilities, and his happiness depends on succeeding. Options include: [1] writing a great poem, [2] becoming a famous composer, [3] proving that science can overcome the limits of heredity, [4] painting a great picture, or [5] performing an act of great daring",
+      "text": "A is determined to achieve something beyond his abilities, and his happiness depends on succeeding: [1] creating a great work of art, [2] making a lasting scientific discovery, [3] performing an act of great daring, or [4] some other great feat.",
       "text_part2": "",
       "lead_ups": [
         "539a",
@@ -27037,7 +27038,7 @@ const PLOTTO_DATA = {
     },
     "967": {
       "id": "967",
-      "text": "A has been mysteriously absent from his home for long years. A, for many years mysteriously absent from his home, seeks a happy renewal of old ties by returning suddenly and unheralded to his native place",
+      "text": "A disappeared from his hometown for years without explanation. He returns unannounced, hoping to reconnect with the people he left behind.",
       "text_part2": "",
       "lead_ups": [
         "770a",
@@ -27061,7 +27062,7 @@ const PLOTTO_DATA = {
     },
     "968": {
       "id": "968",
-      "text": "A is a young man with lofty ideals, hungry for every kind of experience life can offer, searching for the best and noblest way to live",
+      "text": "A is a young romantic hungry for adventure and searching for a way to live that's honorable and worthwhile.",
       "text_part2": "",
       "lead_ups": [
         "926",
@@ -27083,7 +27084,7 @@ const PLOTTO_DATA = {
     },
     "969": {
       "id": "969",
-      "text": "A, who toils in the city, longs for open fields and the sound of birdsong",
+      "text": "A works hard in the city but longs for open fields and the sound of birdsong.",
       "text_part2": "",
       "lead_ups": [
         "620",
@@ -27103,7 +27104,7 @@ const PLOTTO_DATA = {
     },
     "970": {
       "id": "970",
-      "text": "A befriends any strangers who may be in need of assistance, often neglecting his own family in carrying out his generous ventures",
+      "text": "A helps any stranger in need, often at the expense of his own family.",
       "text_part2": "",
       "lead_ups": [
         "922a",
@@ -27126,7 +27127,7 @@ const PLOTTO_DATA = {
     },
     "971": {
       "id": "971",
-      "text": "A believes solitude the greatest of human blessings. A, believing solitude to be the greatest of human blessings, encounters difficulties in his search for it",
+      "text": "A believes solitude is life's greatest gift, but he has trouble finding it.",
       "text_part2": "",
       "lead_ups": [
         "322b",
@@ -27149,7 +27150,7 @@ const PLOTTO_DATA = {
     },
     "972": {
       "id": "972",
-      "text": "A is a ne'er-do-well, while his friend, A-2, has made something of himself. A resolves, whatever it costs him, to save his friend from a looming misfortune",
+      "text": "A has never amounted to much, while his friend A-2 has built a good life. When disaster threatens A-2, A resolves to save him at any cost.",
       "text_part2": "",
       "lead_ups": [
         "922b",
@@ -27171,7 +27172,7 @@ const PLOTTO_DATA = {
     },
     "973": {
       "id": "973",
-      "text": "A, an outsider, fights against the superstitious panic gripping a community during a calamity, holding firm to reason and calm when everyone around him is losing both",
+      "text": "A, an outsider, stays calm and rational while a community in crisis gives in to superstitious panic.",
       "text_part2": "",
       "lead_ups": [
         "650",
@@ -27191,7 +27192,7 @@ const PLOTTO_DATA = {
     },
     "974": {
       "id": "974",
-      "text": "B, reared in the slums of a large city and seeking her ideal of happiness in the woods and open fields, comes finally to live in a drab, cheerless countryside",
+      "text": "B grew up in the slums of a large city and seeks happiness in the woods and open fields, but she's disappointed to find the countryside drab and cheerless, nothing like she imagined.",
       "text_part2": "",
       "lead_ups": [
         "969",
@@ -27212,7 +27213,7 @@ const PLOTTO_DATA = {
     },
     "975": {
       "id": "975",
-      "text": "B is in failing health and her days numbered. B, in failing health and her days numbered, feels that she cannot die happy until she sees again her native place, and re-visits the well-remembered haunts of her childhood",
+      "text": "B is dying, and she feels she can't die happy until she sees her hometown again and revisits the places she remembers from childhood.",
       "text_part2": "",
       "lead_ups": [
         "741",
@@ -27231,7 +27232,7 @@ const PLOTTO_DATA = {
     },
     "976": {
       "id": "976",
-      "text": "B believes that the practice of the religious virtues is the crying need of the world, and seeks by her own life to exemplify her convictions",
+      "text": "B believes the world needs people who practice their faith, and she tries to set an example by how she lives.",
       "text_part2": "",
       "lead_ups": [
         "145",
@@ -27253,7 +27254,7 @@ const PLOTTO_DATA = {
     },
     "977a": {
       "id": "977a",
-      "text": "B is determined to protect the honor of her family, but she can do so only by following the path of relentless duty",
+      "text": "B is determined to protect her family's honor, but doing so demands difficult, painful sacrifices.",
       "text_part2": "",
       "lead_ups": [
         "992",
@@ -27272,7 +27273,7 @@ const PLOTTO_DATA = {
     },
     "977b": {
       "id": "977b",
-      "text": "B's brother, BR-B, has committed a crime. B, apprised of a crime committed by her brother, BR-B, informs the police and has BR-B arrested",
+      "text": "B turns in her brother, BR-B, to the police after learning he's committed a crime.",
       "text_part2": "",
       "lead_ups": [
         "977a",
@@ -27291,7 +27292,7 @@ const PLOTTO_DATA = {
     },
     "978": {
       "id": "978",
-      "text": "B's mother, M-B, cherishes the fixed desire to give B a good education. B and her mother, M-B, are penniless, and B has to work to support the two of them",
+      "text": "B has to work to support both herself and her mother, M-B, who dreams of giving her a good education.",
       "text_part2": "",
       "lead_ups": [
         "668",
