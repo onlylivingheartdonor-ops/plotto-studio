@@ -763,7 +763,7 @@ const PLOTTO_DATA = {
     "1h": {
       "id": "1h",
       "text": "A quarrels with his sweetheart, B, and fears he's losing her love",
-      "text_part2": "Afraid of losing B, A fakes taking poison to make it look like he tried to end his life",
+      "text_part2": "Afraid of losing B, A pretends to have taken poison, hoping to bring her running to his side",
       "lead_ups": [
         "43",
         "101b",
@@ -1054,8 +1054,8 @@ const PLOTTO_DATA = {
     },
     "6a": {
       "id": "6a",
-      "text": "Traveling down the road, A drops a purse of money without noticing",
-      "text_part2": "B, who has long wanted to meet A, finds the purse and returns it to him, and the two fall in love",
+      "text": "A drops his wallet while out and about and doesn't notice.",
+      "text_part2": "B, who has wanted to meet him for a long time, finds it, returns it to him, and the two fall in love.",
       "lead_ups": [
         "14b",
         "101b"
@@ -1216,8 +1216,9 @@ const PLOTTO_DATA = {
     },
     "9c": {
       "id": "9c",
-      "text": "B's cattle ranch was left to her by her father, and every man she hires as foreman ends up falling for her sooner or later, and gets let go",
-      "text_part2": "B hires A as foreman on her ranch, and he promises to keep things professional and not fall for her, but B falls for him anyway, and is glad to eventually learn that winning her love was his goal in taking the job all along",
+      "text": "B runs the cattle ranch her father left her, and every foreman she hires falls for her sooner or later and is fired.",
+      "text_part2": "B hires A as foreman. He promises to keep things professional, but B falls for him instead, and is glad to learn later that winning her love was his goal in taking the job all along.",
+      "modern_equivalent": "B inherited her father's farm, and every farm manager she hires falls for her sooner or later and is fired. B hires A. He promises to keep things professional, but B falls for him instead, and is glad to learn later that winning her love was his goal in taking the job all along.",
       "lead_ups": [
         "83",
         "84a"
@@ -1516,8 +1517,8 @@ const PLOTTO_DATA = {
     },
     "15b": {
       "id": "15b",
-      "text": "B, a plain young maid working long hours in service, secretly adores A",
-      "text_part2": "A has no idea that B is in love with him",
+      "text": "B, a plain young woman of humble means, secretly adores A",
+      "text_part2": "A has no idea she is in love with him",
       "lead_ups": [
         "29",
         "32"
@@ -2228,8 +2229,9 @@ const PLOTTO_DATA = {
     },
     "35": {
       "id": "35",
-      "text": "B, a plain girl with no romantic prospects, is talked into accepting an escort to a dance by her friend B-2, a man, A, she's never met",
+      "text": "B, a plain girl with no romantic prospects, is talked by her friend B-2 into going to a dance with A, whom she has never met",
       "text_part2": "",
+      "modern_equivalent": "B, a plain girl with no romantic prospects, is talked by her friend B-2 into a blind date with A, whom she has never met",
       "lead_ups": [
         "32",
         "10b"
