@@ -29153,7 +29153,7 @@ const PLOTTO_DATA = {
     },
     "1057a": {
       "id": "1057a",
-      "text": "A, young and unmarried, assumes temporary charge of an infant, CH, for a woman stranger, B-4. A, volunteering to care for an infant, CH, for a woman stranger, B-4, finds himself with CH on his hands when B-4 fails to return",
+      "text": "A, a young bachelor, agrees to watch B-4's infant, CH, while she steps away. B-4 doesn't return, and A has to keep CH.",
       "text_part2": "",
       "lead_ups": [
         "152a",
@@ -29174,7 +29174,7 @@ const PLOTTO_DATA = {
     },
     "1057b": {
       "id": "1057b",
-      "text": "A borrows an infant, CH, from a married friend, A-2, to carry out an unusual venture",
+      "text": "A borrows an infant, CH, from his married friend, A-2, for a scheme that requires a child.",
       "text_part2": "",
       "lead_ups": [
         "490b",
@@ -29196,7 +29196,7 @@ const PLOTTO_DATA = {
     },
     "1058": {
       "id": "1058",
-      "text": "A lightly assumes a task to oblige his friend, A-2. A, assuming a venture to oblige his friend, A-2, finds it completely beyond his powers",
+      "text": "To oblige his friend, A-2, A casually takes on a task and discovers it is far beyond his abilities.",
       "text_part2": "",
       "lead_ups": [
         "982a",
@@ -29215,7 +29215,7 @@ const PLOTTO_DATA = {
     },
     "1059": {
       "id": "1059",
-      "text": "A, although simple minded and genuine, is awkward in speech and forward and uncouth in manner. A, in spite of certain character defects, seeks the friendship of A-4, but succeeds only in annoying A-4 and so fails of his purpose",
+      "text": "A is sincere and well-meaning but socially clumsy. His attempts to win A-4's friendship only annoy him.",
       "text_part2": "",
       "lead_ups": [
         "912a",
@@ -29234,7 +29234,7 @@ const PLOTTO_DATA = {
     },
     "1060": {
       "id": "1060",
-      "text": "A, a young man of mediocre abilities, is happy in considering himself a very superior person. A attempts audacious ventures, but his confidence has a way of leaving him 'flat' before the ventures are carried through to completion",
+      "text": "A, a young man of mediocre abilities, thinks himself a very superior person. He attempts audacious ventures, but his confidence deserts him before he can finish them.",
       "text_part2": "",
       "lead_ups": [
         "768",
@@ -29255,7 +29255,7 @@ const PLOTTO_DATA = {
     },
     "1061": {
       "id": "1061",
-      "text": "A is told by a clairvoyant that he has inherited the trait of cowardice. A's belief in the statement that he has inherited the trait of cowardice, makes a coward of him",
+      "text": "A, told by a psychic that he has inherited a streak of cowardice, believes it so completely that he turns into a coward.",
       "text_part2": "",
       "lead_ups": [
         "115",
@@ -29298,7 +29298,7 @@ const PLOTTO_DATA = {
     },
     "1063": {
       "id": "1063",
-      "text": "A's mistaken ideals are an obstacle to his advancement. A's ideal of labor is to do just enough to 'get by' and hold his job",
+      "text": "A believes in doing just enough to keep his job, and that attitude blocks his advancement.",
       "text_part2": "",
       "lead_ups": [
         "311",
@@ -29318,7 +29318,7 @@ const PLOTTO_DATA = {
     },
     "1064": {
       "id": "1064",
-      "text": "A makes the mistake of thinking himself a criminal; then he discovers that he is not a criminal. A has assumed the furtive manner of a criminal for so long that it has become habitual with him and he cannot act like an honest man",
+      "text": "A spends years acting like a criminal under the mistaken belief that he is one. Learning the truth doesn't help, since the furtive habits have become second nature.",
       "text_part2": "",
       "lead_ups": [
         "787",
@@ -29340,7 +29340,7 @@ const PLOTTO_DATA = {
     },
     "1065": {
       "id": "1065",
-      "text": "A, giving ten years of his life to a miserly uncle, U, in exchange for a college education, loses his ambition and drive. A's uncle, U, has promised A all that he has when he dies, but U dies a bankrupt; and A is thrown upon the world with abilities obscured and drive strangled",
+      "text": "In exchange for a college education, A spends ten years in the service of his miserly uncle, U, and his ambition withers. U has promised A his whole estate, but dies bankrupt, leaving A with no money and no drive.",
       "text_part2": "",
       "lead_ups": [
         "114",
@@ -29362,7 +29362,7 @@ const PLOTTO_DATA = {
     },
     "1066": {
       "id": "1066",
-      "text": "A, an escaped prisoner, finds it impossible to free himself of his handcuffs; and when, in desperation, he appeals for help to a stranger, A-4, A-4 notifies a police officer, A-6, and A is recaptured",
+      "text": "A, an escaped prisoner, can't get his handcuffs off. When he desperately asks a stranger, A-4, for help, A-4 alerts a police officer, A-6, and A is recaptured.",
       "text_part2": "",
       "lead_ups": [
         "610",
@@ -29383,7 +29383,7 @@ const PLOTTO_DATA = {
     },
     "1067": {
       "id": "1067",
-      "text": "B fails to understand how her fretful disposition makes herself and all around her unhappy. B, overhearing a conversation which brings home to her a bitter truth regarding her unpleasant disposition, alters her mental attitude and undergoes a beneficial character change",
+      "text": "B doesn't realize that her fretful disposition makes her and everyone around her unhappy. Overhearing a conversation, she faces the truth about herself and changes for the better.",
       "text_part2": "",
       "lead_ups": [
         "384",
@@ -29403,7 +29403,7 @@ const PLOTTO_DATA = {
     },
     "1068": {
       "id": "1068",
-      "text": "B comes to understand the evil of her selfish outlook upon life when one of her children, CH, dies",
+      "text": "B realizes how wrong her selfish outlook on life has been when one of her children, CH, dies.",
       "text_part2": "",
       "lead_ups": [
         "384",
@@ -29423,7 +29423,7 @@ const PLOTTO_DATA = {
     },
     "1069": {
       "id": "1069",
-      "text": "B, over the dead body of her daughter, D-B, experiences a psychic revelation that transforms her whole character",
+      "text": "Standing over the body of her daughter, D-B, B has a sudden revelation that transforms her whole character.",
       "text_part2": "",
       "lead_ups": [
         "378",
@@ -29446,7 +29446,7 @@ const PLOTTO_DATA = {
     },
     "1070": {
       "id": "1070",
-      "text": "A, on trial for murder, could establish an alibi and prove his innocence—but only by a dishonorable act. A could save his life by revealing a secret that would compromise the good name of B",
+      "text": "A, on trial for murder, could prove his innocence with an alibi, but only by dishonorably revealing a secret that would ruin B's good name.",
       "text_part2": "",
       "lead_ups": [
         "371",
@@ -29506,7 +29506,7 @@ const PLOTTO_DATA = {
     },
     "1073": {
       "id": "1073",
-      "text": "A, a successful business man, has an overwhelming desire to break away from commercial affairs and go adventuring in quest of Romance. Only the fear of public opinion restrains him",
+      "text": "A, a successful executive, dreams of dropping everything for a life of adventure, but he can't face what people would think.",
       "text_part2": "",
       "lead_ups": [
         "512",
@@ -29525,7 +29525,7 @@ const PLOTTO_DATA = {
     },
     "1074": {
       "id": "1074",
-      "text": "A, a writer, discovers that he is losing his grip on his reading public and is becoming unable to write salable material",
+      "text": "A, a writer, finds that his readers are drifting away and he can no longer produce work that sells.",
       "text_part2": "",
       "lead_ups": [
         "114",
@@ -29587,7 +29587,7 @@ const PLOTTO_DATA = {
     },
     "1076": {
       "id": "1076",
-      "text": "A, supposed to be a hoodlum, is transformed into a gentleman in an astonishingly short period of time. A, transformed almost over night from a hoodlum into a cultured gentleman, imparts to B, his friend, the secret of his surprising rehabilitation",
+      "text": "A, written off as a street thug, is transformed almost overnight into a cultured gentleman and tells his friend, B, how he did it.",
       "text_part2": "",
       "lead_ups": [
         "837",
@@ -29606,7 +29606,7 @@ const PLOTTO_DATA = {
     },
     "1077": {
       "id": "1077",
-      "text": "A calls at a pawnshop to redeem an object, X, pawned by his friend, A-2, who has died leaving the pledge unredeemed. A has lost the ticket of a pawned object, X, and the pawnbroker will not give up the pledge without the ticket",
+      "text": "A goes to a pawnshop to redeem an object, X, that his late friend, A-2, pawned. A has lost the pawn ticket, and the pawnbroker won't give up X without it.",
       "text_part2": "",
       "lead_ups": [
         "1385",
@@ -29629,7 +29629,7 @@ const PLOTTO_DATA = {
     },
     "1078": {
       "id": "1078",
-      "text": "A is obsessed with fear of a pursuing peril. A, obsessed with fear of a pursuing peril, seeks to gain contentment of mind",
+      "text": "A is haunted by fear of a danger that is pursuing him, and tries to find peace of mind.",
       "text_part2": "",
       "lead_ups": [
         "776",
@@ -29650,7 +29650,7 @@ const PLOTTO_DATA = {
     },
     "1079": {
       "id": "1079",
-      "text": "A's character weakness is betting; and he seems unable to conquer the failing although he invariably suffers loss",
+      "text": "A has a gambling problem. He always loses, but he can't seem to quit.",
       "text_part2": "",
       "lead_ups": [
         "127a",
@@ -29669,7 +29669,7 @@ const PLOTTO_DATA = {
     },
     "1080": {
       "id": "1080",
-      "text": "A, a reporter, assigned to 'cover' a certain story and finding it impossible, decides to write up an imaginary interview, pretending it is bona fide",
+      "text": "A, a reporter, can't get access to a story he's been assigned, so he invents an interview and passes it off as real.",
       "text_part2": "",
       "lead_ups": [
         "1092",
@@ -29687,7 +29687,7 @@ const PLOTTO_DATA = {
     },
     "1081": {
       "id": "1081",
-      "text": "A finds it beyond his power, in any ordinary manner, to secure a man of proven courage for a dangerous piece of work. A proceeds by a secret venture to find a man of courage",
+      "text": "A needs a man of proven courage for a dangerous job but can't find one by ordinary means, so he secretly sets up a test to find one.",
       "text_part2": "",
       "lead_ups": [
         "1129c"
@@ -29725,7 +29725,7 @@ const PLOTTO_DATA = {
     },
     "1082b": {
       "id": "1082b",
-      "text": "A lives in a strange lost community which is ruled by an idol of Fear. A seeks escape from a community ruled by Fear, but finds it difficult to develop sufficient courage to accomplish his purpose",
+      "text": "A lives in a lost community ruled by an idol of Fear. He longs to escape but struggles to find the courage to try.",
       "text_part2": "",
       "lead_ups": [
         "289",
@@ -29743,7 +29743,7 @@ const PLOTTO_DATA = {
     },
     "1083": {
       "id": "1083",
-      "text": "A lacks initiative, and the ability unaided to advance his material fortunes. A secures the help of B, a woman friend, to aid him in a difficult venture",
+      "text": "A lacks the initiative to get ahead on his own, so he enlists his friend B to help him with a difficult undertaking.",
       "text_part2": "",
       "lead_ups": [
         "114",
@@ -29806,7 +29806,7 @@ const PLOTTO_DATA = {
     },
     "1086": {
       "id": "1086",
-      "text": "A would like to achieve a lofty venture, but is so poor he cannot finance the undertaking",
+      "text": "A has a lofty goal but is too poor to pay for it.",
       "text_part2": "",
       "lead_ups": [
         "905",
@@ -29846,7 +29846,7 @@ const PLOTTO_DATA = {
     },
     "1088": {
       "id": "1088",
-      "text": "A's happiness is wrapped up in his ambition. A lacks ingenuity and the power to force circumstances to contribute their utmost in forwarding his undertakings",
+      "text": "A's whole happiness rests on achieving his ambition, but he doesn't have the resourcefulness to make things go his way.",
       "text_part2": "",
       "lead_ups": [
         "959",
@@ -29864,7 +29864,7 @@ const PLOTTO_DATA = {
     },
     "1089": {
       "id": "1089",
-      "text": "A seeks to find the relatives of CH, a foundling, of whom he has taken charge. A writes to government authorities sending a copy of a coat of arms found on a foundling, CH's, coat, but receives no information regarding CH",
+      "text": "A, who has taken charge of a foundling, CH, tries to find CH's relatives. He sends government authorities a copy of the coat of arms found on CH's coat, but learns nothing.",
       "text_part2": "",
       "lead_ups": [
         "914",
@@ -29901,7 +29901,7 @@ const PLOTTO_DATA = {
     },
     "1091": {
       "id": "1091",
-      "text": "A's knowledge of the profession he seeks to follow has been obtained solely by reading stories about it; he has had no practical experience",
+      "text": "A wants to enter a profession he knows only from reading stories about it, and he has no practical experience.",
       "text_part2": "",
       "lead_ups": [
         "950",
@@ -29919,7 +29919,7 @@ const PLOTTO_DATA = {
     },
     "1092": {
       "id": "1092",
-      "text": "A reaches a point in his chosen work where his ingenuity and drive grow stale and will not help him onward",
+      "text": "A reaches a point in his chosen work where his ingenuity and drive run dry, and he can't move forward.",
       "text_part2": "",
       "lead_ups": [
         "1060",
@@ -29939,7 +29939,7 @@ const PLOTTO_DATA = {
     },
     "1093": {
       "id": "1093",
-      "text": "A is considered a very inferior person intellectually. A, considered an inferior person intellectually, seeks to solve a mystery that has puzzled the most sagacious. [1] A cipher message in which the key word, or phrase, suggests its complement, as 'abide' suggests 'with me,' 'silver threads' suggests 'gold,' 'when you and I were young' suggests 'Maggie,' etc. [2] A message written in bars of music, the music suggesting words of a song that yield the message",
+      "text": "A, written off as intellectually inferior, tries to solve a mystery that has stumped the cleverest minds. [1] A cipher message in which the key word or phrase suggests its complement, as 'twinkle twinkle' suggests 'little star,' 'happy birthday' suggests 'to you,' etc. [2] A message written in bars of music, the music suggesting words of a song that yield the message.",
       "text_part2": "",
       "lead_ups": [
         "1444",
@@ -29961,7 +29961,7 @@ const PLOTTO_DATA = {
     },
     "1094": {
       "id": "1094",
-      "text": "A is a celebrity; and the written requests for his autograph become so numerous that they interfere seriously with his work",
+      "text": "A is a celebrity, and requests for his autograph pile up until they seriously interfere with his work.",
       "text_part2": "",
       "lead_ups": [
         "900",
@@ -29979,7 +29979,7 @@ const PLOTTO_DATA = {
     },
     "1095": {
       "id": "1095",
-      "text": "A seeks to free himself from certain meddlesome influences that interfere seriously with the practice of his profession",
+      "text": "A tries to free himself from meddlesome influences that seriously interfere with his professional work.",
       "text_part2": "",
       "lead_ups": [
         "71a",
@@ -30020,7 +30020,7 @@ const PLOTTO_DATA = {
     },
     "1097a": {
       "id": "1097a",
-      "text": "A has a cherished ambition which he cannot realize because he is hampered with certain obligations. A's obligation, which prevented him from realizing a cherished ambition, passes, but the habit of excusing himself from initiative on account of the obligation remains, and his cherished venture is never undertaken",
+      "text": "A's obligations keep him from pursuing a lifelong ambition. They finally pass, but he is so used to excusing himself from taking initiative that the ambition is never pursued.",
       "text_part2": "",
       "lead_ups": [
         "990",
@@ -30039,7 +30039,7 @@ const PLOTTO_DATA = {
     },
     "1097b": {
       "id": "1097b",
-      "text": "A, for good reasons, poses as a criminal. In doing so, he finds himself up against some of his high-society friends, who are running a swindling scheme protected by corrupt police",
+      "text": "A poses as a criminal for a good cause and discovers that some of his high-society friends are running a swindle with corrupt police protecting them.",
       "text_part2": "",
       "lead_ups": [
         "1021b",
@@ -30059,7 +30059,7 @@ const PLOTTO_DATA = {
     },
     "1098": {
       "id": "1098",
-      "text": "A is a subordinate, and considered mentally inferior. A, a subordinate, attacks a problem that defies solution by his superiors, and solves it, thereby winning just recognition and preferment",
+      "text": "A, a subordinate written off as mentally inferior, solves a problem that has defeated his superiors and earns well-deserved recognition and promotion.",
       "text_part2": "",
       "lead_ups": [
         "115",
@@ -30083,7 +30083,7 @@ const PLOTTO_DATA = {
     },
     "1099": {
       "id": "1099",
-      "text": "B holds a position many assume she's not suited for; to be taken seriously, she adopts a plainer, more severe persona to mask the qualities others use to underestimate her. [1] B is a professor of higher mathematics in a large college. [2] B has charge of the book department in a large department store. [3] B is the librarian in a large public library. [4] B has been elected to a political office usually filled by someone of the opposite sex",
+      "text": "B holds a position many assume she's not suited for; to be taken seriously, she adopts a plainer, more severe persona to mask the qualities others use to underestimate her. [1] B is a professor of higher mathematics in a large college. [2] B manages a large bookstore. [3] B is the librarian in a large public library. [4] B has been elected to a political office traditionally held by a man",
       "text_part2": "",
       "lead_ups": [
         "32",
@@ -30125,7 +30125,7 @@ const PLOTTO_DATA = {
     },
     "1101": {
       "id": "1101",
-      "text": "A thinks he hasn't got the talent/is in the wrong circumstances to run his business honestly, so he resorts to dishonest methods",
+      "text": "A believes he lacks the talent, or is in the wrong circumstances, to run his business honestly, so he turns to dishonest methods.",
       "text_part2": "",
       "lead_ups": [
         "111",
@@ -30163,7 +30163,7 @@ const PLOTTO_DATA = {
     },
     "1103": {
       "id": "1103",
-      "text": "A, an elderly writer who runs out of ideas, copies material which his friend, A-2, another writer long dead, wrote in his younger days",
+      "text": "A, an elderly writer who has run out of ideas, plagiarizes work that his friend, A-2, another writer long dead, wrote in his youth.",
       "text_part2": "",
       "lead_ups": [
         "1074",
@@ -30227,7 +30227,7 @@ const PLOTTO_DATA = {
     },
     "1106": {
       "id": "1106",
-      "text": "B, of humble station in life, yearns for social prestige. B pretends that she is entertaining a duke, AX",
+      "text": "B, from a modest background, longs for social status and pretends to be entertaining a duke, AX.",
       "text_part2": "",
       "lead_ups": [
         "740",
@@ -30248,8 +30248,9 @@ const PLOTTO_DATA = {
     },
     "1107a": {
       "id": "1107a",
-      "text": "A, on one side of the Atlantic, must arrive on the other side at a certain time or he will lose a rich inheritance. A, pursuing an important venture, catches a swift steamer for a hurried trip across the Atlantic",
+      "text": "A must cross the Atlantic by a certain deadline or lose a rich inheritance, so he books passage on a swift steamer for a hurried trip.",
       "text_part2": "",
+      "modern_equivalent": "A must cross the Atlantic by a set deadline or lose a rich inheritance, and every delay along the way could cost him everything.",
       "lead_ups": [
         "117",
         "1432",
@@ -30266,7 +30267,7 @@ const PLOTTO_DATA = {
     },
     "1107b": {
       "id": "1107b",
-      "text": "A applies for the position of butler in the home of wealthy A-9. A, applying to A-9 for a job, is asked for references as to character and ability, and is referred by A to wealthy A-4",
+      "text": "A applies for a job as butler in the home of wealthy A-9. When A-9 asks for references on his character and ability, A sends him to wealthy A-4.",
       "text_part2": "",
       "lead_ups": [
         "606",
@@ -30285,7 +30286,7 @@ const PLOTTO_DATA = {
     },
     "1108": {
       "id": "1108",
-      "text": "A is so preoccupied with business affairs that, while he intends writing to his son, SN, he somehow never gets around to it",
+      "text": "A is so absorbed in business that he keeps meaning to get in touch with his son, SN, but never does.",
       "text_part2": "",
       "lead_ups": [
         "675",
@@ -30304,7 +30305,7 @@ const PLOTTO_DATA = {
     },
     "1109": {
       "id": "1109",
-      "text": "A, a simple rural man, comes to the city in pursuit of his enemy, A-3. His fascination with the city makes him forget the reason he came",
+      "text": "A, a country man, comes to the city in pursuit of his enemy, A-3, but is so fascinated by the city that he forgets why he came.",
       "text_part2": "",
       "lead_ups": [
         "1314",
@@ -30367,7 +30368,7 @@ const PLOTTO_DATA = {
     },
     "1111b": {
       "id": "1111b",
-      "text": "A, reading detective stories, is fired with a desire to become a detective. A, highly confident of his own ability, takes up a line of work with which he has had no practical experience",
+      "text": "Reading detective stories makes A want to be a detective. Sure of his own ability, he takes up the work without a day of experience.",
       "text_part2": "",
       "lead_ups": [
         "1091",
@@ -30391,7 +30392,7 @@ const PLOTTO_DATA = {
     },
     "1112": {
       "id": "1112",
-      "text": "A finds that his obligations as a 'quack' doctor are too difficult for his powers",
+      "text": "A, pretending to be a doctor, finds the demands of the role beyond his abilities.",
       "text_part2": "",
       "lead_ups": [
         "756",
@@ -30434,7 +30435,7 @@ const PLOTTO_DATA = {
     },
     "1114": {
       "id": "1114",
-      "text": "A, private secretary to A-9, knows that A-9 is jealously guarding some weighty secret. A's curiosity gets the better of him and he meddles with the personal affairs of A-9",
+      "text": "A, private secretary to A-9, knows that A-9 is jealously guarding a weighty secret. A's curiosity gets the better of him, and he starts digging into A-9's personal affairs.",
       "text_part2": "",
       "lead_ups": [
         "949a",
@@ -30454,7 +30455,7 @@ const PLOTTO_DATA = {
     },
     "1115": {
       "id": "1115",
-      "text": "A seeks to be loyal to his friend, A-2, but certain conditions render it difficult",
+      "text": "A tries to remain loyal to his friend, A-2, but events put his loyalty to the test.",
       "text_part2": "",
       "lead_ups": [
         "1021b"
@@ -30476,8 +30477,9 @@ const PLOTTO_DATA = {
     },
     "1116": {
       "id": "1116",
-      "text": "A is hastening across the ocean on a fast steamer in order to carry out an important venture. A, engaged in an important venture, is delayed in mid-ocean by an accident to his steamer; the vessel's wireless is out of commission and A faces failure in a pet undertaking",
+      "text": "A is hurrying across the ocean on a fast steamer to carry out an important venture when an accident leaves the ship stalled in mid-ocean. With the wireless out of commission, A faces failure in his pet undertaking.",
       "text_part2": "",
+      "modern_equivalent": "A is crossing the ocean on a fast ship to carry out an important undertaking. An accident leaves the ship stalled mid-ocean with its communications down, and A's pet project faces failure.",
       "lead_ups": [
         "97",
         "100",
@@ -30497,7 +30499,7 @@ const PLOTTO_DATA = {
     },
     "1117": {
       "id": "1117",
-      "text": "A, a somnambulist, deceives himself in a certain venture by opposing, in an unconscious state, all the efforts of his waking moments",
+      "text": "A, a sleepwalker, sabotages his own venture by opposing, in his sleep, all his waking efforts.",
       "text_part2": "",
       "lead_ups": [
         "1389a",
@@ -30516,7 +30518,7 @@ const PLOTTO_DATA = {
     },
     "1118": {
       "id": "1118",
-      "text": "B, a banker's wife, trying to fit in with the social conventions of a farming community, finds her efforts embarrassing and distasteful",
+      "text": "B, a banker's wife, tries to fit in with a farming community but finds the effort embarrassing and unpleasant.",
       "text_part2": "",
       "lead_ups": [
         "974",
@@ -30575,7 +30577,7 @@ const PLOTTO_DATA = {
     },
     "1121": {
       "id": "1121",
-      "text": "B is ambitious to 'get ahead,' to advance herself in her chosen line of work; but she has difficulties that are disheartening",
+      "text": "B wants to advance in her chosen career, but she runs into one discouraging obstacle after another.",
       "text_part2": "",
       "lead_ups": [
         "766",
@@ -30614,7 +30616,7 @@ const PLOTTO_DATA = {
     },
     "1123": {
       "id": "1123",
-      "text": "A, brother of SR-A and her only living relative, is poor, while SR-A is wealthy and unmarried. A, poor, will not inherit the money of his wealthy sister, SR-A if she marries, as she seems likely to do",
+      "text": "A's sister, SR-A, is wealthy and unmarried, and A, her only living relative, is poor. If she marries, as she seems likely to, he will not inherit her money.",
       "text_part2": "",
       "lead_ups": [
         "111",
@@ -30633,7 +30635,7 @@ const PLOTTO_DATA = {
     },
     "1124": {
       "id": "1124",
-      "text": "A, in his absent-minded moments, mechanically draws odd designs on a piece of paper, unaware of what he is doing, or that it may have an adverse effect upon some of his secret ventures",
+      "text": "A, in his absent-minded moments, mechanically doodles odd designs on scrap paper, unaware that they could give away his secrets.",
       "text_part2": "",
       "lead_ups": [
         "1177",
@@ -30759,7 +30761,7 @@ const PLOTTO_DATA = {
     },
     "1128b": {
       "id": "1128b",
-      "text": "A is in a mine when a charge of giant powder explodes prematurely. A loses his eyesight in a powder explosion",
+      "text": "A is in a mine when dynamite explodes prematurely, and he loses his eyesight.",
       "text_part2": "",
       "lead_ups": [
         "898",
@@ -30777,7 +30779,7 @@ const PLOTTO_DATA = {
     },
     "1129a": {
       "id": "1129a",
-      "text": "A desires a certain object, X; but X is in the hands of A-4, who guards it carefully",
+      "text": "A wants an object, X, but A-4 has it and guards it carefully.",
       "text_part2": "",
       "lead_ups": [
         "1217a",
@@ -30799,7 +30801,7 @@ const PLOTTO_DATA = {
     },
     "1129b": {
       "id": "1129b",
-      "text": "A's cattle have been stolen by A-5, a notorious 'rustler' whose very name inspires fear in the law-abiding. A seeks a courageous person who will recover property that has been stolen from him",
+      "text": "A's cattle have been stolen by A-5, a notorious rustler whose very name inspires fear in the law-abiding. A looks for a courageous person to get them back.",
       "text_part2": "",
       "lead_ups": [
         "1298",
@@ -30839,7 +30841,7 @@ const PLOTTO_DATA = {
     },
     "1130": {
       "id": "1130",
-      "text": "A, a doctor, who is about to leave his office on a night emergency call, is made a prisoner by mysterious strangers, AX, AX, AX, and spirited away",
+      "text": "A, a doctor, is about to leave his office on a night emergency call when he is seized by mysterious strangers, AX, AX and AX, and carried off.",
       "text_part2": "",
       "lead_ups": [
         "926",
@@ -30878,7 +30880,7 @@ const PLOTTO_DATA = {
     },
     "1132": {
       "id": "1132",
-      "text": "A's character weakness is superstition. A is so superstitious that it prevents him from winning success in his ventures",
+      "text": "A's superstition is so strong that it keeps him from succeeding in his ventures.",
       "text_part2": "",
       "lead_ups": [
         "887b",
@@ -30919,7 +30921,7 @@ const PLOTTO_DATA = {
     },
     "1134": {
       "id": "1134",
-      "text": "A, a very ordinary young man, suddenly becomes afflicted with megalomania, and his character is completely changed. A, who was timid and shirked initiative, undergoes a character change which impels him to rush audaciously into the most difficult undertakings",
+      "text": "A, a very ordinary young man, is suddenly seized by delusions of grandeur. Once timid and unwilling to take initiative, he now rushes audaciously into the most difficult undertakings.",
       "text_part2": "",
       "lead_ups": [
         "1418b",
@@ -30941,7 +30943,7 @@ const PLOTTO_DATA = {
     },
     "1135a": {
       "id": "1135a",
-      "text": "B, in the hands of crooks, A-5, A-5, A-5, and being forced to do their will, is tortured by having A, the man she loves, threatened with death by one of the crooks who is 'drawing a bead' on A from behind a window curtain (or, as it later developed, A was not outside the house at all, and not in any danger)",
+      "text": "Crooks, A-5, A-5 and A-5, force B to do their will by threatening A, the man she loves. One of them claims to be taking aim at A from behind a window curtain, but A is actually elsewhere and in no danger.",
       "text_part2": "",
       "lead_ups": [
         "737a",
@@ -30961,7 +30963,7 @@ const PLOTTO_DATA = {
     },
     "1135b": {
       "id": "1135b",
-      "text": "B, alone and in a strange bedroom, discovers a man, AX, dead in the bed. B is forced to battle for her honor with A-5 when finding herself trapped in a room",
+      "text": "B, alone in a strange bedroom, discovers a man, AX, dead in the bed. Trapped in the room, she has to fight off an attack by A-5.",
       "text_part2": "",
       "lead_ups": [
         "645",
@@ -30982,7 +30984,7 @@ const PLOTTO_DATA = {
     },
     "1136": {
       "id": "1136",
-      "text": "B sends a telegram to her maid, B-7, to 'Come at once'. B, intending to send a telegram to her maid, B-7, through error addresses the message to A",
+      "text": "B means to send her maid, B-7, a message saying 'Come at once,' but mistakenly addresses it to A.",
       "text_part2": "",
       "lead_ups": [
         "41a",
@@ -31005,7 +31007,7 @@ const PLOTTO_DATA = {
     },
     "1137a": {
       "id": "1137a",
-      "text": "B is in mortal danger at sea \u2014 lost the oars in a fog, or caught in an undertow while swimming \u2014 and tries to reach A, at a distance, through the occult methods they've experimented with before",
+      "text": "B is stranded and in mortal danger, far from A, and tries to reach him through the psychic methods they've experimented with before.",
       "text_part2": "",
       "lead_ups": [
         "890",
@@ -31026,7 +31028,7 @@ const PLOTTO_DATA = {
     },
     "1137b": {
       "id": "1137b",
-      "text": "B, in poor health, is ordered by her doctor to leave the city and live in the country. B, city bred, undergoes unpleasant experiences when she goes to the country to live",
+      "text": "B, in poor health, is ordered by her doctor to leave the city and live in the country. City-bred, she has a string of unpleasant experiences there.",
       "text_part2": "",
       "lead_ups": [
         "677",
@@ -31045,7 +31047,7 @@ const PLOTTO_DATA = {
     },
     "1138": {
       "id": "1138",
-      "text": "A seeks professionally to secure a desired object, X, from B. A, seeking to secure a desired object, X, from B, finds the object so dearly prized because of family associations that B will not part with it at any price",
+      "text": "A, in a professional capacity, tries to buy an object, X, from B, who refuses to sell at any price because of its family associations.",
       "text_part2": "",
       "lead_ups": [
         "1129a",
