@@ -17889,7 +17889,7 @@ const PLOTTO_DATA = {
     },
     "595": {
       "id": "595",
-      "text": "A exercises mistaken judgment in forwarding a certain undertaking. A loses his initiative, his drive and his ambition, and becomes merely a cog in the wheels of his employer",
+      "text": "A makes a serious misjudgment about his future. He loses his initiative, drive and ambition and becomes just a cog in his employer's machine.",
       "text_part2": "",
       "lead_ups": [
         "935",
@@ -17911,7 +17911,7 @@ const PLOTTO_DATA = {
     },
     "596": {
       "id": "596",
-      "text": "A, discovering a closely-guarded secret, is hounded by a guilty persecutor, A-5, until his life is made miserable",
+      "text": "A discovers A-5's guilty secret, and A-5 hounds him until his life is miserable.",
       "text_part2": "",
       "lead_ups": [
         "612",
@@ -17932,7 +17932,7 @@ const PLOTTO_DATA = {
     },
     "597": {
       "id": "597",
-      "text": "A's chauffeur, A-7, driving A's car by A's orders at a high rate of speed, apparently injures a pedestrian, A-8. A, when his car apparently injures a pedestrian, seeks to evade legal consequences by having his chauffeur, A-7, drive on at speed",
+      "text": "A orders his driver, A-7, to speed on after the car apparently hits a pedestrian, A-8, so A can avoid legal trouble.",
       "text_part2": "",
       "lead_ups": [
         "898",
@@ -17956,7 +17956,7 @@ const PLOTTO_DATA = {
     },
     "598": {
       "id": "598",
-      "text": "A, an author, impersonates the crook hero of a story he's writing, hoping to pick up real situations and some 'local color' for it. A, a novelist, impersonates the hero of a story he's writing and gets caught up in an unpleasant complication",
+      "text": "A, a novelist, impersonates the crook hero of his own story, hoping to pick up real situations and firsthand detail. Instead, he gets caught up in trouble.",
       "text_part2": "",
       "lead_ups": [
         "1074",
@@ -17979,7 +17979,7 @@ const PLOTTO_DATA = {
     },
     "599": {
       "id": "599",
-      "text": "To help out his friend, A-2, A acts against his own principles, with unpleasant results. A puts on A-2's mask and costume and takes his place at a carnival, since A-2 has been suddenly called away on urgent business and promised to return soon. A is against masquerades on principle, and when A-2 doesn't come back, he's in a real bind",
+      "text": "To help his friend A-2, A, who is against masquerades on principle, takes his place at a masquerade in A-2's mask and costume while A-2 is called away on urgent business. When A-2 doesn't come back, A is in a real bind.",
       "text_part2": "",
       "lead_ups": [
         "442",
@@ -18003,7 +18003,7 @@ const PLOTTO_DATA = {
     },
     "600": {
       "id": "600",
-      "text": "A, in a foreign seaport and seeking to return at night to his steamer, loses his way and finds himself in the lawless slums",
+      "text": "In a foreign port at night, A gets lost on his way back to his ship and ends up in a rough, dangerous part of town.",
       "text_part2": "",
       "lead_ups": [
         "647",
@@ -18026,7 +18026,7 @@ const PLOTTO_DATA = {
     },
     "601": {
       "id": "601",
-      "text": "A, seeking to help his friend, A-2, lends him all his money. A's friend, A-2, fails to repay money borrowed from A and A is left penniless",
+      "text": "A lends his friend A-2 all his money to help him out, but A-2 never pays it back, and A is left penniless.",
       "text_part2": "",
       "lead_ups": [
         "111",
@@ -18049,7 +18049,7 @@ const PLOTTO_DATA = {
     },
     "602": {
       "id": "602",
-      "text": "A, a pugilist, loses a ring battle and all the money he has wagered on himself",
+      "text": "A, a fighter, loses a match and all the money he bet on himself.",
       "text_part2": "",
       "lead_ups": [
         "176c",
@@ -18071,7 +18071,7 @@ const PLOTTO_DATA = {
     },
     "603a": {
       "id": "603a",
-      "text": "A suffers defeat because his friend, A-2, doesn't hold up his end of a certain venture",
+      "text": "A is defeated because his friend, A-2, doesn't come through for him.",
       "text_part2": "",
       "lead_ups": [
         "1273",
@@ -18096,7 +18096,7 @@ const PLOTTO_DATA = {
     },
     "603b": {
       "id": "603b",
-      "text": "A and his friend, A-2, are attacked by robbers in a lonely wood. A's friend, A-2, receives a wound from which he dies",
+      "text": "A and his friend, A-2, are attacked by robbers in an isolated spot, and A-2 is fatally wounded.",
       "text_part2": "",
       "lead_ups": [
         "169",
@@ -18116,7 +18116,7 @@ const PLOTTO_DATA = {
     },
     "603c": {
       "id": "603c",
-      "text": "A and his friend, A-2, on horseback, are swimming a flooded river. A-2 is struck by a piece of floating drift, but A rescues him and gets him to the river bank. A-2 is so badly injured that he dies",
+      "text": "While A and his friend, A-2, are crossing a flooded river, A-2 is hit by floating debris and badly hurt. A gets him to shore, but he dies.",
       "text_part2": "",
       "lead_ups": [
         "770b",
@@ -18136,7 +18136,7 @@ const PLOTTO_DATA = {
     },
     "603d": {
       "id": "603d",
-      "text": "A and his friend, A-2, are wandering afoot in the desert. A-2 is injured and their water supply fails. A's friend, A-2, dies from injuries and hardships",
+      "text": "A and his friend, A-2, are on foot in the desert. A-2 is hurt, and with no water left, he dies.",
       "text_part2": "",
       "lead_ups": [
         "906",
@@ -18160,7 +18160,7 @@ const PLOTTO_DATA = {
     },
     "604": {
       "id": "604",
-      "text": "A works for A-8, a man he trusts completely. One morning he arrives at the office to find it swarming with federal agents, A-6 and A-6 — his employer, A-8, has been running a mail fraud scheme",
+      "text": "A trusts his employer, A-8, completely. One morning A arrives at work to find federal agents, A-6 and A-6, raiding the office. A-8 has been running a massive fraud.",
       "text_part2": "",
       "lead_ups": [
         "299",
@@ -18180,7 +18180,7 @@ const PLOTTO_DATA = {
     },
     "605": {
       "id": "605",
-      "text": "A, stricken with fever in a wilderness country, is attended by an old woman, B. A, falling ill in a wilderness country, is attended by an old woman, B, to whom years before, he had taught a fake method of healing",
+      "text": "A falls ill with a fever in a remote area and is nursed by an old woman, B. Years before, he sold her a dangerous fake cure, and now he doesn't know what she's giving him.",
       "text_part2": "",
       "lead_ups": [
         "652a",
@@ -18201,7 +18201,7 @@ const PLOTTO_DATA = {
     },
     "606": {
       "id": "606",
-      "text": "A invests all his money in a certain venture. It fails, and he is left deeply in debt",
+      "text": "A invests all his money in a business. It fails, and he is left deeply in debt.",
       "text_part2": "",
       "lead_ups": [
         "114",
@@ -18223,7 +18223,7 @@ const PLOTTO_DATA = {
     },
     "607": {
       "id": "607",
-      "text": "A and his friend, A-2, explorers, are alone in the jungle. A's friend, A-2, goes insane from eating the berries of a strange plant, and makes a murderous attack upon A",
+      "text": "A and his friend, A-2, explorers, are alone in the jungle. A-2 eats the berries of a strange plant, goes berserk and tries to kill A.",
       "text_part2": "",
       "lead_ups": [
         "937",
@@ -18242,7 +18242,7 @@ const PLOTTO_DATA = {
     },
     "608": {
       "id": "608",
-      "text": "A, traveling in an unfamiliar area, is arrested as a suspected criminal when police discover burglar's tools in his bag \u2014 which turns out not to be his.",
+      "text": "A, traveling in an unfamiliar area, is arrested when police find burglary tools in his bag. The bag isn't his.",
       "text_part2": "",
       "lead_ups": [
         "652a",
@@ -18264,7 +18264,7 @@ const PLOTTO_DATA = {
     },
     "609": {
       "id": "609",
-      "text": "A, temporarily in charge of two mischievous children, CH-1 and CH-2, finds himself in more trouble than he can handle",
+      "text": "A babysits two troublemaking children, CH-1 and CH-2, and quickly finds he's in over his head.",
       "text_part2": "",
       "lead_ups": [
         "196",
@@ -18284,7 +18284,7 @@ const PLOTTO_DATA = {
     },
     "610": {
       "id": "610",
-      "text": "A is a fugitive from justice, hunted by A-6, an officer of the law. A is in a trap in the town of X. He can escape only by passing through the towns of Y or Z, and detectives, A-6 and A-6, are watching for him in both places",
+      "text": "A, a fugitive, is trapped in a town. There are only two ways out, and detectives, A-6 and A-6, are watching both.",
       "text_part2": "",
       "lead_ups": [
         "654",
@@ -18306,7 +18306,7 @@ const PLOTTO_DATA = {
     },
     "611a": {
       "id": "611a",
-      "text": "A's youthful mistakes, made carelessly rather than out of malice, are what's given him a bad name back home",
+      "text": "A's careless mistakes as a young man have given him a bad name.",
       "text_part2": "",
       "lead_ups": [
         "249",
@@ -18325,7 +18325,7 @@ const PLOTTO_DATA = {
     },
     "611b": {
       "id": "611b",
-      "text": "A talks his father, F-A, into advancing him his inheritance early. He leaves home, blows through his money living wildly, and eventually comes back poor and full of regret",
+      "text": "A talks his father, F-A, into giving him his inheritance early. He leaves home, blows through the money living wildly, and eventually comes back poor and full of regret.",
       "text_part2": "",
       "lead_ups": [
         "949a",
@@ -18344,7 +18344,7 @@ const PLOTTO_DATA = {
     },
     "612": {
       "id": "612",
-      "text": "A gets a letter of recommendation forged from his friend, A-2, and uses it to introduce A-5 into his own social circle. Vouching for A-5 this way, A discovers that A-5 is a crooked gambler using A's introduction to swindle A's friends",
+      "text": "A receives a letter of recommendation from his friend A-2 about A-5, but A-5 has forged it. A introduces A-5 to his friends and soon discovers he's swindling them.",
       "text_part2": "",
       "lead_ups": [
         "658",
@@ -18365,7 +18365,7 @@ const PLOTTO_DATA = {
     },
     "613": {
       "id": "613",
-      "text": "A, given to altruistic ventures, befriends a tramp, A-5. A befriends a tramp, A-5; and A-5, taking advantage of A's hospitality, steals valuable property from him",
+      "text": "A, a generous man, takes in a homeless man, A-5. A-5 takes advantage of A's hospitality and steals valuable property from him.",
       "text_part2": "",
       "lead_ups": [
         "926",
@@ -18385,7 +18385,7 @@ const PLOTTO_DATA = {
     },
     "614": {
       "id": "614",
-      "text": "A loses a valuable diamond, X. A loses a valuable diamond, X, in a place where there is a flock of chickens, and he insists that the chickens must be killed, one by one, until the diamond is found. The chickens are all killed. A loses a valuable diamond, X, and has his suspicions as to where it can be found, but discovers that his suspicions are unfounded",
+      "text": "A loses a valuable diamond, X, in a yard full of chickens. Convinced one of them swallowed it, he has the whole flock killed, only to find that it wasn't there.",
       "text_part2": "",
       "lead_ups": [
         "709",
@@ -18407,7 +18407,7 @@ const PLOTTO_DATA = {
     },
     "615": {
       "id": "615",
-      "text": "A, a coward and a braggart, is maneuvered into a dangerous test — he'll either have to eat his words or prove himself. Nearly beside himself with fear, he sets out to face it",
+      "text": "A, a coward who brags about his courage, is pushed into a dangerous test. He'll have to either back down and eat his words or prove himself. Terrified, he sets out to face it anyway.",
       "text_part2": "",
       "lead_ups": [
         "1g",
@@ -18430,7 +18430,7 @@ const PLOTTO_DATA = {
     },
     "616": {
       "id": "616",
-      "text": "A has confided to B the combination of his safe, X. A, confiding to B the combination of his safe, X, brings danger to B",
+      "text": "A trusts B with the combination to his safe, X, and by doing so puts her in danger.",
       "text_part2": "",
       "lead_ups": [
         "679",
@@ -18453,7 +18453,7 @@ const PLOTTO_DATA = {
     },
     "617": {
       "id": "617",
-      "text": "A embarrasses himself by not knowing high society's customs — he unpacks his own satchel when a servant, A-7, is supposed to do it for him. Mortified by the faux pas, he tries to save face",
+      "text": "Out of his depth among the wealthy, A makes an embarrassing blunder that shows he doesn't know their etiquette. Mortified, he tries to save face.",
       "text_part2": "",
       "lead_ups": [
         "2a",
@@ -18476,7 +18476,7 @@ const PLOTTO_DATA = {
     },
     "618": {
       "id": "618",
-      "text": "A is bored by certain duties he is obliged to perform. A, bored by certain duties he is obliged to perform, finds a way out—with unpleasant results",
+      "text": "A is bored by his duties, so he finds a way out of them, with unpleasant results.",
       "text_part2": "",
       "lead_ups": [
         "1063",
@@ -18498,7 +18498,7 @@ const PLOTTO_DATA = {
     },
     "619": {
       "id": "619",
-      "text": "A loses all his life's savings. A plans to take his own life, but fate intervenes",
+      "text": "A loses his life savings and plans to take his own life, but something unexpected stops him.",
       "text_part2": "",
       "lead_ups": [
         "601",
@@ -18523,7 +18523,7 @@ const PLOTTO_DATA = {
     },
     "620": {
       "id": "620",
-      "text": "A loses his job. He brings the misfortune on himself by stepping outside the bounds of duty to chase an ambition of his own",
+      "text": "A loses his job because he neglects his duties to chase an ambition of his own.",
       "text_part2": "",
       "lead_ups": [
         "113",
@@ -18547,7 +18547,7 @@ const PLOTTO_DATA = {
     },
     "621": {
       "id": "621",
-      "text": "A is swindled out of his life's savings by A-5. A, swindled out of his life's savings by A-5, is about to take his own life when his lost money is returned to him by a mysterious person, AX. AX, a mysterious 'righter of wrongs,' at the point of a gun takes from A-5 money out of which A-5 has swindled A and restores the money to A",
+      "text": "A is swindled out of his life savings by A-5 and is about to take his own life when a mysterious stranger, AX, takes the money back from A-5 by force and returns it to him.",
       "text_part2": "",
       "lead_ups": [
         "127a",
@@ -18569,7 +18569,7 @@ const PLOTTO_DATA = {
     },
     "622": {
       "id": "622",
-      "text": "A mistakenly supposes his son, SN, to have perished in a tragic accident",
+      "text": "A mistakenly believes his son, SN, died in an accident.",
       "text_part2": "",
       "lead_ups": [
         "611a",
@@ -18594,7 +18594,7 @@ const PLOTTO_DATA = {
     },
     "623": {
       "id": "623",
-      "text": "A becomes a suspect when illegal goods are found in his possession - though he is completely innocent.",
+      "text": "A becomes a suspect when illegal goods are found in his possession, though he is completely innocent.",
       "text_part2": "",
       "lead_ups": [
         "109",
@@ -18619,7 +18619,7 @@ const PLOTTO_DATA = {
     },
     "624": {
       "id": "624",
-      "text": "A considers himself a transgressor until he discovers that his supposed transgression was never committed",
+      "text": "A thinks he's guilty of a wrong, until he learns that it never happened.",
       "text_part2": "",
       "lead_ups": [
         "597",
@@ -18645,7 +18645,7 @@ const PLOTTO_DATA = {
     },
     "625": {
       "id": "625",
-      "text": "A sparks in B a powerful longing to leave the city and go back to live in the country. This couldn't be further from A's own plans, since he needs a business opportunity from B, one that can only happen in the city, and with her help",
+      "text": "A needs a business deal from B, one that can only happen in the city. But without meaning to, he makes her long to leave the city and go back to the country.",
       "text_part2": "",
       "lead_ups": [
         "1202a",
@@ -18666,7 +18666,7 @@ const PLOTTO_DATA = {
     },
     "626": {
       "id": "626",
-      "text": "A, running a scientific experiment, unintentionally causes his daughter, D, a serious injury",
+      "text": "A's scientific experiment goes awry, seriously injuring his daughter, D.",
       "text_part2": "",
       "lead_ups": [
         "959",
@@ -18686,7 +18686,7 @@ const PLOTTO_DATA = {
     },
     "627": {
       "id": "627",
-      "text": "A unintentionally causes the death of B. A, seeking to save B by giving her an antidote for a certain poison, causes her death",
+      "text": "B is poisoned, and A gives her what he hopes is the antidote, but it kills her.",
       "text_part2": "",
       "lead_ups": [
         "416",
@@ -18707,9 +18707,9 @@ const PLOTTO_DATA = {
     },
     "628": {
       "id": "628",
-      "text": "A, in need of money to finance a venture, holds up a stage. In the process, A discovers that B, who knows and recognizes him, is one of the passengers",
+      "text": "A, in need of money, holds up a stage. In the process, he discovers that B, who recognizes him, is one of the passengers.",
       "text_part2": "",
-      "modern_equivalent": "A, in desperate need of money, commits a crime. In the process, he discovers that B, who knows and recognizes him, is present",
+      "modern_equivalent": "A, in need of money, robs a bank. He discovers that B, who recognizes him, is one of the customers.",
       "lead_ups": [
         "111",
         "522",
@@ -18733,7 +18733,7 @@ const PLOTTO_DATA = {
     },
     "629": {
       "id": "629",
-      "text": "A has his 'double,' A-2, take his place in an important venture. A finds himself ruined, and his reputation gone, when his double, A-2, bungles an important venture while posing as A",
+      "text": "A sends his double, A-2, to an important meeting in his place. A-2 botches it, and A's reputation is ruined.",
       "text_part2": "",
       "lead_ups": [
         "711a",
@@ -18754,7 +18754,7 @@ const PLOTTO_DATA = {
     },
     "630": {
       "id": "630",
-      "text": "A tries to beat the crooked A-5 at his own game, but A-2, the ally he trusted, betrays him and he loses",
+      "text": "A tries to turn the tables on the crook A-5, but A-2, the ally he trusted, betrays him, and A loses.",
       "text_part2": "",
       "lead_ups": [
         "1226",
@@ -18775,7 +18775,7 @@ const PLOTTO_DATA = {
     },
     "631": {
       "id": "631",
-      "text": "A is ruined when his appeal to his supposed friend, A-2, for financial aid, is denied",
+      "text": "A is ruined when his supposed friend, A-2, refuses to help him financially.",
       "text_part2": "",
       "lead_ups": [
         "461",
@@ -18794,7 +18794,7 @@ const PLOTTO_DATA = {
     },
     "632": {
       "id": "632",
-      "text": "A, in desperate danger, appeals to A-4 for rescue. A-4 refuses, since saving A would mean a delay that could hurt his business interests, so he lets A die",
+      "text": "A, in desperate danger, begs A-4 to rescue him, but A-4 refuses because a delay would hurt his business, and A dies.",
       "text_part2": "",
       "lead_ups": [
         "687",
@@ -18814,7 +18814,7 @@ const PLOTTO_DATA = {
     },
     "633": {
       "id": "633",
-      "text": "A blurs truth and delusion while seriously investigating a psychic mystery, and eventually loses his mind",
+      "text": "A's serious investigation of a paranormal mystery blurs the line between truth and delusion, and he eventually loses his mind.",
       "text_part2": "",
       "lead_ups": [
         "1338",
@@ -18837,7 +18837,7 @@ const PLOTTO_DATA = {
     },
     "634": {
       "id": "634",
-      "text": "A, imagining he sees a fast motor car almost upon him, leaps in front of a car that is not imaginary and is instantly killed",
+      "text": "Fleeing a car that isn't there, A leaps in front of one that is, and is killed instantly.",
       "text_part2": "",
       "lead_ups": [
         "130",
@@ -18857,7 +18857,7 @@ const PLOTTO_DATA = {
     },
     "635": {
       "id": "635",
-      "text": "A, falsely suspected of a crime, is finally cleared when the real criminal, A-5, confesses",
+      "text": "A, falsely suspected of a crime, is finally cleared when the real criminal, A-5, confesses.",
       "text_part2": "",
       "lead_ups": [
         "249",
@@ -18880,7 +18880,7 @@ const PLOTTO_DATA = {
     },
     "636": {
       "id": "636",
-      "text": "A is a professional burglar who throws caution to the winds in one of his burglaries. A, a burglar, breaks into a house that is quarantined. A contracts a contagious disease",
+      "text": "A, a professional burglar, breaks into a quarantined house and catches the contagious disease inside.",
       "text_part2": "",
       "lead_ups": [
         "763",
@@ -18901,7 +18901,7 @@ const PLOTTO_DATA = {
     },
     "637": {
       "id": "637",
-      "text": "A audaciously robs an ancient temple of its treasure. He's caught red-handed and turned over to the law for punishment",
+      "text": "A boldly steals a priceless treasure, but is caught red-handed and turned over to the police.",
       "text_part2": "",
       "lead_ups": [
         "778",
@@ -18923,7 +18923,7 @@ const PLOTTO_DATA = {
     },
     "638": {
       "id": "638",
-      "text": "A, ruined financially, turns to drink and dies of it",
+      "text": "A, ruined financially, turns to drink and dies of it.",
       "text_part2": "",
       "lead_ups": [
         "259-2",
@@ -18941,7 +18941,7 @@ const PLOTTO_DATA = {
     },
     "639": {
       "id": "639",
-      "text": "A is abducted by A-5 and held for ransom. A, abducted by A-5 and held for ransom, is a meddlesome, disagreeable person and his family and friends are glad to be rid of him and will not pay the ransom. A, abducted by A-5 and held for ransom, makes A-5's life so miserable that he pays a round sum to have A taken off his hands",
+      "text": "A-5 kidnaps A for ransom, but A is so annoying that his family and friends won't pay. A makes A-5's life so miserable that A-5 pays him to leave.",
       "text_part2": "",
       "lead_ups": [
         "758",
@@ -18965,7 +18965,7 @@ const PLOTTO_DATA = {
     },
     "640": {
       "id": "640",
-      "text": "A is tricked by B in a certain venture. A, tricked by B in a certain venture, dies when the trickery is discovered",
+      "text": "B tricks A into a risky scheme, and the discovery of her trick costs him his life.",
       "text_part2": "",
       "lead_ups": [
         "126",
@@ -18986,7 +18986,7 @@ const PLOTTO_DATA = {
     },
     "641": {
       "id": "641",
-      "text": "B, trying to make a home for her widowed father, F-B, is neglected and cruelly treated by F-B",
+      "text": "B tries to make a home for her widowed father, F-B, but he neglects and mistreats her.",
       "text_part2": "",
       "lead_ups": [
         "285",
@@ -19008,7 +19008,7 @@ const PLOTTO_DATA = {
     },
     "642": {
       "id": "642",
-      "text": "To satisfy her vanity, B borrows a valuable ornament from her wealthy friend, B-2, then loses it. B and her husband, A, who are poor, are forced to work hard and go without for years to replace what she borrowed and lost",
+      "text": "To satisfy her vanity, B borrows a valuable piece of jewelry from her wealthy friend, B-2, and loses it. B and her husband, A, who are poor, spend years working and scrimping to replace it.",
       "text_part2": "",
       "lead_ups": [
         "491b",
@@ -19029,7 +19029,7 @@ const PLOTTO_DATA = {
     },
     "643": {
       "id": "643",
-      "text": "B, tired and unable to get a hotel room in a big city, wanders through the lobby and nearby rooms. It's very late, and unfamiliar with her surroundings, she finds a dark, empty room with comfortable chairs and large mirrors, and falls asleep in one of them. She doesn't wake until morning, and is horrified to realize how it will look that she spent the night there",
+      "text": "B, unable to find a hotel room in a big city late at night, takes a room at a place she thinks is a hotel. In the morning she discovers it's a brothel and tries to sneak out without being seen.",
       "text_part2": "",
       "lead_ups": [
         "60",
@@ -19048,7 +19048,7 @@ const PLOTTO_DATA = {
     },
     "644": {
       "id": "644",
-      "text": "B innocently befriends a stranger, A-4, and it later turns out that A-4 is a political fugitive that government agents, led by A-6, are doing everything they can to capture. If A-6 knew that B had helped A-4, she'd be treated as his accomplice and suffer for it",
+      "text": "B innocently befriends a stranger, A-4, who turns out to be a political fugitive hunted by government agents led by A-6. If A-6 learns that B helped him, she'll be treated as his accomplice.",
       "text_part2": "",
       "lead_ups": [
         "147",
@@ -19070,7 +19070,7 @@ const PLOTTO_DATA = {
     },
     "645": {
       "id": "645",
-      "text": "B finds herself, innocently and through error, a prisoner at night in a bedroom not her own. B, caught innocently in a compromising situation, discovers a state of affairs that renders her dilemma tragic",
+      "text": "B, through an innocent mistake, is trapped at night in a bedroom that isn't hers. She makes a discovery there that makes her situation far worse.",
       "text_part2": "",
       "lead_ups": [
         "737b",
@@ -19089,7 +19089,7 @@ const PLOTTO_DATA = {
     },
     "646": {
       "id": "646",
-      "text": "B befriends an Unknown, AX, in a spirit of altruism. B discovers that AX, an Unknown whom she has befriended, is a notorious criminal who is being hunted by the police",
+      "text": "Out of kindness, B befriends a stranger, AX, who turns out to be a notorious criminal hunted by the police.",
       "text_part2": "",
       "lead_ups": [
         "147",
@@ -19110,7 +19110,7 @@ const PLOTTO_DATA = {
     },
     "647": {
       "id": "647",
-      "text": "B, looking for honest work, is given bad advice by her supposed friend, A-5, and finds herself in disreputable circumstances, being forced to do work that she finds repellant.",
+      "text": "B, looking for honest work, takes bad advice from her supposed friend, A-5, and ends up forced into a disreputable job she finds repellent.",
       "text_part2": "",
       "lead_ups": [
         "279",
@@ -19129,7 +19129,7 @@ const PLOTTO_DATA = {
     },
     "648": {
       "id": "648",
-      "text": "B is unjustly accused of transgression \u2014 found in a suspicious environment, or with incriminating property in her possession",
+      "text": "B is falsely accused of a crime after she's found somewhere suspicious or with incriminating evidence in her possession.",
       "text_part2": "",
       "lead_ups": [
         "645",
@@ -19152,7 +19152,7 @@ const PLOTTO_DATA = {
     },
     "649": {
       "id": "649",
-      "text": "B, sister of BR-B, unintentionally causes his death while trying to keep him from disgracing their family",
+      "text": "In trying to keep her brother, BR-B, from disgracing the family, B accidentally causes his death.",
       "text_part2": "",
       "lead_ups": [
         "628",
@@ -19174,7 +19174,7 @@ const PLOTTO_DATA = {
     },
     "650": {
       "id": "650",
-      "text": "A, cast away among a hostile people who've never seen him before, has his life spared when a ventriloquist's trick convinces his captors he's some kind of god",
+      "text": "A, stranded among a hostile people who've never seen him before, has his life spared when a ventriloquist's trick convinces his captors he's a god.",
       "text_part2": "",
       "lead_ups": [
         "687",
@@ -19195,7 +19195,7 @@ const PLOTTO_DATA = {
     },
     "651": {
       "id": "651",
-      "text": "A, a fugitive from justice trying to avoid capture, finds himself cornered, with sheriffs, A-6, A-6, A-6, seemingly closing in from every direction. He takes refuge in a house that turns out to be a place of mystery",
+      "text": "A, a fugitive, finds himself cornered, with police, A-6, A-6 and A-6, seemingly closing in from every direction. He takes refuge in a house that turns out to hold a mystery.",
       "text_part2": "",
       "lead_ups": [
         "1193",
@@ -19215,7 +19215,7 @@ const PLOTTO_DATA = {
     },
     "652a": {
       "id": "652a",
-      "text": "A is caught in an unpleasant complication, and disaster threatens him unless he is crafty enough to devise plans for his own safety",
+      "text": "A is caught in a bad situation, and disaster threatens him unless he's clever enough to find a way out.",
       "text_part2": "",
       "lead_ups": [
         "651",
@@ -19238,7 +19238,7 @@ const PLOTTO_DATA = {
     },
     "652b": {
       "id": "652b",
-      "text": "A, the idol of his people, is about to lose a contest of strength and skill to A-3, his rival. Competing openly with A-3, A prevents him from winning by falling from a cliff, apparently by accident, and losing his life",
+      "text": "A, a beloved champion, is about to lose to his rival, A-3, in a contest of strength and skill. To keep A-3 from winning, he stages a fatal fall from a cliff that looks like an accident.",
       "text_part2": "",
       "lead_ups": [
         "180",
@@ -19256,7 +19256,7 @@ const PLOTTO_DATA = {
     },
     "653": {
       "id": "653",
-      "text": "A, held in an inescapable trap by his captor, A-5, desperately seeks to free himself through ingenuity.",
+      "text": "A is held captive by A-5 with no apparent way out, and he desperately tries to outwit him.",
       "text_part2": "",
       "lead_ups": [
         "651",
@@ -19281,7 +19281,7 @@ const PLOTTO_DATA = {
     },
     "654": {
       "id": "654",
-      "text": "A, facing misfortune, seeks desperately to evade disaster",
+      "text": "A, facing misfortune, desperately tries to avoid disaster.",
       "text_part2": "",
       "lead_ups": [
         "40a",
@@ -19311,7 +19311,7 @@ const PLOTTO_DATA = {
     },
     "655": {
       "id": "655",
-      "text": "A is held up at gunpoint by a robber, A-5. He tries to stall instead of handing over his valuables, and A-5 shoots and seriously wounds him",
+      "text": "A is robbed at gunpoint by A-5. He hesitates instead of handing over his valuables, and A-5 shoots and seriously wounds him.",
       "text_part2": "",
       "lead_ups": [
         "600",
@@ -19332,7 +19332,7 @@ const PLOTTO_DATA = {
     },
     "656": {
       "id": "656",
-      "text": "A's family estate has been heavily mortgaged, and he's about to lose the property. By hook or crook, he tries to save his family's land from foreclosure",
+      "text": "A is about to lose his family's heavily mortgaged estate to foreclosure, and he'll do whatever it takes to save it.",
       "text_part2": "",
       "lead_ups": [
         "751",
@@ -19354,7 +19354,7 @@ const PLOTTO_DATA = {
     },
     "657": {
       "id": "657",
-      "text": "A is a person of real ability, but an outsider among his peers. Playing in a football game, he falls under an unfair suspicion of treachery. Innocent of any wrongdoing, he sets out to clear his name through a subtle venture",
+      "text": "A is talented but an outsider on his team. He's wrongly suspected of betraying them during a game, and he sets out to clear his name with a clever plan.",
       "text_part2": "",
       "lead_ups": [
         "23c",
@@ -19374,7 +19374,7 @@ const PLOTTO_DATA = {
     },
     "658": {
       "id": "658",
-      "text": "A, well-respected in his community, worries that unusual circumstances might discredit his character. He works to protect a reputation now under threat",
+      "text": "A is well respected in his community, and when unusual circumstances threaten his reputation, he works to protect it.",
       "text_part2": "",
       "lead_ups": [
         "612",
@@ -19399,7 +19399,7 @@ const PLOTTO_DATA = {
     },
     "659": {
       "id": "659",
-      "text": "B's mother, M-B, is a widow in poor health. M-B's life hangs on a change of climate, but she and her daughter, B, are penniless. B is desperately determined to do something, anything, to raise money to help her mother, M-B",
+      "text": "B's widowed mother, M-B, is in poor health, and her life depends on moving to a better climate, but they're penniless. B is desperately determined to do anything to raise the money.",
       "text_part2": "",
       "lead_ups": [
         "10a",
@@ -19422,7 +19422,7 @@ const PLOTTO_DATA = {
     },
     "660a": {
       "id": "660a",
-      "text": "A, a professional man, is captured in his office at night by mysterious strangers, A-4, A-4, A-4, blindfolded and taken to a secret place. A, spirited away by A-4, A-4, A-4, is compelled to perform a professional service",
+      "text": "A, a professional, is seized in his office at night by mysterious strangers, A-4, A-4 and A-4. They blindfold him, take him to a secret place and force him to use his professional skills.",
       "text_part2": "",
       "lead_ups": [
         "1248",
@@ -19442,7 +19442,7 @@ const PLOTTO_DATA = {
     },
     "660b": {
       "id": "660b",
-      "text": "A, captured by enemies of B, is threatened with death by A-5 in an attempt to extort from him a secret of B's. A, threatened with death by A-5 in an attempt to force him to reveal a secret of B's, defies A-5 to do his worst",
+      "text": "A is captured by B's enemies, led by A-5, who threatens him with death unless he reveals a secret of B's. A refuses and dares him to do his worst.",
       "text_part2": "",
       "lead_ups": [
         "646",
@@ -19464,7 +19464,7 @@ const PLOTTO_DATA = {
     },
     "661": {
       "id": "661",
-      "text": "A, wealthy and powerful, goes alone to bathe in a mountain stream. A is robbed by AX, who secretly puts on A's clothes, takes his horse and flees",
+      "text": "A, wealthy and powerful, goes swimming alone in a remote spot. AX secretly puts on A's clothes, takes his car and flees.",
       "text_part2": "",
       "lead_ups": [
         "898",
@@ -19483,7 +19483,7 @@ const PLOTTO_DATA = {
     },
     "662": {
       "id": "662",
-      "text": "A helps A-2 secure treasure in a secret place. A, helping A-2 secure treasure in a secret place, is abandoned to die in a deep pit by A-2 who makes off alone with the treasure",
+      "text": "A helps A-2 get to a hidden treasure. A-2 traps A there, leaves him to die and makes off with the treasure alone.",
       "text_part2": "",
       "lead_ups": [
         "1394",
@@ -19503,7 +19503,7 @@ const PLOTTO_DATA = {
     },
     "663": {
       "id": "663",
-      "text": "A's deadly enemy, A-3, has him completely at his mercy, and there's nothing left for A to do but make the best of a bad situation",
+      "text": "A's enemy, A-3, has him at his mercy, and all A can do is make the best of it.",
       "text_part2": "",
       "lead_ups": [
         "654",
@@ -19522,7 +19522,7 @@ const PLOTTO_DATA = {
     },
     "664": {
       "id": "664",
-      "text": "A suddenly finds himself locked in a room in a strange house. Trapped with no way out, he tries to stay calm and make peace with his situation",
+      "text": "A suddenly finds himself locked in a room in an unfamiliar house. With no way out, he tries to stay calm.",
       "text_part2": "",
       "lead_ups": [
         "130",
@@ -19546,7 +19546,7 @@ const PLOTTO_DATA = {
     },
     "665": {
       "id": "665",
-      "text": "B is leading an exemplary life and trying honestly to live down an unfortunate past. Her transgression is revealed by A-3, who knew her previously",
+      "text": "B is living an exemplary life, honestly trying to live down an unfortunate past. A-3, who knew her before, reveals her secret.",
       "text_part2": "",
       "lead_ups": [
         "557a",
@@ -19565,7 +19565,7 @@ const PLOTTO_DATA = {
     },
     "666": {
       "id": "666",
-      "text": "B knows the combination of A's safe; and she knows, also, that there is a small fortune in jewels in the safe. Crooks, led by A-5, threaten B with violence in an attempt to force her to open the safe",
+      "text": "B knows the combination to A's safe, which holds a small fortune in jewels. Crooks led by A-5 threaten her with violence unless she opens it.",
       "text_part2": "",
       "lead_ups": [
         "27",
@@ -19587,7 +19587,7 @@ const PLOTTO_DATA = {
     },
     "667": {
       "id": "667",
-      "text": "B will seriously compromise herself unless she can hide a personal mistake. But if she keeps it hidden, an innocent man, A, will end up taking the blame for something he didn't do",
+      "text": "B must hide a personal mistake or be ruined, but if she does, an innocent man, A, will be blamed for what she did.",
       "text_part2": "",
       "lead_ups": [
         "50",
@@ -19607,7 +19607,7 @@ const PLOTTO_DATA = {
     },
     "668": {
       "id": "668",
-      "text": "B's mother, M-B, is a drug addict. B makes a heavy personal sacrifice to help her mother keep a terrible secret hidden from the world",
+      "text": "B makes a heavy personal sacrifice to keep the world from learning that her mother, M-B, is a drug addict.",
       "text_part2": "",
       "lead_ups": [
         "285",
@@ -19629,7 +19629,7 @@ const PLOTTO_DATA = {
     },
     "669": {
       "id": "669",
-      "text": "B is the victim of attempted blackmail by A-5, who has discovered a shady event in her past.",
+      "text": "A-5 tries to blackmail B over a shady event he's discovered in her past.",
       "text_part2": "",
       "lead_ups": [
         "410",
@@ -19652,7 +19652,7 @@ const PLOTTO_DATA = {
     },
     "670": {
       "id": "670",
-      "text": "B's mother, M-B, is subject to recurring periods of temporary insanity. B helps her mother, M-B, hide from the world a terrible secret",
+      "text": "B helps her mother, M-B, hide from the world that she suffers from recurring bouts of mental illness.",
       "text_part2": "",
       "lead_ups": [
         "641",
@@ -19672,7 +19672,7 @@ const PLOTTO_DATA = {
     },
     "671": {
       "id": "671",
-      "text": "A's friend, A-2, is helpless against the persecutions of a powerful enemy, A-3. A decides to undertake a secret venture to protect his helpless friend, A-2, from A-3. But A-2 takes his own life before A can help him overcome his troubles",
+      "text": "A's friend, A-2, is helpless against a powerful enemy, A-3, who is persecuting him. A makes a secret plan to protect A-2, but A-2 takes his own life before A can help.",
       "text_part2": "",
       "lead_ups": [
         "663",
@@ -19695,8 +19695,9 @@ const PLOTTO_DATA = {
     },
     "672": {
       "id": "672",
-      "text": "A's friend, A-2, is the owner of a flock of sheep. A-3 is a cattle baron, rich and influential. A-3's men kill nearly all A-2's sheep, and A-3 is scheming to take A-2's land away from him. A-2, deep in debt, scarcely knows which way to turn. A plans a secret venture in an effort to help A-2",
+      "text": "A's friend, A-2, owns a flock of sheep. A-3, a rich and influential cattle baron, has his men kill nearly all of them and schemes to take A-2's land. Deep in debt and unsure where to turn, A-2 is helped by A, who makes a secret plan.",
       "text_part2": "",
+      "modern_equivalent": "A's friend, A-2, owns a small farm. A-3, a rich and influential developer, sabotages it and schemes to take the land. Deep in debt, A-2 is helped by A, who makes a secret plan.",
       "lead_ups": [
         "671",
         "853"
@@ -19717,8 +19718,9 @@ const PLOTTO_DATA = {
     },
     "673": {
       "id": "673",
-      "text": "A finds a motor stage wrecked and the U.S. mail it was carrying scattered from the torn pouches. The stage driver, A-4, has gone for help. A picks up a torn letter, reads it, and discovers that B is in misfortune. A, a fugitive from justice, seeks to rescue B from her misfortunes",
+      "text": "A finds a motor stage wrecked and its mail scattered from the torn pouches. The driver, A-4, has gone for help. A picks up a torn letter and learns that B is in desperate trouble. A, a fugitive, sets out to rescue her.",
       "text_part2": "",
+      "modern_equivalent": "A finds a wrecked parcel delivery van, with packages and envelopes scattered. The driver, A-4, has gone for help. A picks up a torn letter and learns that B is in desperate trouble. A, a fugitive, sets out to rescue her.",
       "lead_ups": [
         "743a",
         "1298"
@@ -19738,7 +19740,7 @@ const PLOTTO_DATA = {
     },
     "674": {
       "id": "674",
-      "text": "A loses his son, SN, in whom all his ambitions were centered. A struggles against an overwhelming sorrow that proves an obstacle to initiative and holds his abilities in subjection",
+      "text": "A loses his son, SN, who was the center of all his ambitions. Overwhelmed by sorrow, A struggles to find the drive to go on.",
       "text_part2": "",
       "lead_ups": [
         "622",
@@ -19758,7 +19760,7 @@ const PLOTTO_DATA = {
     },
     "675": {
       "id": "675",
-      "text": "A is a confirmed procrastinator, and the habit inhibits initiative and circumscribes his abilities. A is taught a lesson which shows him how reprehensible a pet failing may become",
+      "text": "A is a chronic procrastinator, and the habit holds him back and wastes his abilities. A learns a hard lesson about how much damage a bad habit can do.",
       "text_part2": "",
       "lead_ups": [
         "200",
@@ -19777,7 +19779,7 @@ const PLOTTO_DATA = {
     },
     "676": {
       "id": "676",
-      "text": "B is intellectual and of an artistic temperament. B rebels against the authority of her father, F-B, who compels her to do all sorts of rough farm work",
+      "text": "B is intellectual and artistic. She rebels against her father, F-B, who forces her to do hard, menial work.",
       "text_part2": "",
       "lead_ups": [
         "285",
@@ -19799,7 +19801,7 @@ const PLOTTO_DATA = {
     },
     "677": {
       "id": "677",
-      "text": "B is engaged in forwarding an important undertaking. B fights against insomnia brought on by overwork",
+      "text": "B works so hard on an important project that overwork gives her insomnia, and she fights to keep going.",
       "text_part2": "",
       "lead_ups": [
         "145",
@@ -19819,7 +19821,7 @@ const PLOTTO_DATA = {
     },
     "678": {
       "id": "678",
-      "text": "B is compelled to live with a sister, SR-B. B rebels against the tyranny and selfishness of her sister, SR-B, which make B's life miserable",
+      "text": "B has to live with her sister, SR-B, who is domineering and selfish and makes B's life miserable. B rebels.",
       "text_part2": "",
       "lead_ups": [
         "668",
@@ -19840,7 +19842,7 @@ const PLOTTO_DATA = {
     },
     "679": {
       "id": "679",
-      "text": "B is overshadowed and dominated by her employer, A, whom she considers far less capable than herself. B rebels against A's habit of taking credit for the brilliant work she does at his direction",
+      "text": "B works for A and is far more capable than he is. She rebels because he takes credit for her best work.",
       "text_part2": "",
       "lead_ups": [
         "1121",
@@ -19859,7 +19861,7 @@ const PLOTTO_DATA = {
     },
     "680a": {
       "id": "680a",
-      "text": "A was in the World War. Before the World War, A was a successful business man; after the war, a physical wreck, and a bankrupt",
+      "text": "A is a war veteran. Once a successful businessman, he came home physically broken and bankrupt.",
       "text_part2": "",
       "lead_ups": [
         "654",
@@ -19878,7 +19880,7 @@ const PLOTTO_DATA = {
     },
     "680b": {
       "id": "680b",
-      "text": "A undertakes a venture when he is prosperous; and then, suffering loss and becoming a bankrupt and a cripple, he has not the heart to go on with the venture",
+      "text": "A starts a project while he's prosperous. Then he suffers losses, goes bankrupt and is left disabled, and he loses the heart to continue.",
       "text_part2": "",
       "lead_ups": [
         "680a",
@@ -19898,7 +19900,7 @@ const PLOTTO_DATA = {
     },
     "681a": {
       "id": "681a",
-      "text": "A, happy and optimistic, undergoes a critical illness which makes of him a morbid, melancholy, superstitious pessimist",
+      "text": "A, once happy and optimistic, is changed by a serious illness into a gloomy, superstitious pessimist.",
       "text_part2": "",
       "lead_ups": [
         "49",
@@ -19918,7 +19920,7 @@ const PLOTTO_DATA = {
     },
     "681b": {
       "id": "681b",
-      "text": "A recovers from a critical illness, but loses all memory of his personal identity.",
+      "text": "A recovers from a serious illness, but he has lost all memory of who he is.",
       "text_part2": "",
       "lead_ups": [
         "313",
@@ -19937,7 +19939,7 @@ const PLOTTO_DATA = {
     },
     "682": {
       "id": "682",
-      "text": "A, a brilliant and highly accomplished man, finds himself battling for survival in an isolated, unforgiving wilderness. Cut off from civilization, his character slowly deteriorates, until after years alone, he's a shadow of the man he once was",
+      "text": "Stranded in a remote, unforgiving wilderness, A, once a brilliant and accomplished man, fights to survive. Years of isolation slowly wear him down until he's a shadow of who he was.",
       "text_part2": "",
       "lead_ups": [
         "687",
@@ -19958,7 +19960,7 @@ const PLOTTO_DATA = {
     },
     "683": {
       "id": "683",
-      "text": "A is a telegraph operator at a lonely railroad station. A is a shepherd, isolated with his flock. A is a lighthouse keeper on a remote coast. Whichever the case, the loneliness gradually drives him out of his mind",
+      "text": "A holds a job that leaves him alone for months at a time, such as a lighthouse keeper, a shepherd or a remote weather-station operator. The loneliness gradually drives him out of his mind.",
       "text_part2": "",
       "lead_ups": [
         "385a",
@@ -19980,7 +19982,7 @@ const PLOTTO_DATA = {
     },
     "684": {
       "id": "684",
-      "text": "B's father, F-B, is an unworthy character, long mysteriously missing. B's father, F-B, long mysteriously missing, returns to his old home as an Unknown and discovers that his daughter, B, thinks him dead, believes his character to have been noble, and holds him in hallowed remembrance. F-B renounces his intention to disclose his identity to his daughter, B, and shambles away as an Unknown, leaving B happy with her mistaken ideals",
+      "text": "B's father, F-B, an unworthy man, disappeared long ago. He returns to his old home in disguise and finds that B believes he's dead and remembers him as a noble man. Rather than reveal himself, he leaves quietly and lets her keep her illusion.",
       "text_part2": "",
       "lead_ups": [
         "930",
@@ -20000,7 +20002,7 @@ const PLOTTO_DATA = {
     },
     "685": {
       "id": "685",
-      "text": "A, traveling alone, is caught in a snowstorm. A is caught in a snowstorm in the mountains, becomes snowbound, marooned, and finds it impossible to reach a place of safety",
+      "text": "A, traveling alone in the mountains, is caught in a snowstorm and trapped by the snow, with no way to reach safety.",
       "text_part2": "",
       "lead_ups": [
         "130",
@@ -20022,7 +20024,7 @@ const PLOTTO_DATA = {
     },
     "686": {
       "id": "686",
-      "text": "A, born into a refined, privileged family, is isolated in a harsh, untouched wilderness and forced to fight for his very survival",
+      "text": "A, raised in privilege, is isolated in a harsh, remote wilderness and forced to fight for survival.",
       "text_part2": "",
       "lead_ups": [
         "109",
@@ -20041,7 +20043,7 @@ const PLOTTO_DATA = {
     },
     "687": {
       "id": "687",
-      "text": "A finds himself the only outsider among a remote, isolated people. He's forced to contend with their deeply held superstitions, which run counter to everything he knows",
+      "text": "A is the only outsider among a remote people. He's forced to contend with their deeply held superstitions, which run counter to everything he knows.",
       "text_part2": "",
       "lead_ups": [
         "650",
@@ -20060,7 +20062,7 @@ const PLOTTO_DATA = {
     },
     "688": {
       "id": "688",
-      "text": "A and B find themselves cast away in a desolate, primitive environment where they must fight for their very existence. A and B, strangers to each other, are together thrown into misfortune",
+      "text": "A and B, strangers to each other, are stranded together in a remote, unforgiving wilderness and have to fight to survive.",
       "text_part2": "",
       "lead_ups": [
         "49",
@@ -20081,7 +20083,7 @@ const PLOTTO_DATA = {
     },
     "689": {
       "id": "689",
-      "text": "A is traveling through a remote, dangerous wilderness when he's captured by the people who live there and threatened with death",
+      "text": "A is traveling through a remote, dangerous wilderness when he's captured by the people who live there and threatened with death.",
       "text_part2": "",
       "lead_ups": [
         "691",
@@ -20101,7 +20103,7 @@ const PLOTTO_DATA = {
     },
     "690": {
       "id": "690",
-      "text": "A takes a sea voyage in the hope of recovering his health. A, taking a sea voyage, is shipwrecked and cast away on a desert island",
+      "text": "A takes a sea voyage to recover his health, but his ship is wrecked and he's stranded on an uninhabited island.",
       "text_part2": "",
       "lead_ups": [
         "109",
@@ -20119,7 +20121,7 @@ const PLOTTO_DATA = {
     },
     "691": {
       "id": "691",
-      "text": "A, an explorer, loses his way in a trackless wilderness",
+      "text": "A, an explorer, loses his way in a trackless wilderness.",
       "text_part2": "",
       "lead_ups": [
         "1379",
@@ -20139,7 +20141,7 @@ const PLOTTO_DATA = {
     },
     "692": {
       "id": "692",
-      "text": "A, without food or water, is adrift in a small boat at sea",
+      "text": "A is stranded without food or water, either adrift at sea in a small boat or on a remote island.",
       "text_part2": "",
       "lead_ups": [
         "690",
@@ -20158,7 +20160,7 @@ const PLOTTO_DATA = {
     },
     "693": {
       "id": "693",
-      "text": "A, wandering alone among the mountains, is trapped and held powerless. A, caught in a trap, faces death",
+      "text": "A, wandering alone in the mountains, is caught in a trap and can't escape. He faces death.",
       "text_part2": "",
       "lead_ups": [
         "1082a",
@@ -20178,7 +20180,7 @@ const PLOTTO_DATA = {
     },
     "694": {
       "id": "694",
-      "text": "B, riding alone through a wilderness country, is thrown from her horse and sprains her ankle. The horse runs away, and B is left helpless in an uninhabited region",
+      "text": "B, traveling alone through remote wilderness, has an accident and sprains her ankle, leaving her stranded and helpless, far from any help.",
       "text_part2": "",
       "lead_ups": [
         "470",
@@ -20202,7 +20204,7 @@ const PLOTTO_DATA = {
     },
     "695a": {
       "id": "695a",
-      "text": "A's neighbors persist in thinking A guilty of a crime for which he was tried and acquitted. A, tried for a crime and acquitted, seeks happiness in freedom from suspicion",
+      "text": "Although A was acquitted of a crime, his neighbors persist in believing he's guilty. He wants to put the suspicion behind him and live in peace.",
       "text_part2": "",
       "lead_ups": [
         "385a",
@@ -20223,7 +20225,7 @@ const PLOTTO_DATA = {
     },
     "695b": {
       "id": "695b",
-      "text": "A suffers imprisonment for a crime he did not commit. A, finishing a term of imprisonment for a crime he did not commit, finds that his character as an ex-convict seriously hampers him in his honest ventures",
+      "text": "A serves a prison term for a crime he didn't commit, but when he gets out, the stigma of his record makes it hard for him to start over honestly.",
       "text_part2": "",
       "lead_ups": [
         "608",
@@ -20241,7 +20243,7 @@ const PLOTTO_DATA = {
     },
     "696": {
       "id": "696",
-      "text": "A, a patriot, but a wanderer and an outcast, is deprived of all news of his native land",
+      "text": "A, a patriot living in exile as an outcast, is cut off from all news of his homeland.",
       "text_part2": "",
       "lead_ups": [
         "715c",
@@ -20260,7 +20262,7 @@ const PLOTTO_DATA = {
     },
     "697a": {
       "id": "697a",
-      "text": "A's parents, F-A and M-A, insist he study to become a doctor, even though everything in him is pulling toward a different career",
+      "text": "A's parents, F-A and M-A, insist he study to become a doctor, though he's drawn to a different career.",
       "text_part2": "",
       "lead_ups": [
         "990",
@@ -20281,7 +20283,7 @@ const PLOTTO_DATA = {
     },
     "697b": {
       "id": "697b",
-      "text": "A is a foundling who knows nothing of his birth and parentage. A knows nothing of his birth and parentage, and he finds this a serious and humiliating handicap",
+      "text": "A was abandoned as a baby and knows nothing about his parents or where he comes from. He's ashamed of it and feels it holds him back.",
       "text_part2": "",
       "lead_ups": [
         "818c",
@@ -20300,7 +20302,7 @@ const PLOTTO_DATA = {
     },
     "698": {
       "id": "698",
-      "text": "A seeks to live down his bitter grief over the loss of his only child, CH, but finds it impossible",
+      "text": "A tries to get past his grief over the loss of his only child, CH, but he can't.",
       "text_part2": "",
       "lead_ups": [
         "622",
@@ -20322,7 +20324,7 @@ const PLOTTO_DATA = {
     },
     "699a": {
       "id": "699a",
-      "text": "A is a fugitive from justice, who discovers that a relative, A-8, has died and left him great wealth. He cannot show himself, however, or he will be arrested.",
+      "text": "A, on the run from the law, learns that a relative, A-8, has died and left him a fortune. He can't claim it without being arrested.",
       "text_part2": "",
       "lead_ups": [
         "608",
@@ -20344,7 +20346,7 @@ const PLOTTO_DATA = {
     },
     "699b": {
       "id": "699b",
-      "text": "A, cornered by pursuers, takes refuge in an old house. He's saved when the house he's hiding in is blown away by a tornado, throwing off the officers, A-6 and A-6, chasing him",
+      "text": "A, cornered by pursuers, hides in an old house. A violent storm destroys it, and the officers, A-6 and A-6, think he's dead.",
       "text_part2": "",
       "lead_ups": [
         "651",
@@ -20364,7 +20366,7 @@ const PLOTTO_DATA = {
     },
     "700": {
       "id": "700",
-      "text": "A is a man who believes that poverty is the true source of contentment. A, against his wish and inclination, has been left a fortune by a deceased relative, A-8",
+      "text": "A believes poverty is the true source of happiness, but a relative, A-8, dies and leaves him a fortune he never wanted.",
       "text_part2": "",
       "lead_ups": [
         "748",
@@ -20383,7 +20385,7 @@ const PLOTTO_DATA = {
     },
     "701": {
       "id": "701",
-      "text": "A defrauds his friend, A-2, of great wealth - but his guilty conscience tortures him.",
+      "text": "A defrauds his friend, A-2, of a fortune, but his guilty conscience eats at him.",
       "text_part2": "",
       "lead_ups": [
         "1249",
@@ -20404,7 +20406,7 @@ const PLOTTO_DATA = {
     },
     "702": {
       "id": "702",
-      "text": "A invites a number of guests to meet A-4, a celebrity. The hero-worshipers arrive, but A-4 does not",
+      "text": "A invites guests to meet a celebrity, A-4. The fans show up, but A-4 doesn't.",
       "text_part2": "",
       "lead_ups": [
         "863b",
@@ -20424,7 +20426,7 @@ const PLOTTO_DATA = {
     },
     "703": {
       "id": "703",
-      "text": "A is a minister. Secretly, he gives in to a very human weakness, and guilt preys on him afterward",
+      "text": "A is a minister. He secretly gives in to a temptation, and guilt eats at him afterward.",
       "text_part2": "",
       "lead_ups": [
         "68",
@@ -20446,7 +20448,7 @@ const PLOTTO_DATA = {
     },
     "704": {
       "id": "704",
-      "text": "A finds happiness in being loyal to his friends. A, because of a disturbing experience, is compelled to turn against his friend, A-2",
+      "text": "A finds happiness in being loyal to his friends, but a shocking experience forces him to turn on his friend, A-2.",
       "text_part2": "",
       "lead_ups": [
         "139",
@@ -20494,7 +20496,7 @@ const PLOTTO_DATA = {
     },
     "706a": {
       "id": "706a",
-      "text": "A, an engineer, has built a bridge across a mountain gap that other engineers said was impossible, staking his reputation on his own ingenuity and judgment. Now, nearing completion, his life's work is threatened by a massive storm",
+      "text": "A, an engineer, has staked his reputation on a bridge across a mountain gorge that other engineers said couldn't be built. With the bridge nearly finished, a massive storm threatens to destroy it.",
       "text_part2": "",
       "lead_ups": [
         "115",
@@ -20514,7 +20516,7 @@ const PLOTTO_DATA = {
     },
     "706b": {
       "id": "706b",
-      "text": "A, a scientist, has spent years in research work and has the result of his labors in manuscript form. A's priceless manuscript is threatened with destruction by fire",
+      "text": "A, a scientist, has spent years on research, and the results exist in only one copy. A fire threatens to destroy them.",
       "text_part2": "",
       "lead_ups": [
         "810",
@@ -20531,7 +20533,7 @@ const PLOTTO_DATA = {
     },
     "706c": {
       "id": "706c",
-      "text": "A is an artist who has spent years painting a certain picture which he considers his life work. A's life work is threatened with destruction by a mob during a political outbreak",
+      "text": "A, an artist, has spent years on a painting he considers his life's work. Rioters threaten to destroy it during a political uprising.",
       "text_part2": "",
       "lead_ups": [
         "959",
@@ -20549,7 +20551,7 @@ const PLOTTO_DATA = {
     },
     "707": {
       "id": "707",
-      "text": "A asks A-4, a stranger, to remove a pair of handcuffs from his wrists",
+      "text": "A asks A-4, a stranger, to remove his handcuffs.",
       "text_part2": "",
       "lead_ups": [
         "610",
@@ -20568,7 +20570,7 @@ const PLOTTO_DATA = {
     },
     "708": {
       "id": "708",
-      "text": "A, after a mysterious absence of many years, returns to his old home town. A, returning as an Unknown to his native place, discovers that no one recognizes him",
+      "text": "After many years away, A returns to his old home town and finds that no one recognizes him.",
       "text_part2": "",
       "lead_ups": [
         "770a",
@@ -20591,7 +20593,7 @@ const PLOTTO_DATA = {
     },
     "709": {
       "id": "709",
-      "text": "A assumes charge of a valuable object, X, for a friend, A-2. A, custodian of a valuable object, X, misses X and believes it has been stolen",
+      "text": "A agrees to look after a valuable object, X, for his friend, A-2. Then he can't find it and believes it's been stolen.",
       "text_part2": "",
       "lead_ups": [
         "836",
@@ -20612,7 +20614,7 @@ const PLOTTO_DATA = {
     },
     "710": {
       "id": "710",
-      "text": "A has a professional obligation to appear before a large crowd, but sudden illness confines him to bed and he has to give it up",
+      "text": "A is scheduled to appear before a big crowd, but a sudden illness puts him in bed and he can't go on.",
       "text_part2": "",
       "lead_ups": [
         "130",
@@ -20634,7 +20636,7 @@ const PLOTTO_DATA = {
     },
     "711a": {
       "id": "711a",
-      "text": "A, engaged in an important venture, suddenly finds himself in quarantine because of an outbreak of a contagious disease",
+      "text": "A is in the middle of something important when an outbreak of a contagious disease suddenly leaves him quarantined.",
       "text_part2": "",
       "lead_ups": [
         "130",
@@ -20653,7 +20655,7 @@ const PLOTTO_DATA = {
     },
     "711b": {
       "id": "711b",
-      "text": "A loses a valuable object, X, when he is carried away from the scene of an accident, unconscious.",
+      "text": "A loses a valuable object, X, while he's unconscious after an accident.",
       "text_part2": "",
       "lead_ups": [
         "798",
@@ -20672,7 +20674,7 @@ const PLOTTO_DATA = {
     },
     "711c": {
       "id": "711c",
-      "text": "A, seeking to carry out an important venture, meets with obstacles that defeat his plans",
+      "text": "A sets out to accomplish something important, but obstacles defeat his plans.",
       "text_part2": "",
       "lead_ups": [
         "154a",
@@ -20699,7 +20701,7 @@ const PLOTTO_DATA = {
     },
     "712": {
       "id": "712",
-      "text": "A, a doctor, is a fugitive from justice. A, a doctor who is fleeing from A-6, an officer of the law, by his skill restores sight to A-6, who is temporarily blind",
+      "text": "A, a fugitive and a doctor, cures A-6, the officer chasing him, of temporary blindness.",
       "text_part2": "",
       "lead_ups": [
         "1248",
@@ -20718,7 +20720,7 @@ const PLOTTO_DATA = {
     },
     "713": {
       "id": "713",
-      "text": "A, deprived of food through misfortune, faces slow death by starvation. A dies of starvation",
+      "text": "A, cut off from food by misfortune, faces slow starvation and may die of it.",
       "text_part2": "",
       "lead_ups": [
         "662",
@@ -20738,7 +20740,7 @@ const PLOTTO_DATA = {
     },
     "714": {
       "id": "714",
-      "text": "A, a skilled ventriloquist (or conjuror, or magician), uses his talent to save his life among a people who see it as magic, then loses his voice",
+      "text": "A, a skilled ventriloquist or magician, saves his life among a people who see his talent as magic, then loses his voice.",
       "text_part2": "",
       "lead_ups": [
         "650",
@@ -20761,7 +20763,7 @@ const PLOTTO_DATA = {
     },
     "715a": {
       "id": "715a",
-      "text": "A, wealthy and influential, loses his clothes and every means of proving who he is. When he tries to claim his real status, people treat it as a joke, and he's mistaken for a fraud and treated accordingly",
+      "text": "A, wealthy and influential, loses his clothes and every means of proving who he is. When he claims his real status, no one believes him, and he's treated like a fraud.",
       "text_part2": "",
       "lead_ups": [
         "661",
@@ -20781,7 +20783,7 @@ const PLOTTO_DATA = {
     },
     "715b": {
       "id": "715b",
-      "text": "A cripples himself for life in rescuing a child, CH, from death. A loses his small fortune in trying to help a friend, A-2. A, a poor man and crippled, finds his life in a sad tangle",
+      "text": "A is left permanently disabled after saving a child, CH, from death, then loses his small fortune trying to help his friend, A-2. His life falls apart.",
       "text_part2": "",
       "lead_ups": [
         "680b",
@@ -20803,7 +20805,7 @@ const PLOTTO_DATA = {
     },
     "715c": {
       "id": "715c",
-      "text": "A, convicted of treason, is expatriated and forced to live abroad",
+      "text": "A is convicted of treason and sent into exile abroad.",
       "text_part2": "",
       "lead_ups": [
         "793b",
@@ -20822,7 +20824,7 @@ const PLOTTO_DATA = {
     },
     "716": {
       "id": "716",
-      "text": "A and A-2, before the war, were fast friends. A is captain in the army, and his men capture and bring before him A-2, a bosom friend of A's who is one of the enemy and a spy",
+      "text": "A, an army captain, is handed a captured enemy spy, A-2, who was his closest friend before the war.",
       "text_part2": "",
       "lead_ups": [
         "830",
@@ -20844,7 +20846,7 @@ const PLOTTO_DATA = {
     },
     "717": {
       "id": "717",
-      "text": "A is impersonating an officer, A-6. A, impersonating A-6, meets A-6's sweetheart, B, and she recognizes him as an imposter",
+      "text": "A, posing as an officer, A-6, meets A-6's girlfriend, B, who recognizes him as an impostor.",
       "text_part2": "",
       "lead_ups": [
         "866",
@@ -20868,7 +20870,7 @@ const PLOTTO_DATA = {
     },
     "718a": {
       "id": "718a",
-      "text": "A knows something others don't, something that stands as the single greatest obstacle to his ambitions. Everyone believes him to be one thing, but privately, he knows the truth about who he really is",
+      "text": "A has a secret about who he really is, and everyone believes he's someone else. It's the biggest obstacle to his ambitions.",
       "text_part2": "",
       "lead_ups": [
         "255",
@@ -20888,7 +20890,7 @@ const PLOTTO_DATA = {
     },
     "718b": {
       "id": "718b",
-      "text": "A is a young man, sheltered and pampered by doting parents, with no real understanding of life or how to face its hard realities. Naive and unprepared, he learns some real truths the hard way",
+      "text": "A is a young man whose doting parents have sheltered and pampered him. Naive and unprepared for real life, he learns hard truths the hard way.",
       "text_part2": "",
       "lead_ups": [
         "800",
@@ -20909,7 +20911,7 @@ const PLOTTO_DATA = {
     },
     "719a": {
       "id": "719a",
-      "text": "A disappears mysteriously. A, set upon by mysterious persons, AX, AX, AX, in the cellar of his own home, is spirited away through a concealed passage",
+      "text": "A disappears without a trace. Three unknown men, AX, AX and AX, jump him in his own basement and haul him off through a secret passage.",
       "text_part2": "",
       "lead_ups": [
         "130",
@@ -20930,7 +20932,7 @@ const PLOTTO_DATA = {
     },
     "719b": {
       "id": "719b",
-      "text": "A, passenger on a vessel on the high seas, is made a prisoner when the vessel is captured by mutineers, A-5, A-5, A-5. A, captured by mutineers, A-5, A-5, A-5, is placed in a small boat and cast adrift on the high seas",
+      "text": "Mutineers, A-5, A-5 and A-5, seize the ship A is traveling on and set him adrift at sea in a small boat.",
       "text_part2": "",
       "lead_ups": [
         "690",
@@ -20949,7 +20951,7 @@ const PLOTTO_DATA = {
     },
     "720": {
       "id": "720",
-      "text": "A's fear that he has inherited the evil traits of an ancestor, A-8, paralyzes his initiative",
+      "text": "A fears he has inherited the dark traits of an ancestor, A-8, and the fear paralyzes him.",
       "text_part2": "",
       "lead_ups": [
         "288",
@@ -20968,7 +20970,7 @@ const PLOTTO_DATA = {
     },
     "721": {
       "id": "721",
-      "text": "A's whole future is wrapped up in a mighty work which he has brought almost to successful completion. A's life work is threatened with destruction",
+      "text": "A is close to finishing the great work his whole future depends on, but it's threatened with destruction.",
       "text_part2": "",
       "lead_ups": [
         "706a",
@@ -20988,7 +20990,7 @@ const PLOTTO_DATA = {
     },
     "722": {
       "id": "722",
-      "text": "A is an officer of the law, hot on the trail of a fleeing criminal, A-5. A, an officer of the law, while pursuing a fleeing criminal, A-5, meets with misfortune",
+      "text": "A, a police officer, is chasing a fleeing criminal, A-5, when he runs into misfortune.",
       "text_part2": "",
       "lead_ups": [
         "833",
@@ -21012,7 +21014,7 @@ const PLOTTO_DATA = {
     },
     "723": {
       "id": "723",
-      "text": "A, a police officer, owes a debt to A-5, a criminal, but has no money and cannot pay",
+      "text": "A, a police officer, owes a debt to A-5, a criminal, and can't repay it.",
       "text_part2": "",
       "lead_ups": [
         "998",
@@ -21031,7 +21033,7 @@ const PLOTTO_DATA = {
     },
     "724": {
       "id": "724",
-      "text": "A has recovered a stolen object, X, and is on his way to return it to its owner. A, on his way to return to the owner a stolen object, X, which he has recovered, loses the object and again seeks to recover it",
+      "text": "A recovers a stolen object, X, but loses it again on his way to return it to its owner. He has to start the search over.",
       "text_part2": "",
       "lead_ups": [
         "1227a",
@@ -21050,7 +21052,7 @@ const PLOTTO_DATA = {
     },
     "725": {
       "id": "725",
-      "text": "A wants to reveal the identity of a criminal, A-5, to the authorities, but meets with misfortune before he can do so",
+      "text": "A knows who a criminal, A-5, is and wants to turn him in, but runs into misfortune first.",
       "text_part2": "",
       "lead_ups": [
         "833",
@@ -21069,7 +21071,7 @@ const PLOTTO_DATA = {
     },
     "726a": {
       "id": "726a",
-      "text": "A, a matador, is getting ready in his room to appear in the bull ring. A, making ready to undertake a venture, has his plans suddenly interfered with",
+      "text": "A is getting ready for a big, dangerous performance when his plans are suddenly disrupted.",
       "text_part2": "",
       "lead_ups": [
         "1060",
@@ -21087,7 +21089,7 @@ const PLOTTO_DATA = {
     },
     "726b": {
       "id": "726b",
-      "text": "A, ill, and worn by a long journey, is suddenly called upon to undertake a venture which would be difficult if he were physically at his best",
+      "text": "A, sick and exhausted from a long journey, is suddenly called on to take on a task that would be hard even if he were at his best.",
       "text_part2": "",
       "lead_ups": [
         "180",
@@ -21106,7 +21108,7 @@ const PLOTTO_DATA = {
     },
     "727": {
       "id": "727",
-      "text": "A, a judge presiding over a murder trial, is unexpectedly confronted with something that makes the case agonizing for him personally",
+      "text": "A, a judge, is presiding over a murder trial when something unexpected makes it deeply personal for him.",
       "text_part2": "",
       "lead_ups": [
         "3a",
@@ -21128,7 +21130,7 @@ const PLOTTO_DATA = {
     },
     "728": {
       "id": "728",
-      "text": "A digs a pit as a tiger trap, baited with meat. When someone dear to him, CH, falls in and can't escape, A must save them \u2014 or, in a crueler turn, A stumbles into his own trap by accident",
+      "text": "A digs a pit trap for wild animals, but CH, someone he loves, falls in and can't escape. A has to save them, or, in a crueler version, he ends up in the trap himself.",
       "text_part2": "",
       "lead_ups": [
         "686",
@@ -21150,7 +21152,7 @@ const PLOTTO_DATA = {
     },
     "729": {
       "id": "729",
-      "text": "A, desperately in need, is offered a large sum of money for a diamond, X, which he knows is an imitation. A, desperately in need of money, can recoup his finances at the expense of his integrity. He resists the temptation",
+      "text": "A is broke and desperate when someone offers him a fortune for a diamond, X, that he knows is a fake. He turns it down to keep his integrity.",
       "text_part2": "",
       "lead_ups": [
         "601",
@@ -21172,7 +21174,7 @@ const PLOTTO_DATA = {
     },
     "730": {
       "id": "730",
-      "text": "A fights A-3 to protect valuables, X, he's been entrusted with. A-3 kills him and takes the valuables, then plants a revolver in A's hand to make it look like A was corrupt and took his own life",
+      "text": "A fights A-3 to protect valuables, X, that he's been entrusted with. A-3 kills him, takes them, and stages the scene to look like A stole them and killed himself.",
       "text_part2": "",
       "lead_ups": [
         "918a",
@@ -21194,7 +21196,7 @@ const PLOTTO_DATA = {
     },
     "731": {
       "id": "731",
-      "text": "A is honest, but he is a stranger and regarded with suspicion. A is arrested as a criminal 'suspect' because he happens to be in the vicinity when a crime is committed",
+      "text": "A is an honest stranger in town, and when a crime happens nearby, he's arrested as a suspect just for being there.",
       "text_part2": "",
       "lead_ups": [
         "109",
@@ -21214,7 +21216,7 @@ const PLOTTO_DATA = {
     },
     "732": {
       "id": "732",
-      "text": "A has a conviction that he is going insane and that, sooner or later, he will be confined in an asylum",
+      "text": "A is convinced he's losing his mind and that, sooner or later, he'll be locked up in an institution.",
       "text_part2": "",
       "lead_ups": [
         "288",
@@ -21237,7 +21239,7 @@ const PLOTTO_DATA = {
     },
     "733": {
       "id": "733",
-      "text": "A finds a bank note of large denomination. A finds a valuable paper, X, between the leaves of the family Bible. A, poor, comes into possession of a bank note of large denomination. There is no bank in the village in which he lives, and he can find no one who can, or who would if he could, change the bill for him",
+      "text": "A, who is poor, finds a valuable paper, X, tucked in the family Bible. It's worth a fortune, but he can't redeem it without raising suspicion, and no one nearby will help him.",
       "text_part2": "",
       "lead_ups": [
         "718b",
@@ -21257,7 +21259,7 @@ const PLOTTO_DATA = {
     },
     "734": {
       "id": "734",
-      "text": "A is mistakenly reported dead during the World War. A, in the World War, is shell-shocked and loses all knowledge of his identity. A, victim of amnesia in a foreign land, wanders back to his native country",
+      "text": "During the war, A is mistakenly reported dead. A head injury wipes out all memory of who he is, and he wanders back to his home country in a daze.",
       "text_part2": "",
       "lead_ups": [
         "222b",
@@ -21278,7 +21280,7 @@ const PLOTTO_DATA = {
     },
     "735": {
       "id": "735",
-      "text": "A is annoyed by a person, A-8, who constantly crosses his path with the most untimely intrusions. A rids himself of a meddlesome person, A-8, and later regrets his harshness",
+      "text": "A is irritated by A-8, who keeps butting into his life at the worst moments. A drives him off, and later regrets being so harsh.",
       "text_part2": "",
       "lead_ups": [
         "912a",
@@ -21298,7 +21300,7 @@ const PLOTTO_DATA = {
     },
     "736": {
       "id": "736",
-      "text": "B inherits the trait of disguising her affections, a trait that proves an obstacle to her success and happiness",
+      "text": "B has inherited a habit of hiding her feelings, and it stands in the way of her success and happiness.",
       "text_part2": "",
       "lead_ups": [
         "322a",
@@ -21318,7 +21320,7 @@ const PLOTTO_DATA = {
     },
     "737a": {
       "id": "737a",
-      "text": "B is greatly discontented because of an unfortunate state of affairs. She wants to find contentment, but the obstacles seem impossible to overcome",
+      "text": "B is deeply unhappy with her situation and can't see a way out.",
       "text_part2": "",
       "lead_ups": [
         "12b",
@@ -21346,7 +21348,7 @@ const PLOTTO_DATA = {
     },
     "737b": {
       "id": "737b",
-      "text": "B, in a large city hotel, returns at night from her bath and, through error, enters through an unlocked door into a room which proves to be not her own. B finds that the knob and lock on the door of a hotel room are in disrepair: the lock apparently locks itself, and the knob will not turn",
+      "text": "B, staying in a large city hotel, wanders into the wrong room at night, and the door locks behind her and won't open.",
       "text_part2": "",
       "lead_ups": [
         "470",
@@ -21365,7 +21367,7 @@ const PLOTTO_DATA = {
     },
     "737c": {
       "id": "737c",
-      "text": "B, near-sighted, unsophisticated, on leaving her room in a big city hotel, ties a black ribbon to the doorknob so she can easily find the door on her return. CH, a child, playing in the corridor of a big city hotel, transfers a black ribbon from the knob of B's door to that of A",
+      "text": "B, who is near-sighted, ties a black ribbon to her hotel room doorknob so she can find her door again. CH, a child playing in the corridor, moves the ribbon to A's door.",
       "text_part2": "",
       "lead_ups": [
         "470",
@@ -21385,7 +21387,7 @@ const PLOTTO_DATA = {
     },
     "738": {
       "id": "738",
-      "text": "B, a victim of certain unpleasant conditions, seeks to escape them by self-destruction",
+      "text": "B, overwhelmed by her circumstances, attempts suicide to escape them.",
       "text_part2": "",
       "lead_ups": [
         "60",
@@ -21409,7 +21411,7 @@ const PLOTTO_DATA = {
     },
     "739": {
       "id": "739",
-      "text": "B, in financial trouble, pawns an object, X, which she holds dear. She is unable redeem it, however, which brings her great unhappiness",
+      "text": "B, in financial trouble, pawns a treasured object, X. She can't afford to get it back, and losing it makes her miserable.",
       "text_part2": "",
       "lead_ups": [
         "947",
@@ -21430,7 +21432,7 @@ const PLOTTO_DATA = {
     },
     "740": {
       "id": "740",
-      "text": "B is a strange, wild creature, marked at birth by an unfortunate experience of her mother, M-B's. B is shunned and ostracized because of a misfortune for which she is not responsible",
+      "text": "Because of something that happened to her mother, M-B, before she was born, B grows up strange and wild, and the community shuns her for it.",
       "text_part2": "",
       "lead_ups": [
         "15a",
@@ -21455,7 +21457,7 @@ const PLOTTO_DATA = {
     },
     "741": {
       "id": "741",
-      "text": "B is forced by her father, F-B, to leave home and become a domestic drudge in a distant town",
+      "text": "B is forced by her father, F-B, to leave home for a distant town, where she works at hard, menial jobs.",
       "text_part2": "",
       "lead_ups": [
         "223",
@@ -21475,7 +21477,7 @@ const PLOTTO_DATA = {
     },
     "742": {
       "id": "742",
-      "text": "B writes a note, and the note contains a very important secret. B writes a note; and it is picked up by a gust of wind, carried across a narrow court, through an open window, and deposited in a neighboring apartment. B writes a very important note, then loses it. If the note is found and read by other persons, B will be greatly humiliated",
+      "text": "B writes a note with a deeply personal secret and loses it. If anyone finds and reads it, she'll be humiliated.",
       "text_part2": "",
       "lead_ups": [
         "57",
@@ -21494,7 +21496,7 @@ const PLOTTO_DATA = {
     },
     "743a": {
       "id": "743a",
-      "text": "B becomes the victim of such desperate misfortunes that she plans to take her own life. B writes a letter explaining her reasons for committing suicide",
+      "text": "Overwhelmed by a run of misfortunes, B plans suicide and writes a letter explaining her reasons.",
       "text_part2": "",
       "lead_ups": [
         "223",
@@ -21513,7 +21515,7 @@ const PLOTTO_DATA = {
     },
     "743b": {
       "id": "743b",
-      "text": "B commits a crime, then assumes a false identity and secretly escapes to a distant place",
+      "text": "B commits a crime, then assumes a false identity and secretly escapes to a distant place.",
       "text_part2": "",
       "lead_ups": [
         "403",
@@ -21532,7 +21534,7 @@ const PLOTTO_DATA = {
     },
     "744": {
       "id": "744",
-      "text": "B goes to a restaurant to keep a dinner engagement with A. A does not appear",
+      "text": "B goes to a restaurant to meet A for dinner, but he never shows up.",
       "text_part2": "",
       "lead_ups": [
         "816b",
@@ -21552,8 +21554,9 @@ const PLOTTO_DATA = {
     },
     "745": {
       "id": "745",
-      "text": "B's father, F-B, pursuing rustlers who have stolen his cattle, is shot down and killed. B, elder daughter of F-B, is the sole support of the family when F-B dies",
+      "text": "B's father, F-B, is killed pursuing rustlers who stole his cattle. B, the elder daughter, is left as the sole support of the family.",
       "text_part2": "",
+      "modern_equivalent": "B's father, F-B, is killed chasing thieves who stole from his farm. B, the elder daughter, is left as the sole support of the family.",
       "lead_ups": [
         "947",
         "948"
@@ -21571,7 +21574,7 @@ const PLOTTO_DATA = {
     },
     "746": {
       "id": "746",
-      "text": "B, once believed by her community to have supernatural powers, is discovered to have actually been insane \u2014 a condition brought on by a great sorrow",
+      "text": "B, whom her community believed had supernatural powers, is found to have been mentally ill all along, driven there by a great sorrow.",
       "text_part2": "",
       "lead_ups": [
         "89",
@@ -22162,7 +22165,7 @@ const PLOTTO_DATA = {
     },
     "771b": {
       "id": "771b",
-      "text": "A finds a paper with his football team's signals and keeps it, hoping to find out later who wrote it. His rival, A-3, accuses him of treachery, and the paper, X, is found in his possession",
+      "text": "A finds a paper with his team's signals and keeps it, hoping to find out later who wrote it. His rival, A-3, accuses him of treachery, and the paper, X, is found in his possession",
       "text_part2": "",
       "lead_ups": [
         "299",
