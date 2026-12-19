@@ -6938,7 +6938,7 @@ const PLOTTO_DATA = {
     },
     "205": {
       "id": "205",
-      "text": "A wins B's love when he's young, throws it away, and spends his later years trying to find it again",
+      "text": "A wins B's love when he's young, throws it away, and spends his later years trying to find it again.",
       "text_part2": "",
       "lead_ups": [
         "214",
@@ -6962,7 +6962,7 @@ const PLOTTO_DATA = {
     },
     "206": {
       "id": "206",
-      "text": "A, in love with B, discovers that his rival, A-3, is unworthy. B seems to favor A-3",
+      "text": "A, in love with B, discovers that his rival, A-3, is unworthy of her, and he's worried she favors A-3.",
       "text_part2": "",
       "lead_ups": [
         "260a",
@@ -6984,7 +6984,7 @@ const PLOTTO_DATA = {
     },
     "207": {
       "id": "207",
-      "text": "A regrets having told B he was already married when he wasn't. He didn't think he loved her at the time, but later realizes he does",
+      "text": "A lies to B that he's already married because he doesn't think he loves her. He later realizes he does, and regrets it.",
       "text_part2": "",
       "lead_ups": [
         "34",
@@ -7006,7 +7006,7 @@ const PLOTTO_DATA = {
     },
     "208": {
       "id": "208",
-      "text": "A, in love with B, discovers she's a habitual flirt who's just been toying with him",
+      "text": "A, in love with B, discovers she's a habitual flirt who's just been toying with him.",
       "text_part2": "",
       "lead_ups": [
         "1c",
@@ -7030,7 +7030,7 @@ const PLOTTO_DATA = {
     },
     "209": {
       "id": "209",
-      "text": "A carries out successfully a very difficult venture when promised the hand of B in marriage by F-B, father of B. A, discovering secretly that B loves a rival, A-3, refuses to hold B to a promise of marriage made by F-B",
+      "text": "F-B promises A that he can marry his daughter, B, if he completes a difficult task. A succeeds, but when he learns that B loves a rival, A-3, he refuses to hold her to the promise.",
       "text_part2": "",
       "lead_ups": [
         "110",
@@ -7054,7 +7054,7 @@ const PLOTTO_DATA = {
     },
     "210": {
       "id": "210",
-      "text": "A falls in love with B under unusual circumstances; once things return to normal, he sees her clearly and his feelings fade. [1] His head is turned in the mountains, but back at sea level, he realizes his mistake and lets it go. [2] Spring makes him overly romantic, but as summer comes on, he corrects his mistaken feelings. [3] He believes B is wealthy; discovering she's poor cools his enthusiasm. [4] He credits a supposed love charm for his romantic success; once he learns it's a fake, the romance evaporates",
+      "text": "A falls in love with B under unusual circumstances, but his feelings fade once the spell breaks: [1] a mountain getaway ends, [2] spring turns to summer, [3] he learns she isn't rich as he believed, or [4] he finds out the love charm he credited is a fake.",
       "text_part2": "",
       "lead_ups": [
         "101b",
@@ -7082,7 +7082,7 @@ const PLOTTO_DATA = {
     },
     "211": {
       "id": "211",
-      "text": "A, who's long thought of B as the most wonderful woman alive, returns home after a long absence to find she's become someone of questionable morals",
+      "text": "A, who's long thought of B as the most wonderful woman alive, returns home after a long absence to find she's become someone of questionable morals.",
       "text_part2": "",
       "lead_ups": [
         "1075a",
@@ -7105,7 +7105,7 @@ const PLOTTO_DATA = {
     },
     "212a": {
       "id": "212a",
-      "text": "A is pledged by B, the woman he loves, to undertake a venture that will bring him serious misfortune. B pledges A to a venture which, unknown to B, will bring him serious misfortune",
+      "text": "B, the woman A loves, persuades him to take on a task that, unknown to her, will bring him serious misfortune.",
       "text_part2": "",
       "lead_ups": [
         "126",
@@ -7124,7 +7124,7 @@ const PLOTTO_DATA = {
     },
     "212b": {
       "id": "212b",
-      "text": "A, having carried out successfully a venture instigated by capricious B, renounces her love",
+      "text": "A completes a task that B talked him into on a whim, then walks away from her.",
       "text_part2": "",
       "lead_ups": [
         "212a",
@@ -7145,7 +7145,7 @@ const PLOTTO_DATA = {
     },
     "213": {
       "id": "213",
-      "text": "A and B are in love; but one of A's employees, A-7, tells B of a (seeming) transgression that A has committed. B credits the story. A-7 is a mercenary of A-3, A's rival in love",
+      "text": "A and B are in love. A-7, an employee of A but secretly in the pay of A's rival, A-3, tells B that A has done something wrong, or appears to have, and she believes it.",
       "text_part2": "",
       "lead_ups": [
         "274",
@@ -7169,7 +7169,7 @@ const PLOTTO_DATA = {
     },
     "214": {
       "id": "214",
-      "text": "A, in love with B, is talked into giving up love as something dangerous by an old sage, AX",
+      "text": "A, in love with B, is persuaded by a wise old mentor, AX, that love is dangerous, and he gives it up.",
       "text_part2": "",
       "lead_ups": [
         "24a",
@@ -7195,7 +7195,7 @@ const PLOTTO_DATA = {
     },
     "215a": {
       "id": "215a",
-      "text": "A, because of the wiles of B-3, a coquette, breaks his engagement to marry B, whom he loves",
+      "text": "A is lured by B-3, a flirt, into breaking his engagement to B, the woman he loves.",
       "text_part2": "",
       "lead_ups": [
         "239",
@@ -7218,7 +7218,7 @@ const PLOTTO_DATA = {
     },
     "215b": {
       "id": "215b",
-      "text": "A is in love with both B and B-3. While A debates within himself whether he shall propose marriage to B or B-3, B and B-3 engage themselves to marry other lovers",
+      "text": "A is in love with both B and B-3 and can't decide which to propose to. While he hesitates, both women get engaged to other men.",
       "text_part2": "",
       "lead_ups": [
         "218b",
@@ -7238,7 +7238,7 @@ const PLOTTO_DATA = {
     },
     "216": {
       "id": "216",
-      "text": "A is about to marry B-3, who has deceived him into thinking B, the woman he loves, is unfaithful",
+      "text": "A is about to marry B-3, who has deceived him into thinking B, the woman he loves, is unfaithful.",
       "text_part2": "",
       "lead_ups": [
         "218a",
@@ -7260,7 +7260,7 @@ const PLOTTO_DATA = {
     },
     "217": {
       "id": "217",
-      "text": "A's rival for the love of B, A-3, basely deceives B with false suspicions of A",
+      "text": "A-3, A's rival for B's love, plants false suspicions about A in B's mind.",
       "text_part2": "",
       "lead_ups": [
         "158",
@@ -7283,7 +7283,7 @@ const PLOTTO_DATA = {
     },
     "218a": {
       "id": "218a",
-      "text": "A, though he loves B, is a vain man. B-3 flatters his ego and maneuvers him into agreeing to marry her instead",
+      "text": "A loves B but is vain, and B-3 flatters him into agreeing to marry her instead.",
       "text_part2": "",
       "lead_ups": [
         "1083",
@@ -7305,7 +7305,7 @@ const PLOTTO_DATA = {
     },
     "218b": {
       "id": "218b",
-      "text": "A sends a gift to B, the woman he loves; B-3 intercepts the gift, and craftily replaces it with a photo of herself, lovingly inscribed to A",
+      "text": "A sends a gift to B, the woman he loves, but B-3 intercepts it and replaces it with a photo of herself, lovingly inscribed to A.",
       "text_part2": "",
       "lead_ups": [
         "153",
@@ -7327,7 +7327,7 @@ const PLOTTO_DATA = {
     },
     "219": {
       "id": "219",
-      "text": "A, pressured by his unmarried sisters, gives up his relationship with B, the woman he loves",
+      "text": "A, pressured by his unmarried sisters, gives up his relationship with B, the woman he loves.",
       "text_part2": "",
       "lead_ups": [
         "718b",
@@ -7350,7 +7350,7 @@ const PLOTTO_DATA = {
     },
     "220": {
       "id": "220",
-      "text": "A's friends believe that B, whom he's about to marry, is a woman of questionable morals, and that he needs to be talked out of it",
+      "text": "A's friends believe that B, whom he's about to marry, is a woman of questionable morals, and that he needs to be talked out of it.",
       "text_part2": "",
       "lead_ups": [
         "3a",
@@ -7378,7 +7378,7 @@ const PLOTTO_DATA = {
     },
     "221a": {
       "id": "221a",
-      "text": "A, in love with B, renounces his love when told by his friend, A-2, that it is unwise",
+      "text": "A, in love with B, is persuaded by his friend, A-2, that it's unwise, and he gives her up.",
       "text_part2": "",
       "lead_ups": [
         "24a",
@@ -7404,7 +7404,7 @@ const PLOTTO_DATA = {
     },
     "221b": {
       "id": "221b",
-      "text": "A's rival in love, A-3, abducts A and holds him a prisoner as a means of preventing him from marrying B",
+      "text": "To keep A from marrying B, his rival, A-3, kidnaps him and holds him captive.",
       "text_part2": "",
       "lead_ups": [
         "660b",
@@ -7425,7 +7425,7 @@ const PLOTTO_DATA = {
     },
     "222a": {
       "id": "222a",
-      "text": "A, in love with B, becomes estranged from B through mistaken judgment",
+      "text": "A, in love with B, becomes estranged from her through poor judgment.",
       "text_part2": "",
       "lead_ups": [
         "1f",
@@ -7453,7 +7453,7 @@ const PLOTTO_DATA = {
     },
     "222b": {
       "id": "222b",
-      "text": "A, in love with B, secretly discovers B in the arms of A-4. A, secretly discovering his sweetheart, B, in the arms of A-4, leaves in anger, unaware that A-4 is B's brother just returned after a long, mysterious absence",
+      "text": "A, in love with B, sees her embracing A-4 and storms off in anger, unaware that A-4 is her brother, just back after a long absence.",
       "text_part2": "",
       "lead_ups": [
         "14a",
@@ -7477,7 +7477,7 @@ const PLOTTO_DATA = {
     },
     "223": {
       "id": "223",
-      "text": "B's father, F-B, a religious zealot, sends her away from home because she's fallen in love with A, who doesn't share their faith",
+      "text": "B's father, F-B, a religious zealot, sends her away from home for falling in love with A, who doesn't share their faith.",
       "text_part2": "",
       "lead_ups": [
         "641",
@@ -7504,7 +7504,7 @@ const PLOTTO_DATA = {
     },
     "224": {
       "id": "224",
-      "text": "B, the woman A loves, proves false to him; and A fears B will reveal a secret that will cause him trouble if it becomes known",
+      "text": "B, the woman A loves, betrays him, and he fears she'll reveal a secret that could hurt him.",
       "text_part2": "",
       "lead_ups": [
         "263",
@@ -7530,7 +7530,7 @@ const PLOTTO_DATA = {
     },
     "225": {
       "id": "225",
-      "text": "B awakens her lover, A, from his apathy by arousing his ambition to get ahead in the world—which results in disaster to her love",
+      "text": "B rouses A, the man she loves, out of his apathy by stirring his ambition, and it costs her his love.",
       "text_part2": "",
       "lead_ups": [
         "114",
@@ -7549,7 +7549,7 @@ const PLOTTO_DATA = {
     },
     "226": {
       "id": "226",
-      "text": "B discovers that A, the man she thought was her ideal, is just as flawed as everyone else",
+      "text": "B thought A was an ideal man, but she discovers he's as flawed as everyone else.",
       "text_part2": "",
       "lead_ups": [
         "38",
@@ -7570,7 +7570,7 @@ const PLOTTO_DATA = {
     },
     "227": {
       "id": "227",
-      "text": "B is unable to marry A because her father, F-B, has used her in his scientific experiment, giving her a fatally contagious medical condition",
+      "text": "B can't marry A because her father, F-B, used her in an experiment that left her with a deadly, contagious illness.",
       "text_part2": "",
       "lead_ups": [
         "1e",
@@ -7596,7 +7596,7 @@ const PLOTTO_DATA = {
     },
     "228": {
       "id": "228",
-      "text": "B wears a rose in her hair to reveal her love for A, as A has requested. B wears a rose in her hair to reveal her love for A; but the rose, unnoticed by B, falls from its place; and when A sees her, he turns without a word and goes away",
+      "text": "B wears a rose in her hair, as A asked, to show she loves him. The rose falls out unnoticed, and when A sees her without it, he walks away without a word.",
       "text_part2": "",
       "lead_ups": [
         "38",
@@ -7616,7 +7616,7 @@ const PLOTTO_DATA = {
     },
     "229": {
       "id": "229",
-      "text": "In trying to win A's love, B learns just how much resistance the two of them face over their differing backgrounds",
+      "text": "B, in love with A, discovers how much resistance they face because of their different backgrounds.",
       "text_part2": "",
       "lead_ups": [
         "23b",
@@ -7637,7 +7637,7 @@ const PLOTTO_DATA = {
     },
     "230": {
       "id": "230",
-      "text": "A pretends to be in love with B, but the pretense becomes real when he truly falls for her",
+      "text": "A pretends to be in love with B, but then really falls for her.",
       "text_part2": "",
       "lead_ups": [
         "656",
@@ -7659,7 +7659,7 @@ const PLOTTO_DATA = {
     },
     "231": {
       "id": "231",
-      "text": "A hopes, by a surgical operation on his skull, to be made immune from the 'master passion'",
+      "text": "A has brain surgery in the hope of becoming immune to falling in love.",
       "text_part2": "",
       "lead_ups": [
         "71a",
@@ -7682,7 +7682,7 @@ const PLOTTO_DATA = {
     },
     "232": {
       "id": "232",
-      "text": "A is an aristocrat, and B, the woman he loves, comes from ordinary working people and despises the upper class. A pretends to be a laborer himself in order to win her over",
+      "text": "A, an aristocrat, loves B, a working-class woman who despises his kind, and pretends to be a laborer to win her.",
       "text_part2": "",
       "lead_ups": [
         "24b",
@@ -7708,7 +7708,7 @@ const PLOTTO_DATA = {
     },
     "233": {
       "id": "233",
-      "text": "A is in love with B, and they are to be married; but A leaves town mysteriously, no one knows what has become of him, and he does not return until after the time set for the wedding",
+      "text": "A is about to marry B, the woman he loves, when he vanishes without explanation. He doesn't return until after the wedding date.",
       "text_part2": "",
       "lead_ups": [
         "27",
@@ -7730,7 +7730,7 @@ const PLOTTO_DATA = {
     },
     "234a": {
       "id": "234a",
-      "text": "A loves B and wants to marry her, but she thinks he's weak-willed and keeps him on a string. To prove his courage to her, A stages a fake rescue",
+      "text": "A loves B and wants to marry her, but she thinks he lacks courage and strings him along. To prove himself, A stages a fake rescue.",
       "text_part2": "",
       "lead_ups": [
         "114",
@@ -7750,7 +7750,7 @@ const PLOTTO_DATA = {
     },
     "234b": {
       "id": "234b",
-      "text": "A is in love with B, but B's parents, F-B and M-B disapprove of him. He talks her into taking a trip with him, and they elope on the journey",
+      "text": "A is in love with B, but her parents, F-B and M-B, disapprove of him, so he talks her into eloping.",
       "text_part2": "",
       "lead_ups": [
         "260a",
@@ -7772,7 +7772,7 @@ const PLOTTO_DATA = {
     },
     "235": {
       "id": "235",
-      "text": "A and A-3 are rivals for the hand of B. B secretly favors A, but because A is self-effacing and less enterprising than A-3, B pretends to favor A-3 in order to spur A into proving his worth and ability",
+      "text": "A and his rival, A-3, are both in love with B. She secretly favors A, but he's modest and less driven, so she pretends to prefer A-3 to push A into proving himself.",
       "text_part2": "",
       "lead_ups": [
         "595",
@@ -7794,7 +7794,7 @@ const PLOTTO_DATA = {
     },
     "236": {
       "id": "236",
-      "text": "A and A-3 are in love with B. B is about to marry A-3, whom A knows to be a crook. A induces his rival in love, A-3, to send B a certain gift, X; then, after X is sent, A proves that it was stolen by A-3",
+      "text": "A and A-3 are both in love with B, who's about to marry A-3, a crook. A tricks A-3 into sending B a stolen gift, then proves where it came from.",
       "text_part2": "",
       "lead_ups": [
         "1059",
@@ -7816,7 +7816,7 @@ const PLOTTO_DATA = {
     },
     "237": {
       "id": "237",
-      "text": "A discovers he is not a fugitive from justice, and returns to his native country, secretly abandoning B, for whom he had declared his love while thinking himself a criminal",
+      "text": "A learns he was never a fugitive and goes home, abandoning B without a word, though he'd told her he loved her when he thought he was a criminal.",
       "text_part2": "",
       "lead_ups": [
         "750",
@@ -7835,7 +7835,7 @@ const PLOTTO_DATA = {
     },
     "238": {
       "id": "238",
-      "text": "A is engaged to marry B. B-3, a designing woman, seeks to compromise A so B will give him up. B-2 is a generous woman who seeks by a secret venture to rescue A from the wiles of B-3 and restore him to B",
+      "text": "A is engaged to B. B-3, a scheming woman, tries to compromise him so B will break the engagement. B-2, a generous woman, secretly sets out to rescue A from B-3 and bring him back to B.",
       "text_part2": "",
       "lead_ups": [
         "4b",
@@ -7860,7 +7860,7 @@ const PLOTTO_DATA = {
     },
     "239": {
       "id": "239",
-      "text": "B, poor, would marry wealthy A, whom she does not love, for the freedom from care his money would give her",
+      "text": "B, who's poor, is willing to marry wealthy A, whom she doesn't love, for the security his money would give her.",
       "text_part2": "",
       "lead_ups": [
         "291",
@@ -7881,7 +7881,7 @@ const PLOTTO_DATA = {
     },
     "240": {
       "id": "240",
-      "text": "B, revealing the fact that she is in love with A, of a family at war with her own, is denied further intercourse with A by her father, F-A. B meets A clandestinely",
+      "text": "B admits she's in love with A, whose family is at war with hers, and her father, F-B, forbids her to see him. She meets A in secret.",
       "text_part2": "",
       "lead_ups": [
         "31",
@@ -7899,12 +7899,12 @@ const PLOTTO_DATA = {
       "characters": [
         "A",
         "B",
-        "F-A"
+        "F-B"
       ]
     },
     "241": {
       "id": "241",
-      "text": "B is in love with A, but his father F-A disapproves. She disguises herself and tries to impress F-A with her character and charm",
+      "text": "B is in love with A, but his father, F-A, disapproves. She disguises herself and tries to impress him with her character and charm.",
       "text_part2": "",
       "lead_ups": [
         "220",
@@ -7926,7 +7926,7 @@ const PLOTTO_DATA = {
     },
     "242": {
       "id": "242",
-      "text": "B disapproves of the men she meets in her own social and business world. B, disapproving of the men she meets in her own social and business world, envisions her ideal, the man she would like to meet, and fares forth secretly in search of him",
+      "text": "B, dissatisfied with the men she knows, imagines the kind of man she wants and secretly goes out to find him.",
       "text_part2": "",
       "lead_ups": [
         "13a",
@@ -7948,7 +7948,7 @@ const PLOTTO_DATA = {
     },
     "243": {
       "id": "243",
-      "text": "B, in love with A, rejects his love when she learns that he jilted B-2, B's dearest friend, to pay attentions to her",
+      "text": "B, in love with A, rejects him when she learns he left her best friend, B-2, to court her.",
       "text_part2": "",
       "lead_ups": [
         "15a",
@@ -7968,7 +7968,7 @@ const PLOTTO_DATA = {
     },
     "244": {
       "id": "244",
-      "text": "A resists the advances of B, a woman of questionable morals, who is in love with him",
+      "text": "A resists the advances of B, a woman of questionable morals, who is in love with him.",
       "text_part2": "",
       "lead_ups": [
         "687",
@@ -7990,7 +7990,7 @@ const PLOTTO_DATA = {
     },
     "245": {
       "id": "245",
-      "text": "A is accused by his rival, A-3, of being illegitimate",
+      "text": "A is accused by his rival, A-3, of being illegitimate.",
       "text_part2": "",
       "lead_ups": [
         "697b",
@@ -8011,7 +8011,7 @@ const PLOTTO_DATA = {
     },
     "246a": {
       "id": "246a",
-      "text": "Believing he owes it to duty and his family's expectations, A tries to secretly leave B, the woman he loves, rather than face her directly",
+      "text": "Believing duty and his family require it, A tries to leave B, the woman he loves, without a word.",
       "text_part2": "",
       "lead_ups": [
         "244",
@@ -8033,7 +8033,7 @@ const PLOTTO_DATA = {
     },
     "246b": {
       "id": "246b",
-      "text": "A, victim of an apparently hopeless love affair, seeks contentment in befriending all who are in need, especially those who are unjustly treated. A, by his ventures in altruism, finds that his hard nature undergoes a beneficial change",
+      "text": "A's love seems hopeless, so he throws himself into helping people in need, especially those treated unfairly. Over time, it softens his hard nature.",
       "text_part2": "",
       "lead_ups": [
         "248",
@@ -8053,7 +8053,7 @@ const PLOTTO_DATA = {
     },
     "247": {
       "id": "247",
-      "text": "A betrays B, thinking mistakenly that there is no one to take her part and avenge the wrong",
+      "text": "A betrays B, wrongly believing that no one will stand up for her or avenge the betrayal.",
       "text_part2": "",
       "lead_ups": [
         "15a",
@@ -8075,7 +8075,7 @@ const PLOTTO_DATA = {
     },
     "248": {
       "id": "248",
-      "text": "A, recognizing a relentless obligation, renounces B, with whom he is deeply in love",
+      "text": "A, deeply in love with B, gives her up out of a sense of duty.",
       "text_part2": "",
       "lead_ups": [
         "255",
@@ -8102,7 +8102,7 @@ const PLOTTO_DATA = {
     },
     "249": {
       "id": "249",
-      "text": "B, in love with A, rejects his love because she thinks him a man of evil mystery",
+      "text": "B, in love with A, turns him away because she thinks he's hiding something sinister.",
       "text_part2": "",
       "lead_ups": [
         "1163b",
@@ -8125,7 +8125,7 @@ const PLOTTO_DATA = {
     },
     "250": {
       "id": "250",
-      "text": "B is in love with A, but he avoids women altogether, convinced they're all temptations leading him astray",
+      "text": "B is in love with A, but he avoids women altogether, convinced they're all temptations leading him astray.",
       "text_part2": "",
       "lead_ups": [
         "10b",
@@ -8148,7 +8148,7 @@ const PLOTTO_DATA = {
     },
     "251": {
       "id": "251",
-      "text": "B, denied love, seeks happiness in a mental personification of love",
+      "text": "B, denied love, takes comfort in an imaginary lover she invents.",
       "text_part2": "",
       "lead_ups": [
         "32",
@@ -8171,7 +8171,7 @@ const PLOTTO_DATA = {
     },
     "252a": {
       "id": "252a",
-      "text": "B refuses A's offer of marriage because she feels that A is too model a man for her to be happy with",
+      "text": "B turns down A's proposal because she thinks he's too perfect to be happy with.",
       "text_part2": "",
       "lead_ups": [
         "1g",
@@ -8193,7 +8193,7 @@ const PLOTTO_DATA = {
     },
     "252b": {
       "id": "252b",
-      "text": "B refuses A's offer of marriage because she feels that he is so absent-minded he might forget he has married her",
+      "text": "B turns down A's proposal because he's so absent-minded she's afraid he'll forget they're married.",
       "text_part2": "",
       "lead_ups": [
         "204",
@@ -8214,7 +8214,7 @@ const PLOTTO_DATA = {
     },
     "253": {
       "id": "253",
-      "text": "B is loved by wealthy A. B does not love A, but, for certain reasons, she yields to his importunities and marries him",
+      "text": "B doesn't love wealthy A, but he keeps pursuing her, and eventually she gives in and marries him.",
       "text_part2": "",
       "lead_ups": [
         "291",
@@ -8236,7 +8236,7 @@ const PLOTTO_DATA = {
     },
     "254": {
       "id": "254",
-      "text": "B loves A, but feels she isn't good enough for him and believes that their marriage would hold him back",
+      "text": "B loves A, but feels she isn't good enough for him and believes that their marriage would hold him back.",
       "text_part2": "",
       "lead_ups": [
         "15a",
@@ -8258,7 +8258,7 @@ const PLOTTO_DATA = {
     },
     "255": {
       "id": "255",
-      "text": "A, who's hiding a secret about his identity that only he knows, loves and is loved by B",
+      "text": "A and B love each other, but A is hiding a secret about who he really is.",
       "text_part2": "",
       "lead_ups": [
         "718a",
@@ -8278,7 +8278,7 @@ const PLOTTO_DATA = {
     },
     "256": {
       "id": "256",
-      "text": "A, in love with B, leaves B for B-3, a woman who flatters his vanity and whose bold beauty has an appeal for him",
+      "text": "A, in love with B, leaves her for B-3, a striking woman who flatters his vanity.",
       "text_part2": "",
       "lead_ups": [
         "215a",
@@ -8300,7 +8300,7 @@ const PLOTTO_DATA = {
     },
     "257a": {
       "id": "257a",
-      "text": "A falls in love with B; but because of his situation, A is unable to have a relationship with her",
+      "text": "A falls in love with B, but his situation means he can't be with her.",
       "text_part2": "",
       "lead_ups": [
         "6a",
@@ -8321,7 +8321,7 @@ const PLOTTO_DATA = {
     },
     "257b": {
       "id": "257b",
-      "text": "A loves B; but, after A meets with misfortune, B gives her favor to A-3, A's rival in love",
+      "text": "A loves B, but when misfortune strikes him, she chooses his rival, A-3.",
       "text_part2": "",
       "lead_ups": [
         "680a",
@@ -8343,7 +8343,7 @@ const PLOTTO_DATA = {
     },
     "258": {
       "id": "258",
-      "text": "A, in spite of the fact that there are reasons why he should not marry, nevertheless plans to do so",
+      "text": "A plans to marry despite good reasons not to.",
       "text_part2": "",
       "lead_ups": [
         "124",
@@ -8366,7 +8366,7 @@ const PLOTTO_DATA = {
     },
     "259": {
       "id": "259",
-      "text": "A, when B, the woman he loves, refuses to marry him, becomes [1] blase and cynical, a misogynist; [2] reckless, 'goes to the dogs' or loses his mental balance in other ways; or [3] seeks to forget his unhappiness by indulging in a love for adventure",
+      "text": "When B, the woman he loves, turns down his proposal, A [1] becomes jaded and bitter about women; [2] turns reckless, goes off the rails or loses his mind; or [3] throws himself into adventure to forget his unhappiness.",
       "text_part2": "",
       "lead_ups": [
         "224",
@@ -8391,7 +8391,7 @@ const PLOTTO_DATA = {
     },
     "260a": {
       "id": "260a",
-      "text": "A is in love with B, but she rejects him for a rival, A-3. A has damaging information about A-3 that B does not",
+      "text": "A is in love with B, but she rejects him for his rival, A-3. A knows damaging things about A-3 that B doesn't.",
       "text_part2": "",
       "lead_ups": [
         "59",
@@ -8412,7 +8412,7 @@ const PLOTTO_DATA = {
     },
     "260b": {
       "id": "260b",
-      "text": "A loves B, but is estranged from her because he is so absent-minded and forgetful; he writes B a letter, assuring her that he has cured himself of his great failing—and forgets to post the letter",
+      "text": "A loves B but is estranged from her because he's so absent-minded. He writes to tell her he's no longer forgetful, then forgets to mail the letter.",
       "text_part2": "",
       "lead_ups": [
         "204",
@@ -8431,7 +8431,7 @@ const PLOTTO_DATA = {
     },
     "261": {
       "id": "261",
-      "text": "B's romance apparently goes wrong. As a consequence, she decides to marry A-3, whom she does not love",
+      "text": "B's romance seems to have gone wrong, so she decides to marry A-3, whom she doesn't love.",
       "text_part2": "",
       "lead_ups": [
         "262a",
@@ -8455,7 +8455,7 @@ const PLOTTO_DATA = {
     },
     "262a": {
       "id": "262a",
-      "text": "B receives a letter from an unknown source. B, influenced by an anonymous communication, breaks her engagement to marry A",
+      "text": "B breaks off her engagement to A because of an anonymous letter she receives.",
       "text_part2": "",
       "lead_ups": [
         "262b",
@@ -8475,7 +8475,7 @@ const PLOTTO_DATA = {
     },
     "262b": {
       "id": "262b",
-      "text": "B, in love with A, receives an unsigned letter in which the writer states that she is the mistress of A and begs B not to take A away from her",
+      "text": "B, in love with A, receives an anonymous letter from a woman claiming to be A's mistress, begging B not to take him away from her.",
       "text_part2": "",
       "lead_ups": [
         "98",
@@ -8494,7 +8494,7 @@ const PLOTTO_DATA = {
     },
     "262c": {
       "id": "262c",
-      "text": "B, in love with A, receives an unsigned letter in which the writer states that she is the wife of A by a secret marriage, and asks B to use her influence in persuading A to return to her",
+      "text": "B, in love with A, receives an anonymous letter from a woman claiming to be A's wife by a secret marriage, asking B to persuade him to return to her.",
       "text_part2": "",
       "lead_ups": [
         "415",
@@ -8514,7 +8514,7 @@ const PLOTTO_DATA = {
     },
     "263": {
       "id": "263",
-      "text": "B rejects A, an honorable lover, and accepts A-3, who is a knave. A becomes a crook",
+      "text": "A, a decent man, is turned down by B in favor of A-3, a scoundrel, and becomes a crook.",
       "text_part2": "",
       "lead_ups": [
         "958",
@@ -8535,7 +8535,7 @@ const PLOTTO_DATA = {
     },
     "264": {
       "id": "264",
-      "text": "B, in desperation and out of her great love, proposes marriage to A, and is rejected",
+      "text": "B loves A so much that she proposes to him, but he turns her down.",
       "text_part2": "",
       "lead_ups": [
         "194a",
@@ -8554,7 +8554,7 @@ const PLOTTO_DATA = {
     },
     "265a": {
       "id": "265a",
-      "text": "A, while in a psychic state, has a prophetic vision of his rival in love, A-3, discredited, and of himself achieving happiness in love",
+      "text": "In a trance, A has a vision of his rival, A-3, being exposed as a fraud and of himself finding happiness in love.",
       "text_part2": "",
       "lead_ups": [
         "300",
@@ -8577,7 +8577,7 @@ const PLOTTO_DATA = {
     },
     "265b": {
       "id": "265b",
-      "text": "A is very absent-minded. A, absent-minded, forgets that B has rejected his love and continues to pay court to her",
+      "text": "A is so absent-minded that he forgets B has turned him down and keeps courting her.",
       "text_part2": "",
       "lead_ups": [
         "260b",
@@ -8598,7 +8598,7 @@ const PLOTTO_DATA = {
     },
     "266": {
       "id": "266",
-      "text": "A would save B, the woman he loves, from marriage with a rival, A-3, when he discovers A-3 to be a scoundrel",
+      "text": "When A discovers his rival, A-3, is a scoundrel, he tries to save B, the woman he loves, from marrying him.",
       "text_part2": "",
       "lead_ups": [
         "206",
@@ -8620,7 +8620,7 @@ const PLOTTO_DATA = {
     },
     "267": {
       "id": "267",
-      "text": "B, discovering the perfidious nature of A-3, the man she has promised to marry, turns from him to accept A, by whose shrewdness A-3 was unmasked",
+      "text": "A cleverly exposes A-3, B's fianc\u00e9, as a scoundrel, and B drops him and turns to A.",
       "text_part2": "",
       "lead_ups": [
         "59",
@@ -8641,7 +8641,7 @@ const PLOTTO_DATA = {
     },
     "268": {
       "id": "268",
-      "text": "B refuses marriage with A, the man she loves, because of an obligation. B sacrifices happiness when, faithful to an obligation, she refuses marriage with A, the man she loves. Her sacrifice, in time, brings the consolation of spiritual joy for a hard duty nobly done",
+      "text": "Out of duty, B refuses to marry A, the man she loves. She gives up her own happiness, but over time finds peace in having done the right thing.",
       "text_part2": "",
       "lead_ups": [
         "243",
@@ -8662,7 +8662,7 @@ const PLOTTO_DATA = {
     },
     "269": {
       "id": "269",
-      "text": "B's father, F-B, bankrupt, refuses to give B in marriage to wealthy A-3, a man she does not love, in discharge of his debts",
+      "text": "Bankrupt F-B refuses to let wealthy A-3, whom B doesn't love, marry her as payment for his debts.",
       "text_part2": "",
       "lead_ups": [
         "177",
@@ -8685,7 +8685,7 @@ const PLOTTO_DATA = {
     },
     "270": {
       "id": "270",
-      "text": "B adores A in secret; and when A disappears and reappears with a bride, B still finds her happiness in the great, unselfish love she still has for him",
+      "text": "B is secretly in love with A. When he goes away and comes back married, she still finds happiness in loving him unselfishly.",
       "text_part2": "",
       "lead_ups": [
         "30",
@@ -8707,7 +8707,7 @@ const PLOTTO_DATA = {
     },
     "271": {
       "id": "271",
-      "text": "A and B are in love, but A realizes that marrying her, given how differently the world treats each of them, would create real difficulties for them both",
+      "text": "A and B are in love, but A realizes that marrying her, given how differently the world treats each of them, would create real difficulties for them both.",
       "text_part2": "",
       "lead_ups": [
         "1d",
@@ -8733,7 +8733,7 @@ const PLOTTO_DATA = {
     },
     "272": {
       "id": "272",
-      "text": "A falls in love with B, after taking vows that forbid marriage, or love of woman",
+      "text": "A falls in love with B after taking vows that forbid him to marry or love a woman.",
       "text_part2": "",
       "lead_ups": [
         "250",
@@ -8754,7 +8754,7 @@ const PLOTTO_DATA = {
     },
     "273": {
       "id": "273",
-      "text": "A falls in love with B, who is betrothed to his friend, A-2",
+      "text": "A falls in love with B, who is engaged to his friend, A-2.",
       "text_part2": "",
       "lead_ups": [
         "139",
@@ -8777,7 +8777,7 @@ const PLOTTO_DATA = {
     },
     "274": {
       "id": "274",
-      "text": "A becomes involved in a love affair at the same time that he becomes involved in a divorce proceeding as the 'other man'",
+      "text": "A falls in love with B just as he's named as \"the other man\" in a divorce case.",
       "text_part2": "",
       "lead_ups": [
         "1a",
@@ -8801,7 +8801,7 @@ const PLOTTO_DATA = {
     },
     "275": {
       "id": "275",
-      "text": "A and B, their families at enmity, fall in love with each other",
+      "text": "A and B fall in love, though their families are enemies.",
       "text_part2": "",
       "lead_ups": [
         "24a",
@@ -8827,7 +8827,7 @@ const PLOTTO_DATA = {
     },
     "276": {
       "id": "276",
-      "text": "A and B fall in love; but their fathers, F-A and F-B, are bitter political enemies",
+      "text": "A and B fall in love, but their fathers, F-A and F-B, are bitter political enemies.",
       "text_part2": "",
       "lead_ups": [
         "4b",
@@ -8849,7 +8849,7 @@ const PLOTTO_DATA = {
     },
     "277": {
       "id": "277",
-      "text": "B falls in love with A, who jilts a friend of B's, B-2, in order to pay suit to B. B-2 grieves so terribly over losing her false lover, A, that B's heart is wrung",
+      "text": "B falls in love with A, who left her friend, B-2, to court her. B-2 grieves so deeply over losing him that B is heartbroken for her.",
       "text_part2": "",
       "lead_ups": [
         "15a",
@@ -8869,7 +8869,7 @@ const PLOTTO_DATA = {
     },
     "278": {
       "id": "278",
-      "text": "B suffers persecution and sorrow by falling in love with A, who is married but is unable to tell her that he is married",
+      "text": "B falls in love with A, who is married but can't tell her, and it brings her sorrow.",
       "text_part2": "",
       "lead_ups": [
         "18",
@@ -8888,7 +8888,7 @@ const PLOTTO_DATA = {
     },
     "279": {
       "id": "279",
-      "text": "B, unmarried, falls in love with A, married. B, unmarried, falling in love with A, husband of B-3, is overcome with remorse. B flees from A and from the world to a solitary spot where she seeks to do penance and obtain a spiritual victory over her evil nature",
+      "text": "B falls in love with A, who is married to B-3, and is overcome with remorse. She withdraws from the world to a quiet place to do penance and overcome her own weakness.",
       "text_part2": "",
       "lead_ups": [
         "420",
@@ -8910,7 +8910,7 @@ const PLOTTO_DATA = {
     },
     "280a": {
       "id": "280a",
-      "text": "A discovers that A-3, his rival for the love of B, is a defaulter",
+      "text": "A discovers that his rival for B's love, A-3, is a swindler.",
       "text_part2": "",
       "lead_ups": [
         "245",
@@ -8933,7 +8933,7 @@ const PLOTTO_DATA = {
     },
     "280b": {
       "id": "280b",
-      "text": "A discovers that A-3, his rival for the love of B, is a transgressor. In order to prevent the truth from becoming known, A-3 kills A",
+      "text": "A discovers that his rival for B's love, A-3, is a swindler, and A-3 kills him to keep it quiet.",
       "text_part2": "",
       "lead_ups": [
         "280a",
@@ -8954,7 +8954,7 @@ const PLOTTO_DATA = {
     },
     "281a": {
       "id": "281a",
-      "text": "A wishes to marry B, but is already united to B-3 by a secret marriage",
+      "text": "A wants to marry B, but he's already secretly married to B-3.",
       "text_part2": "",
       "lead_ups": [
         "509",
@@ -8977,7 +8977,7 @@ const PLOTTO_DATA = {
     },
     "281b": {
       "id": "281b",
-      "text": "A, overwhelmed by misfortune in love, commits suicide",
+      "text": "A, overwhelmed by misfortune in love, commits suicide.",
       "text_part2": "",
       "lead_ups": [
         "313",
@@ -8996,7 +8996,7 @@ const PLOTTO_DATA = {
     },
     "281c": {
       "id": "281c",
-      "text": "A, poor, in love with B, suddenly puts forth a great effort and secures a large sum of money. A renounces his love for B and seeks to win wealthy B-3",
+      "text": "Poor A, in love with B, works hard and makes a lot of money. He abandons B and courts wealthy B-3.",
       "text_part2": "",
       "lead_ups": [
         "225",
@@ -9016,7 +9016,7 @@ const PLOTTO_DATA = {
     },
     "282a": {
       "id": "282a",
-      "text": "A's sense of filial obligation is so strong that, when ordered by his father, F-A, not to marry B, the girl he loves, he gives her up",
+      "text": "Out of a strong sense of duty to his father, A gives up B, the woman he loves, when F-A forbids the marriage.",
       "text_part2": "",
       "lead_ups": [
         "276",
@@ -9037,7 +9037,7 @@ const PLOTTO_DATA = {
     },
     "282b": {
       "id": "282b",
-      "text": "A, in love with B, is ordered by his father, F-A, and the elders of his community, to give her up",
+      "text": "A, in love with B, is ordered by his father, F-A, and the elders of his community to give her up.",
       "text_part2": "",
       "lead_ups": [
         "257a",
@@ -9058,7 +9058,7 @@ const PLOTTO_DATA = {
     },
     "283": {
       "id": "283",
-      "text": "B loves A, but rejects his love because of petty differences, and because her father, F-B, is an enemy of A's father, F-A",
+      "text": "B turns down A, whom she loves, over petty differences and because her father, F-B, and A's father, F-A, are enemies.",
       "text_part2": "",
       "lead_ups": [
         "295a",
@@ -9082,7 +9082,7 @@ const PLOTTO_DATA = {
     },
     "284": {
       "id": "284",
-      "text": "B, in love with A, is compelled by her parents, F-B and M-B, to marry A-3",
+      "text": "B, in love with A, is forced by her parents, F-B and M-B, to marry A-3.",
       "text_part2": "",
       "lead_ups": [
         "283",
@@ -9106,7 +9106,7 @@ const PLOTTO_DATA = {
     },
     "285": {
       "id": "285",
-      "text": "B cannot marry A, the man she loves, because of her promise to live with her widowed father, F-B, and make a home for him",
+      "text": "B can't marry A, the man she loves, because she promised to live with her widowed father, F-B, and make a home for him.",
       "text_part2": "",
       "lead_ups": [
         "992",
@@ -9126,7 +9126,7 @@ const PLOTTO_DATA = {
     },
     "286": {
       "id": "286",
-      "text": "B is ordered by her parents to have nothing to do with A. B allows herself to be governed by filial duty when her parents, F-B and M-B, order her to have nothing to do with A, the man she loves",
+      "text": "B obeys her parents, F-B and M-B, out of duty when they order her to stay away from A, the man she loves.",
       "text_part2": "",
       "lead_ups": [
         "250",
@@ -9148,7 +9148,7 @@ const PLOTTO_DATA = {
     },
     "287": {
       "id": "287",
-      "text": "A finds that he cannot do justice to his chosen career if he marries B, the woman he loves",
+      "text": "A realizes he can't do justice to his career if he marries B, the woman he loves.",
       "text_part2": "",
       "lead_ups": [
         "302",
@@ -9168,7 +9168,7 @@ const PLOTTO_DATA = {
     },
     "288": {
       "id": "288",
-      "text": "A fears he's inherited the dark traits of an ancestor. As a result, he doesn't dare ask B to marry him",
+      "text": "A fears he's inherited the dark traits of an ancestor. As a result, he doesn't dare ask B to marry him.",
       "text_part2": "",
       "lead_ups": [
         "720",
@@ -9189,7 +9189,7 @@ const PLOTTO_DATA = {
     },
     "289": {
       "id": "289",
-      "text": "A, in love with B and engaged to marry her, has almost wrecked his life with dissipation and feels that he should give B up",
+      "text": "A is engaged to B, whom he loves, but he's nearly wrecked his life with reckless living and feels he's not good enough for her.",
       "text_part2": "",
       "lead_ups": [
         "850b",
@@ -9209,7 +9209,7 @@ const PLOTTO_DATA = {
     },
     "290": {
       "id": "290",
-      "text": "B is in love with A, but the sentiment of her family is against A and ranged on the side of A-3, A's rival in love",
+      "text": "B is in love with A, but her family opposes him and backs his rival, A-3.",
       "text_part2": "",
       "lead_ups": [
         "280a",
@@ -9230,7 +9230,7 @@ const PLOTTO_DATA = {
     },
     "291": {
       "id": "291",
-      "text": "B loves, and is beloved by, A, a man who is poor but of admirable character; but B, accustomed to luxury, shrinks from the idea of poverty, even with love",
+      "text": "B and A love each other, but B, who's used to luxury, is afraid to marry A, a good man, because he's poor.",
       "text_part2": "",
       "lead_ups": [
         "334a",
@@ -9252,7 +9252,7 @@ const PLOTTO_DATA = {
     },
     "292": {
       "id": "292",
-      "text": "A considers B the picture of perfection, but in reality, she's a woman of questionable character",
+      "text": "A thinks B is perfect, but she's a woman of questionable morals.",
       "text_part2": "",
       "lead_ups": [
         "220",
@@ -9274,7 +9274,7 @@ const PLOTTO_DATA = {
     },
     "293": {
       "id": "293",
-      "text": "A is an aristocrat; and B, the woman he loves, is a 'daughter of the people' and hates the aristocracy",
+      "text": "A, an aristocrat, loves B, a working-class woman who despises the aristocracy.",
       "text_part2": "",
       "lead_ups": [
         "24a",
@@ -9298,7 +9298,7 @@ const PLOTTO_DATA = {
     },
     "294a": {
       "id": "294a",
-      "text": "A discovers that his friend, A-2, is cruelly fickle in his love affair with B. A, discovering that his friend, A-2, is cruelly fickle in his love affair with B, takes him to task for it",
+      "text": "A discovers that his friend, A-2, is cruelly fickle in his relationship with B, and confronts him about it.",
       "text_part2": "",
       "lead_ups": [
         "287",
@@ -9320,7 +9320,7 @@ const PLOTTO_DATA = {
     },
     "294b": {
       "id": "294b",
-      "text": "A, in order to arouse the jealousy of his friend, A-2, and cure him of fickleness in love, pretends to be in love with B, A-2's sweetheart",
+      "text": "A pretends to be in love with B, his friend A-2's girlfriend, hoping jealousy will cure A-2 of his fickleness.",
       "text_part2": "",
       "lead_ups": [
         "294a"
@@ -9339,7 +9339,7 @@ const PLOTTO_DATA = {
     },
     "295a": {
       "id": "295a",
-      "text": "A is in love with B; and he sues F-B, father of B, for damages sustained in a certain proceeding",
+      "text": "A, in love with B, sues her father, F-B, for damages.",
       "text_part2": "",
       "lead_ups": [
         "295b",
@@ -9362,7 +9362,7 @@ const PLOTTO_DATA = {
     },
     "295b": {
       "id": "295b",
-      "text": "A, in love with B, and disapproved of by F-B, father of B, is forcibly ejected from the home of B by F-B. A brings suit for damages against F-B",
+      "text": "A, who loves B, is ejected from her home by her father, F-B, and sues him for damages.",
       "text_part2": "",
       "lead_ups": [
         "299",
@@ -9383,7 +9383,7 @@ const PLOTTO_DATA = {
     },
     "296": {
       "id": "296",
-      "text": "A tells B, with whom he is in love, that he has killed A-3. A tells B, the woman he loves, that he has killed A-3, and asks her to call the police",
+      "text": "A tells B that he has killed A-3 and asks her to call the police.",
       "text_part2": "",
       "lead_ups": [
         "220",
@@ -9404,7 +9404,7 @@ const PLOTTO_DATA = {
     },
     "297": {
       "id": "297",
-      "text": "A is the presiding magistrate at the trial for murder of B, the woman he loves",
+      "text": "A is the judge at the murder trial of B, the woman he loves.",
       "text_part2": "",
       "lead_ups": [
         "403",
@@ -9426,7 +9426,7 @@ const PLOTTO_DATA = {
     },
     "298a": {
       "id": "298a",
-      "text": "A, an eligible young man, is mystified by discovering in a newspaper the announcement of his betrothal to BX, a woman he does not know",
+      "text": "A is baffled to read in the newspaper that he's engaged to BX, a woman he's never met.",
       "text_part2": "",
       "lead_ups": [
         "24e",
@@ -9444,7 +9444,7 @@ const PLOTTO_DATA = {
     },
     "298b": {
       "id": "298b",
-      "text": "A is left a fortune by a deceased relative provided he will marry BX, a woman he does not know",
+      "text": "A is left a fortune by a relative, but only if he marries BX, a woman he's never met.",
       "text_part2": "",
       "lead_ups": [
         "1432",
@@ -9463,7 +9463,7 @@ const PLOTTO_DATA = {
     },
     "298c": {
       "id": "298c",
-      "text": "A is appealed to for aid by BX, a woman he does not know. A, appealed to for aid by a stranger, BX, refuses aid, and regrets the refusal when BX mysteriously disappears. A considers himself under an obligation to find BX",
+      "text": "A refuses to help BX, a stranger who asks for it. When she mysteriously disappears, he regrets it and feels obligated to find her.",
       "text_part2": "",
       "lead_ups": [
         "669",
@@ -9483,7 +9483,7 @@ const PLOTTO_DATA = {
     },
     "299": {
       "id": "299",
-      "text": "A is in love with B; but F-B, father of B, orders A to keep away from the house and away from B",
+      "text": "A is in love with B, but her father, F-B, orders him to stay away from her and the house.",
       "text_part2": "",
       "lead_ups": [
         "43",
@@ -9505,7 +9505,7 @@ const PLOTTO_DATA = {
     },
     "300": {
       "id": "300",
-      "text": "A is in love with B; but B is engaged to A-3—a fact which A suddenly discovers",
+      "text": "A is in love with B, but he suddenly learns she's engaged to A-3.",
       "text_part2": "",
       "lead_ups": [
         "299",
@@ -9528,7 +9528,7 @@ const PLOTTO_DATA = {
     },
     "301a": {
       "id": "301a",
-      "text": "A's rival in love, A-3, is favored by F-B, father of B",
+      "text": "B's father, F-B, favors A-3 over A, his rival for her love.",
       "text_part2": "",
       "lead_ups": [
         "137a",
@@ -9552,7 +9552,7 @@ const PLOTTO_DATA = {
     },
     "301b": {
       "id": "301b",
-      "text": "A's rival in love, A-3, finds a certain object B has lost, an object, X, that proves B's love for A. A-3 appropriates X and says nothing about it",
+      "text": "A's rival, A-3, finds something B lost that proves she loves A, and keeps it a secret.",
       "text_part2": "",
       "lead_ups": [
         "165",
@@ -9575,7 +9575,7 @@ const PLOTTO_DATA = {
     },
     "302": {
       "id": "302",
-      "text": "A, if he marries B, the woman he loves, will be disinherited",
+      "text": "A will be disinherited if he marries B, the woman he loves.",
       "text_part2": "",
       "lead_ups": [
         "96",
@@ -9596,7 +9596,7 @@ const PLOTTO_DATA = {
     },
     "303": {
       "id": "303",
-      "text": "A's love for B runs into obstacles because: [1] he's poor; [2] too old; [3] too young; [4] from a lower-status family; [5] from a higher-status family; [6] one of the idle rich; [7] has a hereditary health condition; [8] has a questionable character; [9] is divorced; [10] is a former convict; [11] is under some kind of cloud of suspicion; or [12] wealthy",
+      "text": "A's love for B runs into obstacles because he's [1] poor; [2] too old; [3] too young; [4] from a lower-status family; [5] from a higher-status family; [6] rich and idle; [7] carrying a hereditary health condition; [8] of questionable character; [9] divorced; [10] a former convict; [11] under suspicion; or [12] wealthy.",
       "text_part2": "",
       "lead_ups": [
         "291",
@@ -9639,7 +9639,7 @@ const PLOTTO_DATA = {
     },
     "304": {
       "id": "304",
-      "text": "A is resolved to marry B, but relentless duty stands in the way",
+      "text": "A is determined to marry B, but a sense of duty stands in his way.",
       "text_part2": "",
       "lead_ups": [
         "285",
@@ -9661,7 +9661,7 @@ const PLOTTO_DATA = {
     },
     "305": {
       "id": "305",
-      "text": "B knows nothing about her own birth and parentage. Her rejected lover, A, spitefully spreads a rumor suggesting she comes from disreputable stock",
+      "text": "B doesn't know who her parents were, so A, a suitor she turned down, spitefully spreads a rumor that she comes from a disreputable family.",
       "text_part2": "",
       "lead_ups": [
         "697b",
@@ -9682,7 +9682,7 @@ const PLOTTO_DATA = {
     },
     "306": {
       "id": "306",
-      "text": "B, in love with A, is detained by her father, F-B, when she seeks to keep an appointment with A",
+      "text": "B, in love with A, is stopped by her father, F-B, when she tries to meet him.",
       "text_part2": "",
       "lead_ups": [
         "308a",
@@ -9703,7 +9703,7 @@ const PLOTTO_DATA = {
     },
     "307": {
       "id": "307",
-      "text": "B, stuck with selfish A in an isolated place, eventually abandons her romantic views of love",
+      "text": "B is stuck with selfish A in a remote place, causing her to gradually give up her romantic notions about love.",
       "text_part2": "",
       "lead_ups": [
         "31",
@@ -9723,7 +9723,7 @@ const PLOTTO_DATA = {
     },
     "308a": {
       "id": "308a",
-      "text": "B is locked in her room by her father, F-B, in order to prevent her from meeting her lover, A, and telling him of her love",
+      "text": "B is locked in her room by her father, F-B, so she can't meet A and tell him she loves him.",
       "text_part2": "",
       "lead_ups": [
         "306",
@@ -9743,7 +9743,7 @@ const PLOTTO_DATA = {
     },
     "308b": {
       "id": "308b",
-      "text": "B sends a letter to her sweetheart, A, but it is intercepted by B's father, F-B, who does not approve of A",
+      "text": "B sends A a letter, but her father, F-B, who disapproves of him, intercepts it.",
       "text_part2": "",
       "lead_ups": [
         "1461d",
@@ -9764,7 +9764,7 @@ const PLOTTO_DATA = {
     },
     "308c": {
       "id": "308c",
-      "text": "B sends a gift to A, the man she loves. Unknown to B, AU-B, an aunt of B's who does not approve of A, secretly alters or marks the gift in such a way as to make it offensive to A, or exchanges the gift for some other object which will offend A",
+      "text": "B sends A, the man she loves, a gift, but her aunt, AU-B, who disapproves of him, secretly makes it offensive to him without B knowing.",
       "text_part2": "",
       "lead_ups": [
         "63"
@@ -9783,7 +9783,7 @@ const PLOTTO_DATA = {
     },
     "309": {
       "id": "309",
-      "text": "B and A are in love; but B, unknown to A, is already married",
+      "text": "A and B are in love, but A doesn't know B is already married.",
       "text_part2": "",
       "lead_ups": [
         "453",
@@ -9804,7 +9804,7 @@ const PLOTTO_DATA = {
     },
     "310": {
       "id": "310",
-      "text": "B breaks her engagement to marry A because she feels unequal to the responsibilities of married life",
+      "text": "B calls off her engagement to A because she feels she isn't ready for the responsibilities of marriage.",
       "text_part2": "",
       "lead_ups": [
         "908",
@@ -9823,7 +9823,7 @@ const PLOTTO_DATA = {
     },
     "311": {
       "id": "311",
-      "text": "B's parents, F-B and M-B, disapprove of A, B's lover, because of his lack of initiative",
+      "text": "B loves A, but her parents, F-B and M-B, disapprove of him because he lacks ambition.",
       "text_part2": "",
       "lead_ups": [
         "958",
@@ -9844,7 +9844,7 @@ const PLOTTO_DATA = {
     },
     "312": {
       "id": "312",
-      "text": "B's love for A encounters obstacles because: [1] Either B's father, F-B, or mother, M-B, knows a secret supposedly infamous regarding A; [2] M-B and F-B are jealous of B and do not want her to marry any one; [3] B is the sole support of M-B and F-B; or [4] B has a career before her which marriage would render impossible",
+      "text": "B's love for A runs into obstacles because [1] one of her parents, F-B or M-B, knows a supposedly scandalous secret about A; [2] F-B and M-B are possessive of her and don't want her to marry anyone; [3] B is her parents' only means of support; or [4] B has a career ahead of her that marriage would end.",
       "text_part2": "",
       "lead_ups": [
         "98",
@@ -9868,7 +9868,7 @@ const PLOTTO_DATA = {
     },
     "313": {
       "id": "313",
-      "text": "A has F-B's promise that he can marry his daughter, B. But F-B goes back on it and compels B to marry the richer A-3",
+      "text": "F-B promises A he can marry his daughter, B, but breaks his word and forces her to marry the wealthier A-3.",
       "text_part2": "",
       "lead_ups": [
         "110",
@@ -9891,7 +9891,7 @@ const PLOTTO_DATA = {
     },
     "314": {
       "id": "314",
-      "text": "A, in love with B and about to marry her, is detained and does not reach B's house in time for the wedding. A, prevented by circumstances from marrying B, as planned, discovers the unworthiness of B and decides not to marry her at all",
+      "text": "A, about to marry B, is delayed and misses the wedding, and in the meantime discovers she isn't worthy of him and decides not to marry her after all.",
       "text_part2": "",
       "lead_ups": [
         "233",
@@ -9919,7 +9919,7 @@ const PLOTTO_DATA = {
     },
     "315": {
       "id": "315",
-      "text": "A's love is rejected by B; and A, in an effort to forget, buries himself in an isolated part of the country",
+      "text": "B rejects A, so he moves to a remote part of the country to try to forget her.",
       "text_part2": "",
       "lead_ups": [
         "286",
@@ -9943,7 +9943,7 @@ const PLOTTO_DATA = {
     },
     "316": {
       "id": "316",
-      "text": "A, when B fails to keep a tryst with him, considers the failure a rejection of love",
+      "text": "B doesn't show up to meet A, so he assumes she's rejected his love.",
       "text_part2": "",
       "lead_ups": [
         "146",
@@ -9963,7 +9963,7 @@ const PLOTTO_DATA = {
     },
     "317": {
       "id": "317",
-      "text": "A is in love with B, but B proves false to him",
+      "text": "A is in love with B, but she betrays him.",
       "text_part2": "",
       "lead_ups": [
         "316",
@@ -9986,7 +9986,7 @@ const PLOTTO_DATA = {
     },
     "318": {
       "id": "318",
-      "text": "A sees in a newspaper the announcement of the engagement of B, the woman he loves, to A-3",
+      "text": "A reads in the newspaper that B, the woman he loves, is engaged to A-3.",
       "text_part2": "",
       "lead_ups": [
         "284",
@@ -10007,7 +10007,7 @@ const PLOTTO_DATA = {
     },
     "319": {
       "id": "319",
-      "text": "A, in love with B, secretly discovers that B is about to marry his friend, A-2",
+      "text": "A, in love with B, secretly discovers that B is about to marry his friend, A-2.",
       "text_part2": "",
       "lead_ups": [
         "221a",
@@ -10027,7 +10027,7 @@ const PLOTTO_DATA = {
     },
     "320": {
       "id": "320",
-      "text": "A, in love with B, thinks B is a confirmed coquette, and is merely playing with him",
+      "text": "A, in love with B, thinks she's a habitual flirt who's just toying with him.",
       "text_part2": "",
       "lead_ups": [
         "56",
@@ -10049,7 +10049,7 @@ const PLOTTO_DATA = {
     },
     "321a": {
       "id": "321a",
-      "text": "A, heartbroken when B, the woman he loves, refuses him, makes peace with it",
+      "text": "When B, the woman he loves, refuses him, A is heartbroken but makes peace with it.",
       "text_part2": "",
       "lead_ups": [
         "898",
@@ -10070,7 +10070,7 @@ const PLOTTO_DATA = {
     },
     "321b": {
       "id": "321b",
-      "text": "A falls in love with B and intends to marry her. A's parents, F-A and M-A, do not approve of B, and A is shipped off to South Africa to get him out of danger and give him a chance to do some serious thinking",
+      "text": "A falls in love with B and wants to marry her, but his parents, F-A and M-A, disapprove of her, so they send him abroad to get him away from her and give him time to think.",
       "text_part2": "",
       "lead_ups": [
         "220",
@@ -10092,7 +10092,7 @@ const PLOTTO_DATA = {
     },
     "322a": {
       "id": "322a",
-      "text": "A, in love with B, finds her unresponsive, reserved and distant",
+      "text": "A, in love with B, finds her reserved and distant.",
       "text_part2": "",
       "lead_ups": [
         "85a",
@@ -10112,7 +10112,7 @@ const PLOTTO_DATA = {
     },
     "322b": {
       "id": "322b",
-      "text": "A's love is rejected by B because, as she frankly tells him, he is hard-hearted and has made money his god. B advises A to go away somewhere and try to develop the generous side of his character",
+      "text": "B rejects A, telling him bluntly that he's hard-hearted and cares only about money, and advises him to go away and learn to be more generous.",
       "text_part2": "",
       "lead_ups": [
         "781",
@@ -10133,7 +10133,7 @@ const PLOTTO_DATA = {
     },
     "323": {
       "id": "323",
-      "text": "B, whose background is very different from A's, is abandoned by him even though they love each other",
+      "text": "A abandons B because their backgrounds are so different, though they love each other.",
       "text_part2": "",
       "lead_ups": [
         "23a",
@@ -10154,7 +10154,7 @@ const PLOTTO_DATA = {
     },
     "324": {
       "id": "324",
-      "text": "B loses the love of A when B-3 comes into his life",
+      "text": "B loses A's love to B-3.",
       "text_part2": "",
       "lead_ups": [
         "238",
@@ -10174,7 +10174,7 @@ const PLOTTO_DATA = {
     },
     "325": {
       "id": "325",
-      "text": "B, heartbroken by a failed love, makes peace with it",
+      "text": "B, heartbroken by a failed love, makes peace with it.",
       "text_part2": "",
       "lead_ups": [
         "286",
@@ -10195,7 +10195,7 @@ const PLOTTO_DATA = {
     },
     "326": {
       "id": "326",
-      "text": "B loves A with all her heart but refuses his proposal of marriage because [1] she is so much older than A; [2] she discovers that A does not love her; [3] she considers A an impractical dreamer; or [4] she feels herself under a compelling obligation",
+      "text": "B loves A deeply but turns down his proposal because [1] she's so much older than he is; [2] she finds out he doesn't love her; [3] she thinks he's an impractical dreamer; or [4] she feels bound by duty.",
       "text_part2": "",
       "lead_ups": [
         "20a",
@@ -10221,7 +10221,7 @@ const PLOTTO_DATA = {
     },
     "327a": {
       "id": "327a",
-      "text": "B loves A, but A, apparently, does not return her love",
+      "text": "B loves A, but it seems he doesn't love her back.",
       "text_part2": "",
       "lead_ups": [
         "322a",
@@ -10244,7 +10244,7 @@ const PLOTTO_DATA = {
     },
     "327b": {
       "id": "327b",
-      "text": "B loves A; and A, who is kind to B but not in love with her, does not even suspect that he is the object of her affections",
+      "text": "B loves A, but he's only kind to her and has no idea she loves him.",
       "text_part2": "",
       "lead_ups": [
         "15a",
@@ -10264,7 +10264,7 @@ const PLOTTO_DATA = {
     },
     "328": {
       "id": "328",
-      "text": "A and B are in love and betrothed; A, supposed dead by B, returns and finds B arrayed for marriage with A-3, and accuses her of faithlessness",
+      "text": "A and B are engaged, but B thinks A is dead, so when he returns, he finds her about to marry A-3 and accuses her of being unfaithful.",
       "text_part2": "",
       "lead_ups": [
         "770a",
@@ -10288,7 +10288,7 @@ const PLOTTO_DATA = {
     },
     "329": {
       "id": "329",
-      "text": "A falls in love with B in spite of the fact that his friend, A-2, has warned him against her",
+      "text": "A falls in love with B even though his friend, A-2, has warned him about her.",
       "text_part2": "",
       "lead_ups": [
         "273",
@@ -10310,7 +10310,7 @@ const PLOTTO_DATA = {
     },
     "330a": {
       "id": "330a",
-      "text": "A, wealthy, is in love with B. A's friends, A-2, A-2, think that B is a designing fortune hunter",
+      "text": "Wealthy A is in love with B, but his friends, A-2, think she's a fortune hunter.",
       "text_part2": "",
       "lead_ups": [
         "149",
@@ -10332,7 +10332,7 @@ const PLOTTO_DATA = {
     },
     "330b": {
       "id": "330b",
-      "text": "A's father, F-A, disapproves of B, A's sweetheart. B, by a secret venture, proves her charm and worth to A's father, F-A, and he withdraws his objections to her marriage with A",
+      "text": "A's father, F-A, disapproves of B, the woman A loves, but she secretly proves her charm and worth to him, so he gives his blessing.",
       "text_part2": "",
       "lead_ups": [
         "276",
@@ -10353,7 +10353,7 @@ const PLOTTO_DATA = {
     },
     "331": {
       "id": "331",
-      "text": "B defies what others expect of her by falling in love with A, a man whose background is very different from her own",
+      "text": "B defies what others expect of her by falling in love with A, a man from a very different background.",
       "text_part2": "",
       "lead_ups": [
         "31",
@@ -10375,7 +10375,7 @@ const PLOTTO_DATA = {
     },
     "332": {
       "id": "332",
-      "text": "B, whose background differs from A's, seeks to marry the man she loves, despite the obstacles that difference creates",
+      "text": "B wants to marry A, the man she loves, despite the obstacles their very different backgrounds create.",
       "text_part2": "",
       "lead_ups": [
         "23a",
@@ -10395,7 +10395,7 @@ const PLOTTO_DATA = {
     },
     "333": {
       "id": "333",
-      "text": "A makes a gift to B, the woman he wishes to marry—a gift of value, X, which is proved to have been stolen",
+      "text": "A gives B, the woman he hopes to marry, a valuable gift that turns out to be stolen.",
       "text_part2": "",
       "lead_ups": [
         "59",
@@ -10416,7 +10416,7 @@ const PLOTTO_DATA = {
     },
     "334a": {
       "id": "334a",
-      "text": "A's profession is a hazardous one—aviator, automobile racing driver, steeple jack, 'human fly'—and B considers this fact an obstacle to their marriage",
+      "text": "A has a dangerous job, and B sees it as an obstacle to their marriage.",
       "text_part2": "",
       "lead_ups": [
         "8a",
@@ -10436,7 +10436,7 @@ const PLOTTO_DATA = {
     },
     "334b": {
       "id": "334b",
-      "text": "A, in love with B, was divorced from his first wife. B's parents, F-B and M-B, have religious scruples against B's marrying a divorced man",
+      "text": "A, who's divorced, is in love with B, but her parents, F-B and M-B, object on religious grounds to her marrying a divorced man.",
       "text_part2": "",
       "lead_ups": [
         "379",
@@ -10460,7 +10460,7 @@ const PLOTTO_DATA = {
     },
     "335": {
       "id": "335",
-      "text": "A, in love with B, discovers that B's desire for a career is an obstacle to their marriage",
+      "text": "A, in love with B, learns that her career ambitions stand in the way of their marriage.",
       "text_part2": "",
       "lead_ups": [
         "1099",
@@ -10480,7 +10480,7 @@ const PLOTTO_DATA = {
     },
     "336a": {
       "id": "336a",
-      "text": "B loves A and is about to marry A-3. Accused of faithlessness by A, B shows a dagger, and declares that she intends to kill herself at the altar steps before A-3 can claim her for a bride",
+      "text": "B loves A but is about to marry A-3, so when A accuses her of being unfaithful, she shows him a dagger and says she'll kill herself before the wedding.",
       "text_part2": "",
       "lead_ups": [
         "284",
@@ -10501,7 +10501,7 @@ const PLOTTO_DATA = {
     },
     "336b": {
       "id": "336b",
-      "text": "B believed that her lover, A, was what he seemed to be, poor and humble; but he reveals himself as a man of wealth and station, incognito. B, who considered A poor and humble, discovers that he is a man of wealth and station; and, oddly enough, in B's mind A's deception outbalances the wealth and rank, and she makes his high estate an obstacle to their love",
+      "text": "B loves A, who has pretended to be poor and humble. When she learns he's wealthy, she resents the deception so much that she lets his wealth come between them.",
       "text_part2": "",
       "lead_ups": [
         "232",
@@ -10521,7 +10521,7 @@ const PLOTTO_DATA = {
     },
     "337a": {
       "id": "337a",
-      "text": "A, in love with B, meets with misfortune when he leaves B for B-3, a woman who flatters his vanity",
+      "text": "A, in love with B, leaves her for B-3, a woman who flatters his vanity, and suffers misfortune because of it.",
       "text_part2": "",
       "lead_ups": [
         "256",
@@ -10542,7 +10542,7 @@ const PLOTTO_DATA = {
     },
     "337b": {
       "id": "337b",
-      "text": "A, engaged to marry B-3, abandons her and marries B. B-3 sues A for breach of promise",
+      "text": "A, engaged to B-3, abandons her and marries B, so B-3 sues him for breaking the engagement.",
       "text_part2": "",
       "lead_ups": [
         "94a",
@@ -10562,7 +10562,7 @@ const PLOTTO_DATA = {
     },
     "338": {
       "id": "338",
-      "text": "A is told by B-7, a maid in the home of B, A's sweetheart, that B has informed the police of A's criminal operations, and that he is an ex-convict",
+      "text": "A learns from B-7, a maid in B's household, that B has gone to the police about his crimes and his criminal record.",
       "text_part2": "",
       "lead_ups": [
         "1175a",
@@ -10586,7 +10586,7 @@ const PLOTTO_DATA = {
     },
     "339": {
       "id": "339",
-      "text": "B, supposing A, the man she loves, to be dead, yields to the wishes of her parents, F-B and M-B, and consents to a marriage with A-3",
+      "text": "B thinks A, the man she loves, is dead, so she gives in to her parents, F-B and M-B, and agrees to marry A-3.",
       "text_part2": "",
       "lead_ups": [
         "233",
@@ -10610,7 +10610,7 @@ const PLOTTO_DATA = {
     },
     "340": {
       "id": "340",
-      "text": "B loves A, and is loved by him in return. B-3 steals him away from B through underhanded means",
+      "text": "B and A love each other, but B-3 schemes to steal him away from her, and she succeeds.",
       "text_part2": "",
       "lead_ups": [
         "41a",
@@ -10631,7 +10631,7 @@ const PLOTTO_DATA = {
     },
     "341": {
       "id": "341",
-      "text": "B's mother, M-B, is determined that B shall marry wealth; so, rejecting the man she loves, who is poor, to marry the man she does not love, who is rich, B is plunged into unhappiness",
+      "text": "M-B is determined that her daughter, B, marry a wealthy man, so B turns down the poor man she loves for a rich man she doesn't love, and is unhappy.",
       "text_part2": "",
       "lead_ups": [
         "261",
