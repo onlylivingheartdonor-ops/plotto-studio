@@ -12315,7 +12315,7 @@ const PLOTTO_DATA = {
     },
     "400": {
       "id": "400",
-      "text": "B deserts her husband, A, for another man, A-3. B, deserting her husband, A, for A-3, discovers that A-3 is in love with another married woman",
+      "text": "B leaves her husband, A, for A-3, only to find out A-3 loves someone else's wife.",
       "text_part2": "",
       "lead_ups": [
         "444",
@@ -12336,7 +12336,7 @@ const PLOTTO_DATA = {
     },
     "401": {
       "id": "401",
-      "text": "B's husband, A, has failed to return home and B is worried about him. B, thinking her husband A is in danger, plunges into danger herself on the chance of finding him and helping him",
+      "text": "When her husband, A, fails to come home, B fears he's in danger and risks her own safety to find and help him.",
       "text_part2": "",
       "lead_ups": [
         "538",
@@ -12356,7 +12356,7 @@ const PLOTTO_DATA = {
     },
     "402": {
       "id": "402",
-      "text": "B, married to A, supposes A is dead and marries A-3. A, supposed to be dead, returns mysteriously as from the grave. A seeks to force B to give up A-3, the man she has married",
+      "text": "B marries A-3, thinking her husband, A, is dead. Then A turns up alive and demands that she leave A-3.",
       "text_part2": "",
       "lead_ups": [
         "49",
@@ -12379,7 +12379,7 @@ const PLOTTO_DATA = {
     },
     "403": {
       "id": "403",
-      "text": "B, driven past endurance by her tyrannical husband, A, slips poison into his drink and flees before it takes effect",
+      "text": "Pushed past her limit by her tyrannical husband, A, B slips poison into his drink and flees before it takes effect.",
       "text_part2": "",
       "lead_ups": [
         "368b",
@@ -12403,7 +12403,7 @@ const PLOTTO_DATA = {
     },
     "404": {
       "id": "404",
-      "text": "B, in a loveless marriage with A-3, obtains a divorce and begins searching for A, the man she loves and from whom she became estranged",
+      "text": "B gets a divorce from A-3, ending a loveless marriage, and sets out to find A, the man she still loves.",
       "text_part2": "",
       "lead_ups": [
         "261",
@@ -12426,7 +12426,7 @@ const PLOTTO_DATA = {
     },
     "405": {
       "id": "405",
-      "text": "A, a widower, remarries but feels guilty, as if he's betrayed his first wife, B-3. His brooding makes his new wife, B, unhappy",
+      "text": "A, a widower, remarries but feels guilty, as if he's betrayed his first wife, B-3. His brooding makes his new wife, B, unhappy.",
       "text_part2": "",
       "lead_ups": [
         "486a",
@@ -12448,7 +12448,7 @@ const PLOTTO_DATA = {
     },
     "406": {
       "id": "406",
-      "text": "B, just married to A, tells A she does not love him. B informs her husband, A, that she married him from pique and because A-3, the man she loves, married B-3",
+      "text": "B, newly married to A, admits she doesn't love him. She married him to spite A-3, the man she loves, who married B-3.",
       "text_part2": "",
       "lead_ups": [
         "261",
@@ -12470,7 +12470,7 @@ const PLOTTO_DATA = {
     },
     "407": {
       "id": "407",
-      "text": "B is flogged by her husband, A, for a transgression she did not commit",
+      "text": "B's husband, A, beats her for something she didn't do.",
       "text_part2": "",
       "lead_ups": [
         "376",
@@ -12491,7 +12491,7 @@ const PLOTTO_DATA = {
     },
     "408": {
       "id": "408",
-      "text": "B, wife of A, keeps their house so well-ordered, and is so tyrannical and unreasonable about it, that A's home life becomes a hell",
+      "text": "A's wife, B, is so unreasonable and controlling about keeping the house in order that his home life is hell.",
       "text_part2": "",
       "lead_ups": [
         "378",
@@ -12514,7 +12514,7 @@ const PLOTTO_DATA = {
     },
     "409": {
       "id": "409",
-      "text": "B, wife of A, informs A that she is in love with A-3",
+      "text": "B tells her husband, A, that she's in love with A-3.",
       "text_part2": "",
       "lead_ups": [
         "414",
@@ -12557,7 +12557,7 @@ const PLOTTO_DATA = {
     },
     "411a": {
       "id": "411a",
-      "text": "B, happily married to A, commits an indiscretion",
+      "text": "B is happily married to A but does something she shouldn't.",
       "text_part2": "",
       "lead_ups": [
         "445a",
@@ -12584,7 +12584,7 @@ const PLOTTO_DATA = {
     },
     "411b": {
       "id": "411b",
-      "text": "B, wife of A, secretly borrows money from her old lover, A-3. He uses his leverage over her to advance his own selfish aims",
+      "text": "Behind her husband A's back, B borrows money from her old flame, A-3, who then uses it as a hold over her.",
       "text_part2": "",
       "lead_ups": [
         "469",
@@ -12604,7 +12604,7 @@ const PLOTTO_DATA = {
     },
     "412": {
       "id": "412",
-      "text": "B, wife of A, is so worn down by his little habits — his endless retelling of the same jokes, his old slippers, his snoring during naps — that bitter quarrels result",
+      "text": "B is so worn down by her husband A's little habits (his endless retelling of the same jokes, his old slippers, his snoring during naps) that they quarrel bitterly.",
       "text_part2": "",
       "lead_ups": [
         "376",
@@ -12627,7 +12627,7 @@ const PLOTTO_DATA = {
     },
     "413": {
       "id": "413",
-      "text": "B marries A, a man much older than herself. B does not love A but thought when she married him that he would help her realize her consuming ambition. B's great desire is to become an actress. A, husband of B, proves a brutal tyrant and gives B nothing but harsh and inconsiderate treatment",
+      "text": "B marries the much older A without loving him, thinking he'll help her become an actress. Instead, he treats her brutally.",
       "text_part2": "",
       "lead_ups": [
         "190",
@@ -12648,7 +12648,7 @@ const PLOTTO_DATA = {
     },
     "414": {
       "id": "414",
-      "text": "B, wife of A, admires the personal independence of B-2 and would pattern after her. A has no admiration at all for B-2 and her ways",
+      "text": "B admires B-2's independence and wants to live like her, but B's husband, A, can't stand B-2 or her ways.",
       "text_part2": "",
       "lead_ups": [
         "376",
@@ -12671,7 +12671,7 @@ const PLOTTO_DATA = {
     },
     "415": {
       "id": "415",
-      "text": "B learns that her supposed legal marriage to A was a farce. B is abandoned by A and left penniless and alone",
+      "text": "B learns that her marriage to A was a sham, and he abandons her, leaving her penniless and alone.",
       "text_part2": "",
       "lead_ups": [
         "472",
@@ -12694,7 +12694,7 @@ const PLOTTO_DATA = {
     },
     "416": {
       "id": "416",
-      "text": "B, wife of A, dies as the result of a venture undertaken for her supposed benefit",
+      "text": "An attempt to help A's wife, B, goes wrong, and she dies.",
       "text_part2": "",
       "lead_ups": [
         "227",
@@ -12719,7 +12719,7 @@ const PLOTTO_DATA = {
     },
     "417": {
       "id": "417",
-      "text": "B, while too severely reprimanding her husband, A, bursts a blood vessel and expires",
+      "text": "B flies into such a rage at her husband, A, that she has a stroke and dies.",
       "text_part2": "",
       "lead_ups": [
         "378",
@@ -12740,7 +12740,7 @@ const PLOTTO_DATA = {
     },
     "418": {
       "id": "418",
-      "text": "B, married, quarrels with her husband, A, and runs away from home in an attempt to find peace and contentment. B has an experience with A-3 which proves to her that running away from her husband, A, was a mistake",
+      "text": "After a quarrel with her husband, A, B leaves home looking for peace, but an experience with A-3 shows her it was a mistake.",
       "text_part2": "",
       "lead_ups": [
         "530",
@@ -12763,7 +12763,7 @@ const PLOTTO_DATA = {
     },
     "419": {
       "id": "419",
-      "text": "A, tired of being underestimated by his wife, B, leaves her to run their joint business alone and goes to a distant place, certain that she'll see his value once he's gone",
+      "text": "A, tired of being underestimated by his wife, B, leaves her to run their joint business alone and goes to a distant place, certain that she'll see his value once he's gone.",
       "text_part2": "",
       "lead_ups": [
         "372",
@@ -12784,7 +12784,7 @@ const PLOTTO_DATA = {
     },
     "420": {
       "id": "420",
-      "text": "A lives unhappily with his wife, B. A's marital discontent prompts him to reckless and questionable adventures",
+      "text": "A is so unhappy in his marriage to B that he takes up reckless and questionable adventures.",
       "text_part2": "",
       "lead_ups": [
         "395",
@@ -12811,7 +12811,7 @@ const PLOTTO_DATA = {
     },
     "421": {
       "id": "421",
-      "text": "A marries B in order to emancipate himself from the evil influence of B-3. B-3 is a heartless coquette whom A loves",
+      "text": "A loves B-3, a heartless flirt who is bad for him, so he marries B to escape her influence.",
       "text_part2": "",
       "lead_ups": [
         "131",
@@ -12855,7 +12855,7 @@ const PLOTTO_DATA = {
     },
     "422b": {
       "id": "422b",
-      "text": "A has married B for her money. A, having secured B's money, grows tired of her. A tells B he is a criminal, and will presently be arrested by the police. A induces B to enter into a suicide pact with him. B, carrying out a suicide pact with A, kills herself; A does not kill himself, but craftily explains that B committed suicide",
+      "text": "A marries B for her money, then grows tired of her. He tricks her into a suicide pact by saying the police are about to arrest him. B kills herself, A doesn't, and he explains it away as her suicide.",
       "text_part2": "",
       "lead_ups": [
         "59",
