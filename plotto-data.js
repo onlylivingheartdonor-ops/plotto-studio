@@ -11590,7 +11590,7 @@ const PLOTTO_DATA = {
     },
     "369": {
       "id": "369",
-      "text": "A and B, married and devotedly in love with each other, are hasty and intolerant. A and B quarrel, and an estrangement results",
+      "text": "A and B, married and deeply in love, are both hasty and intolerant, so a quarrel drives them apart.",
       "text_part2": "",
       "lead_ups": [
         "107",
@@ -11610,7 +11610,7 @@ const PLOTTO_DATA = {
     },
     "370": {
       "id": "370",
-      "text": "A devotedly loves his wife, B, but never shows it, and appears even hateful toward her. B, believing she has lost his love, grieves",
+      "text": "A loves his wife, B, but he never shows it and acts cold, even hostile, toward her, so she believes she's lost his love and grieves.",
       "text_part2": "",
       "lead_ups": [
         "366",
@@ -11631,7 +11631,7 @@ const PLOTTO_DATA = {
     },
     "371": {
       "id": "371",
-      "text": "A is suspected of having murdered his wife, B",
+      "text": "A is suspected of murdering his wife, B.",
       "text_part2": "",
       "lead_ups": [
         "59",
@@ -11650,7 +11650,7 @@ const PLOTTO_DATA = {
     },
     "372": {
       "id": "372",
-      "text": "A and B, devotedly in love with each other, through failure to understand each other's ideals, develop an incompatibility which results in frequent quarrels",
+      "text": "A and B love each other deeply, but because they don't understand each other's values, they quarrel often.",
       "text_part2": "",
       "lead_ups": [
         "345",
@@ -11673,7 +11673,7 @@ const PLOTTO_DATA = {
     },
     "373": {
       "id": "373",
-      "text": "A is so much older than B that, after their marriage, the discrepancy in their ages becomes the cause of quarrels and, finally, of estrangement",
+      "text": "A is much older than B, and after they marry, the age gap causes so many quarrels that they end up estranged.",
       "text_part2": "",
       "lead_ups": [
         "341",
@@ -11692,7 +11692,7 @@ const PLOTTO_DATA = {
     },
     "374": {
       "id": "374",
-      "text": "A believed B was of an artistic nature. After marriage, A is sorely disappointed on discovering that B is indolent in the pursuit of a career",
+      "text": "After they marry, A is disappointed to find that B, whom he thought of as artistic, is lazy about pursuing a career.",
       "text_part2": "",
       "lead_ups": [
         "9a",
@@ -11713,7 +11713,7 @@ const PLOTTO_DATA = {
     },
     "375": {
       "id": "375",
-      "text": "A is more capable than his wife, B, although B thoughtlessly treats him as mentally inferior",
+      "text": "A is more capable than his wife, B, but she thoughtlessly treats him as if he were the less capable one.",
       "text_part2": "",
       "lead_ups": [
         "114",
@@ -11733,7 +11733,7 @@ const PLOTTO_DATA = {
     },
     "376": {
       "id": "376",
-      "text": "A, husband of B, is a controlling zealot who makes her miserable with petty rules",
+      "text": "A is a controlling husband who makes his wife, B, miserable with petty rules.",
       "text_part2": "",
       "lead_ups": [
         "253",
@@ -11752,7 +11752,7 @@ const PLOTTO_DATA = {
     },
     "377a": {
       "id": "377a",
-      "text": "A divorces his wife, B. B is devoted to A, and he owes much of his prosperity to her loyalty and shrewd advice",
+      "text": "A divorces B, his loyal wife, despite the fact that much of his success is due to her good advice.",
       "text_part2": "",
       "lead_ups": [
         "347a",
@@ -11771,7 +11771,7 @@ const PLOTTO_DATA = {
     },
     "377b": {
       "id": "377b",
-      "text": "A marries B, thinking she is wealthy; after marriage, he discovers that B is not wealthy. A, bankrupt, divorces B and plans to marry wealthy B-3. B-3, whom A, divorced, seeks to marry, marries another man. B, just divorced by A, falls heir to a large estate",
+      "text": "A marries B because he thinks she's rich, then finds out she isn't. Broke, he divorces her to court wealthy B-3, but she marries someone else. Right after the divorce, B inherits a large estate.",
       "text_part2": "",
       "lead_ups": [
         "656",
@@ -11791,7 +11791,7 @@ const PLOTTO_DATA = {
     },
     "378": {
       "id": "378",
-      "text": "A marries a widow, B, and discovers he's married a controlling tyrant who's more than he bargained for",
+      "text": "A marries a widow, B, and finds out she's a controlling tyrant.",
       "text_part2": "",
       "lead_ups": [
         "59",
@@ -11811,7 +11811,7 @@ const PLOTTO_DATA = {
     },
     "379": {
       "id": "379",
-      "text": "A, bound by honor, ends his marriage to B, and the sacrifice costs him his happiness",
+      "text": "Out of a sense of duty, A ends his marriage to B, and giving her up costs him his happiness.",
       "text_part2": "",
       "lead_ups": [
         "351b",
@@ -11833,7 +11833,7 @@ const PLOTTO_DATA = {
     },
     "380": {
       "id": "380",
-      "text": "A is jealous of his wife, B, and believes she's having an affair with A-3. He makes the rash decision to gamble against A-3 and loses money that isn't his to lose",
+      "text": "A is jealous and believes his wife, B, is having an affair with A-3, so he rashly gambles against him and loses money that isn't his.",
       "text_part2": "",
       "lead_ups": [
         "553",
@@ -11856,7 +11856,7 @@ const PLOTTO_DATA = {
     },
     "381": {
       "id": "381",
-      "text": "A finds an ambiguously worded message, which leads him to a wrong conclusion regarding the conduct of his wife, B. He then seeks revenge",
+      "text": "After finding an ambiguous message that leads A to wrongly conclude his wife, B, has been unfaithful, he seeks revenge.",
       "text_part2": "",
       "lead_ups": [
         "359",
@@ -11879,7 +11879,7 @@ const PLOTTO_DATA = {
     },
     "382": {
       "id": "382",
-      "text": "A, in order to restore to B, without a confession of culpability, wealth of which he has secretly defrauded her, marries her. Then he falls in love with B-3",
+      "text": "To return the money he secretly stole from B without confessing, A marries her, but then falls in love with B-3.",
       "text_part2": "",
       "lead_ups": [
         "1002",
@@ -11902,7 +11902,7 @@ const PLOTTO_DATA = {
     },
     "383": {
       "id": "383",
-      "text": "B, A's wife, has a blemish on her face. Fixated on it, A grows discontented, and his love begins to wane",
+      "text": "A becomes fixated on a blemish on his wife B's face, and his love for her fades.",
       "text_part2": "",
       "lead_ups": [
         "8a",
@@ -11924,7 +11924,7 @@ const PLOTTO_DATA = {
     },
     "384": {
       "id": "384",
-      "text": "A and B, married, live with A's mother, M-A. B quarrels with M-A, and with A on account of M-A",
+      "text": "A and B live with A's mother, M-A. B quarrels with M-A, and with A because of M-A.",
       "text_part2": "",
       "lead_ups": [
         "574b",
@@ -11946,7 +11946,7 @@ const PLOTTO_DATA = {
     },
     "385a": {
       "id": "385a",
-      "text": "A and his wife, B, have frequent and violent quarrels. B is mysteriously murdered and A, innocent, is suspected of the crime",
+      "text": "A and B quarrel so often and so bitterly that when B is mysteriously murdered, A, though innocent, becomes the suspect.",
       "text_part2": "",
       "lead_ups": [
         "341",
@@ -11966,7 +11966,7 @@ const PLOTTO_DATA = {
     },
     "385b": {
       "id": "385b",
-      "text": "A is asked by B-2, a friend of his deceased wife, B, for a bundle of love letters which B-2 had given to B for safe-keeping. A, husband of B, suspects B of receiving love letters—and discovers that the letters were merely being held by B for B-2 for safe-keeping",
+      "text": "A finds love letters among his late wife B's things and suspects she had a lover. Then B-2, her friend, asks for them, and he learns B was only keeping them safe.",
       "text_part2": "",
       "lead_ups": [
         "812a",
@@ -11988,7 +11988,7 @@ const PLOTTO_DATA = {
     },
     "386": {
       "id": "386",
-      "text": "A leaves his devoted, loving wife, B, to take up with B-3, a woman who flatters his vanity. B-3 is wealthy, but shallow; and A, in following her advice, fails miserably in all his undertakings",
+      "text": "A leaves his loving wife, B, for B-3, a wealthy but shallow woman who flatters his vanity. Following her advice, he fails at everything he tries.",
       "text_part2": "",
       "lead_ups": [
         "539a",
@@ -12008,7 +12008,7 @@ const PLOTTO_DATA = {
     },
     "387": {
       "id": "387",
-      "text": "A presents his wife, B, with a gift as a testimonial of his love. A finds B dead, slain by the gift he had presented to her",
+      "text": "A gives his wife, B, a gift that unintentionally causes her death.",
       "text_part2": "",
       "lead_ups": [
         "484a",
@@ -12032,7 +12032,7 @@ const PLOTTO_DATA = {
     },
     "388": {
       "id": "388",
-      "text": "A divorces B, then seeks a second marriage with her. B's health was declining and beauty fading when A secured his divorce from her. B, her health restored, considers herself well rid of A",
+      "text": "A divorces B while her health and beauty are fading. When she regains her health, he wants to remarry her, but she's glad to be rid of him.",
       "text_part2": "",
       "lead_ups": [
         "464",
@@ -12054,7 +12054,7 @@ const PLOTTO_DATA = {
     },
     "389": {
       "id": "389",
-      "text": "Thinking his first wife dead, A remarries and has children \u2014 then learns she was alive at the time of his second marriage, though she has since died. This invalidates the second marriage. On his way to make a new will and remarry his second wife properly, A is killed in an accident \u2014 leaving his second family's children illegitimate, and his property to his deceased first wife's relatives",
+      "text": "A, thinking his first wife is dead, remarries and has children. He then learns she was alive when he remarried, though she has since died, which makes his second marriage invalid. On his way to make a new will and marry his second wife properly, A is killed in an accident, leaving his children illegitimate and his property to his first wife's relatives.",
       "text_part2": "",
       "lead_ups": [
         "23c",
@@ -12078,7 +12078,7 @@ const PLOTTO_DATA = {
     },
     "390": {
       "id": "390",
-      "text": "A loses an object, X, belonging to his friend, A-2. The object is found at the door of a woman of poor reputation. The finder tries to cause trouble by sending the object and a note about where it was found to A-2's wife. A eventually clears everything up with a statement of the facts.",
+      "text": "A loses an object, X, that belongs to his friend, A-2. Someone finds it at the door of a woman with a bad reputation and, hoping to stir up trouble, sends it with a note about where it turned up to A-2's wife. A eventually sets everything straight by explaining what happened.",
       "text_part2": "",
       "lead_ups": [
         "709",
@@ -12099,7 +12099,7 @@ const PLOTTO_DATA = {
     },
     "391": {
       "id": "391",
-      "text": "A, through poor judgment, becomes estranged from his loving wife, B. A foolish escapade with B-3 opens his eyes to his mistake, and he returns to B, humbled and changed",
+      "text": "Through poor judgment, A drives his loving wife, B, away. A foolish fling with B-3 makes him see his mistake, and he returns to B a humbler, changed man.",
       "text_part2": "",
       "lead_ups": [
         "369",
@@ -12122,7 +12122,7 @@ const PLOTTO_DATA = {
     },
     "392": {
       "id": "392",
-      "text": "A believes he sees the apparition of his dead wife, B. A struggles to overtake the fleeing apparition of B, falls from a cliff and meets his death",
+      "text": "A thinks he sees the ghost of his dead wife, B, and, in the act of chasing it, falls off a cliff and dies.",
       "text_part2": "",
       "lead_ups": [
         "116",
@@ -12140,7 +12140,7 @@ const PLOTTO_DATA = {
     },
     "393": {
       "id": "393",
-      "text": "A is haunted by memories of a former sweetheart, B-3. He leaves his wife, B, to find her. Once reunited, he discovers that his romantic notions were unrealistic, and he returns to B a better and wiser man",
+      "text": "A can't stop thinking about his old flame, B-3, so he leaves his wife, B, to find her. When they're reunited, he finds the reality doesn't live up to his memories, and he returns to B wiser.",
       "text_part2": "",
       "lead_ups": [
         "421",
@@ -12162,7 +12162,7 @@ const PLOTTO_DATA = {
     },
     "394": {
       "id": "394",
-      "text": "A, married to B, escapes from B on plausible pretexts and lives in a furnished room for a few days each month. B discovers A's deceit, trails him, and learns how A is merely seeking home comforts denied him by B. B, realizing suddenly the injustice her exacting nature has been causing A, promises to be different—and there is a reconciliation",
+      "text": "A, tired of his wife B's constant demands, makes excuses to slip away to a rented room a few days each month. B discovers the deceit, follows him, and learns he's only looking for the comforts of home she won't give him. Realizing how unfair she's been, she promises to change, and they reconcile.",
       "text_part2": "",
       "lead_ups": [
         "372",
@@ -12183,7 +12183,7 @@ const PLOTTO_DATA = {
     },
     "395": {
       "id": "395",
-      "text": "A's wife, B, turns out to be sharp-tempered and difficult, and quarrels are frequent",
+      "text": "A's wife, B, turns out to have a sharp temper, so they quarrel often.",
       "text_part2": "",
       "lead_ups": [
         "378",
@@ -12206,7 +12206,7 @@ const PLOTTO_DATA = {
     },
     "396": {
       "id": "396",
-      "text": "A learns he was wrong to suspect his wife, B, of being involved with A-3, and sees how badly he misjudged her",
+      "text": "A learns he was wrong to suspect his wife, B, of infidelity, and realizes how badly he misjudged her.",
       "text_part2": "",
       "lead_ups": [
         "380",
@@ -12223,13 +12223,12 @@ const PLOTTO_DATA = {
       "subgroup": "",
       "characters": [
         "A",
-        "B",
-        "A-3"
+        "B"
       ]
     },
     "397": {
       "id": "397",
-      "text": "B, married to A, has a flirtation with A-3, unmarried. Married B is away with unmarried A-3 when A-3 suddenly dies",
+      "text": "B, a married woman, is alone with A-3, a single man she's been flirting with, when he suddenly dies.",
       "text_part2": "",
       "lead_ups": [
         "398a",
@@ -12251,7 +12250,7 @@ const PLOTTO_DATA = {
     },
     "398a": {
       "id": "398a",
-      "text": "B believes herself neglected by her husband, A. A-3, the 'other man,' appears and, by flattering married B, and sympathizing with her, causes her to imagine she is in love with him",
+      "text": "B feels neglected by her husband, A, so when A-3 shows up and flatters and sympathizes with her, she imagines herself in love with him.",
       "text_part2": "",
       "lead_ups": [
         "369",
@@ -12274,7 +12273,7 @@ const PLOTTO_DATA = {
     },
     "398b": {
       "id": "398b",
-      "text": "B imagines herself neglected by her husband, A. B, in order to win back her husband, A's, love by arousing his jealousy, flirts with A-3",
+      "text": "B imagines she's neglected by her husband, A, so she flirts with A-3 to make A jealous and win back his love.",
       "text_part2": "",
       "lead_ups": [
         "369",
@@ -12295,7 +12294,7 @@ const PLOTTO_DATA = {
     },
     "399": {
       "id": "399",
-      "text": "B, A's devoted wife, gives him sound advice. A, convinced of his own brilliance, decides she's jealous of him, and the marriage breaks down",
+      "text": "B gives her husband, A, advice he doesn't want to hear, but he's so sure of his own brilliance that he decides she's jealous of him, and their marriage ends.",
       "text_part2": "",
       "lead_ups": [
         "508",
