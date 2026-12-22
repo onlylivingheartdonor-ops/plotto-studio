@@ -13513,7 +13513,7 @@ const PLOTTO_DATA = {
     },
     "445b": {
       "id": "445b",
-      "text": "B, wife of A, seeks desperately to escape disaster. B drinks a potion which throws her into a condition resembling death, having been assured that A will appear and rescue her when she revives",
+      "text": "Desperate to escape disaster, A's wife, B, drinks a potion that makes her seem dead, trusting a promise that A will come to rescue her when she wakes.",
       "text_part2": "",
       "lead_ups": [
         "284",
@@ -13532,7 +13532,7 @@ const PLOTTO_DATA = {
     },
     "446a": {
       "id": "446a",
-      "text": "B, wife of A, is guilty of an indiscretion. B, in order to escape consequences of personal culpability, falsely accuses innocent A-2",
+      "text": "To escape the consequences of her own indiscretion, A's wife, B, falsely accuses an innocent man, A-2.",
       "text_part2": "",
       "lead_ups": [
         "494",
@@ -13553,7 +13553,7 @@ const PLOTTO_DATA = {
     },
     "446b": {
       "id": "446b",
-      "text": "B, wife of A, calls on her lover, A-2. A calls on his friend, A-2. A-2 conceals B so A will not see her. A discovers his wife, B, concealed in the apartment of his friend, A-2",
+      "text": "While B is visiting her lover, A-2, her husband, A, drops in on his friend. A-2 hides her, but A discovers his wife in the apartment.",
       "text_part2": "",
       "lead_ups": [
         "411b",
@@ -13575,7 +13575,7 @@ const PLOTTO_DATA = {
     },
     "447": {
       "id": "447",
-      "text": "B, in her extreme youth, was lured into marriage with a criminal, A-5. A-5, a criminal, is killed, and B, his widow, leaves home and goes to a distant country. B marries A, a man of wealth and high social standing, and keeps her black past a close secret",
+      "text": "When very young, B was lured into marrying a criminal. After he is killed, she moves to a distant country, marries wealthy, prominent A, and keeps her dark past a close secret.",
       "text_part2": "",
       "lead_ups": [
         "90a",
@@ -13602,7 +13602,7 @@ const PLOTTO_DATA = {
     },
     "448": {
       "id": "448",
-      "text": "B kills her husband, A, to prevent him from revealing an evil secret",
+      "text": "B kills her husband, A, to prevent him from revealing an evil secret.",
       "text_part2": "",
       "lead_ups": [
         "450",
@@ -13624,7 +13624,7 @@ const PLOTTO_DATA = {
     },
     "449": {
       "id": "449",
-      "text": "B, happily married to A, innocently has a clandestine meeting with an old lover, A-3",
+      "text": "Though happily married to A, B secretly meets an old flame, A-3, with nothing improper in mind.",
       "text_part2": "",
       "lead_ups": [
         "398b",
@@ -13649,7 +13649,7 @@ const PLOTTO_DATA = {
     },
     "450": {
       "id": "450",
-      "text": "B seeks by a secret scheme to be free of A, her husband who is poor, in order that she may marry wealthy A-3",
+      "text": "B secretly schemes to get free of her poor husband, A, so she can marry wealthy A-3.",
       "text_part2": "",
       "lead_ups": [
         "492b",
@@ -13670,7 +13670,7 @@ const PLOTTO_DATA = {
     },
     "451": {
       "id": "451",
-      "text": "B, married to A and neither widowed nor divorced, pretends to be single. B, married, assumes another name and marries A-3",
+      "text": "Though still married to A, B takes another name, passes herself off as single, and marries A-3.",
       "text_part2": "",
       "lead_ups": [
         "450",
@@ -13714,7 +13714,7 @@ const PLOTTO_DATA = {
     },
     "453": {
       "id": "453",
-      "text": "B believes she has killed her husband, A. B seeks to save herself from the consequences of transgression by taking to flight",
+      "text": "Believing she has killed A, her husband, B flees to save herself.",
       "text_part2": "",
       "lead_ups": [
         "403",
@@ -13733,7 +13733,7 @@ const PLOTTO_DATA = {
     },
     "454": {
       "id": "454",
-      "text": "B's husband, A, married her under false pretenses. B seeks by a secret scheme to be revenged upon her husband, A",
+      "text": "B's husband, A, married her under false pretenses, so she secretly plots her revenge.",
       "text_part2": "",
       "lead_ups": [
         "1a",
@@ -13762,7 +13762,7 @@ const PLOTTO_DATA = {
     },
     "455a": {
       "id": "455a",
-      "text": "B secretly disposes of a dearly prized possession in order to buy her husband, A, a Christmas (or birthday or wedding anniversary) present",
+      "text": "B secretly sells a treasured possession to buy her husband, A, a Christmas, birthday or anniversary present.",
       "text_part2": "",
       "lead_ups": [
         "428",
@@ -13783,7 +13783,7 @@ const PLOTTO_DATA = {
     },
     "455b": {
       "id": "455b",
-      "text": "B, and her husband, A, have fallen upon evil days. B, in order to 'keep the wolf from the door,' finds work in a laundry, but tells A she is working as an 'art director'",
+      "text": "Hard times have hit A and his wife, B, so she takes a job in a laundry to keep them afloat, but tells A she's working as an art director.",
       "text_part2": "",
       "lead_ups": [
         "428",
@@ -13803,7 +13803,7 @@ const PLOTTO_DATA = {
     },
     "456": {
       "id": "456",
-      "text": "B bears a close physical resemblance to B-8. B marries A. B has property in her own name which, by a marriage settlement, is to descend to A if he outlives B. B-8 dies, and A contrives to make it appear that it was B who died. B, as B-8, is immured in an insane asylum, and A inherits the money belonging to B",
+      "text": "B, who has valuable property, marries A. Under their marriage settlement, A will inherit the property if he outlives her. B-8, who bears an uncanny resemblance to B, dies. A persuades everyone that it is really B who has died, has B locked in an asylum as B-8, and takes B's money.",
       "text_part2": "",
       "lead_ups": [
         "422b",
@@ -13825,7 +13825,7 @@ const PLOTTO_DATA = {
     },
     "457": {
       "id": "457",
-      "text": "A and B, married, finding they cannot live together happily, agree to the secret and honorable expedient of living apart, undivorced. [1] They have a child, CH, and, on CH's account, refuse to seek a divorce. [2] Religious convictions will not allow them to seek a divorce. [3] Inability to reach a satisfactory settlement of their joint estate prevents a divorce. [4] Determination on the part of husband or wife to prevent the other's re-marriage acts as a bar to divorce. [5] Fear of scandal and gossip prevents the estranged pair from seeking their legal freedom",
+      "text": "Unable to live together happily, A and B, husband and wife, quietly agree to live apart without divorcing. [1] They stay married for the sake of their child, CH. [2] Their religion forbids divorce. [3] They can't agree on how to divide their property. [4] One is determined to keep the other from remarrying. [5] They fear scandal and gossip.",
       "text_part2": "",
       "lead_ups": [
         "463",
@@ -13869,7 +13869,7 @@ const PLOTTO_DATA = {
     },
     "458b": {
       "id": "458b",
-      "text": "A and B, married, find themselves cast away among a strange, half-barbarian people. A, finding the beauty of his wife, B, a source of danger to himself, seeks to avoid the danger by a stratagem",
+      "text": "Stranded with his wife, B, among a dangerous people in a remote land, A finds that her beauty puts him at risk and devises a trick to escape the danger.",
       "text_part2": "",
       "lead_ups": [
         "423b",
@@ -13891,7 +13891,7 @@ const PLOTTO_DATA = {
     },
     "459": {
       "id": "459",
-      "text": "A, husband of B, is cruel and tyrannical. A seeks craftily to kill A-3, an unmarried man with whom B is in love",
+      "text": "A, B's cruel and tyrannical husband, schemes to kill A-3, the unmarried man she loves.",
       "text_part2": "",
       "lead_ups": [
         "376",
@@ -13936,7 +13936,7 @@ const PLOTTO_DATA = {
     },
     "461": {
       "id": "461",
-      "text": "A is deeply in love with his wife, B. A faces failure in business—a failure which, he knows, will bring disaster to his married happiness",
+      "text": "A loves his wife, B, deeply, but his business is failing, and he knows that will wreck their happiness.",
       "text_part2": "",
       "lead_ups": [
         "239",
@@ -13980,7 +13980,7 @@ const PLOTTO_DATA = {
     },
     "463": {
       "id": "463",
-      "text": "A revolts against the injustice he is compelled to suffer at the hands of his beloved wife, B",
+      "text": "A rebels against the unfair way his beloved wife, B, treats him.",
       "text_part2": "",
       "lead_ups": [
         "408",
@@ -14003,7 +14003,7 @@ const PLOTTO_DATA = {
     },
     "464": {
       "id": "464",
-      "text": "A, married to B, is impelled by an unusual motive to lead a double life",
+      "text": "For an unusual reason, A, who is married to B, leads a double life.",
       "text_part2": "",
       "lead_ups": [
         "437",
@@ -14025,7 +14025,7 @@ const PLOTTO_DATA = {
     },
     "465": {
       "id": "465",
-      "text": "A seeks to escape difficulties, restore property and be free of an unloved wife, B, all by a secret scheme",
+      "text": "With a single secret plan, A sets out to get out of his troubles, return some property and free himself from B, the wife he doesn't love.",
       "text_part2": "",
       "lead_ups": [
         "422a",
@@ -14047,7 +14047,7 @@ const PLOTTO_DATA = {
     },
     "466a": {
       "id": "466a",
-      "text": "B is married to A and they have one child, CH. B loves CH but she does not love A. B loves A-3, and elopes with him, leaving her child, CH, with her husband, A",
+      "text": "B loves her only child, CH, but not her husband, A. She runs off with A-3, the man she loves, leaving the child with A.",
       "text_part2": "",
       "lead_ups": [
         "482",
@@ -14069,7 +14069,7 @@ const PLOTTO_DATA = {
     },
     "466b": {
       "id": "466b",
-      "text": "B, young wife of elderly A, has an intrigue with a servant of A's, A-7. A is ill and about to die; B, his wife, could save him, but she will not",
+      "text": "B, young wife to the elderly A, is having an affair with his servant, A-7. When A falls gravely ill, she could save him but won't.",
       "text_part2": "",
       "lead_ups": [
         "503b",
@@ -14089,7 +14089,7 @@ const PLOTTO_DATA = {
     },
     "467": {
       "id": "467",
-      "text": "B has seen her husband, A, secretly as he thought, exchange a pair of muddy shoes for the clean shoes of A-8. A's evident purpose is to shift the responsibility for a crime to the shoulders of innocent A-8",
+      "text": "A swaps his muddy shoes for A-8's clean ones in an attempt to pin his crime on the innocent A-8. His wife, B, sees him, but he doesn't know it.",
       "text_part2": "",
       "lead_ups": [
         "1339",
@@ -14110,7 +14110,7 @@ const PLOTTO_DATA = {
     },
     "468": {
       "id": "468",
-      "text": "B attempts to poison her husband, A. B, attempting to poison her husband, A, mistakes a bottle of harmless white powder for the poison and gives A some of its contents",
+      "text": "B tries to poison her husband, A, but mistakes a bottle of harmless white powder for the poison and gives him that instead.",
       "text_part2": "",
       "lead_ups": [
         "403",
@@ -14154,7 +14154,7 @@ const PLOTTO_DATA = {
     },
     "470": {
       "id": "470",
-      "text": "B seeks to escape from her tyrannical husband, A, by running away",
+      "text": "B seeks to escape from her tyrannical husband, A, by running away.",
       "text_part2": "",
       "lead_ups": [
         "407",
@@ -14175,7 +14175,7 @@ const PLOTTO_DATA = {
     },
     "471": {
       "id": "471",
-      "text": "A, after his marriage to B, discovers that B, who had professed to be single, was a married woman and neither divorced nor widowed",
+      "text": "A discovers that his new wife, B, already has a living husband, and was not single as she claimed to be.",
       "text_part2": "",
       "lead_ups": [
         "450",
@@ -14195,7 +14195,7 @@ const PLOTTO_DATA = {
     },
     "472": {
       "id": "472",
-      "text": "A, married to B, has not been divorced from a former wife, B-3. A discovers that B has married another man, A-3",
+      "text": "A married B without ever divorcing his first wife, B-3. Now he discovers that B has married another man, A-3.",
       "text_part2": "",
       "lead_ups": [
         "476a",
@@ -14244,7 +14244,7 @@ const PLOTTO_DATA = {
     },
     "474": {
       "id": "474",
-      "text": "A's wife, B, dies. Tricky so-called spiritualists pretend to materialize the spirit of deceased B in order to influence A to give them money by advice of the supposed B",
+      "text": "After A's wife, B, dies, fake spiritualists pretend to call up her spirit so that \"she\" will advise A to give them money.",
       "text_part2": "",
       "lead_ups": [
         "376",
@@ -14265,7 +14265,7 @@ const PLOTTO_DATA = {
     },
     "475": {
       "id": "475",
-      "text": "A finds himself under a weird psychic spell because of a birthmark on the face of his wife, B. B craftily gives a birthmark a peculiar significance, and holds A under its power",
+      "text": "A falls under a strange spell because of a birthmark on his wife B's face. She cunningly gives it a special meaning and uses it to control him.",
       "text_part2": "",
       "lead_ups": [
         "383",
@@ -14286,7 +14286,7 @@ const PLOTTO_DATA = {
     },
     "476a": {
       "id": "476a",
-      "text": "B, wife of A, is craftily persuaded by A-3, the 'other man' in a 'love triangle,' to elope with him",
+      "text": "A-3, the other man in a love triangle, cunningly talks A's wife, B, into running off with him.",
       "text_part2": "",
       "lead_ups": [
         "389",
@@ -14306,7 +14306,7 @@ const PLOTTO_DATA = {
     },
     "476b": {
       "id": "476b",
-      "text": "B, wife of A, finds herself in the power of an old lover, A-3. A-3 threatens to reveal to B's husband, A, a fateful secret unless B will agree to a certain proposition A makes to her",
+      "text": "A's wife, B, is in the power of an old flame, A-3, who threatens to tell A a damaging secret unless she agrees to his proposition.",
       "text_part2": "",
       "lead_ups": [
         "398b",
@@ -14332,7 +14332,7 @@ const PLOTTO_DATA = {
     },
     "477": {
       "id": "477",
-      "text": "B, wife of A, persuades A-2, a friend of A's, to elope with her",
+      "text": "A's wife, B, persuades his friend, A-2, to run off with her.",
       "text_part2": "",
       "lead_ups": [
         "398b",
@@ -14354,7 +14354,7 @@ const PLOTTO_DATA = {
     },
     "478": {
       "id": "478",
-      "text": "B falsely accuses her husband, A, of transgression",
+      "text": "B falsely accuses her husband, A, of wrongdoing.",
       "text_part2": "",
       "lead_ups": [
         "540",
@@ -14374,7 +14374,7 @@ const PLOTTO_DATA = {
     },
     "479": {
       "id": "479",
-      "text": "B suffers betrayal at the hands of A, her husband by a secret marriage. B is accidentally killed by a series of maneuvers set in motion by her husband, A",
+      "text": "A betrays B, whom he married in secret, and a chain of events he sets in motion leads to her accidental death.",
       "text_part2": "",
       "lead_ups": [
         "382",
@@ -14394,7 +14394,7 @@ const PLOTTO_DATA = {
     },
     "480": {
       "id": "480",
-      "text": "B, wife of A, desperately ill, sends A for a doctor. A, sent for a doctor by B, who is seriously ill, does not return—and he does not send the doctor",
+      "text": "Desperately ill, B sends her husband, A, for a doctor, but he neither returns nor sends one.",
       "text_part2": "",
       "lead_ups": [
         "426",
@@ -14415,7 +14415,7 @@ const PLOTTO_DATA = {
     },
     "481": {
       "id": "481",
-      "text": "B is abandoned by A, her husband by a secret marriage. B is unable to prove her secret marriage to A; the marriage records disappear and the priest who performed the ceremony dies",
+      "text": "A abandons B after marrying her in secret. She can't prove they ever married, because the records have disappeared, along with the priest who married them.",
       "text_part2": "",
       "lead_ups": [
         "64",
@@ -14435,7 +14435,7 @@ const PLOTTO_DATA = {
     },
     "482": {
       "id": "482",
-      "text": "B, wife of A, sees happiness and beauty in everything and evil in nothing until A accuses her of causing his downfall. B's bright outlook on life changes to one of darkness and despair when she is falsely accused of evil by her husband, A",
+      "text": "A's wife, B, sees happiness and beauty in everything until he falsely accuses her of causing his downfall, and her bright outlook turns to despair.",
       "text_part2": "",
       "lead_ups": [
         "528",
@@ -14458,7 +14458,7 @@ const PLOTTO_DATA = {
     },
     "483a": {
       "id": "483a",
-      "text": "B, wife of A, falls into misfortune. A-3, a man of evil character, seeks by violence and while intoxicated, to dishonor B, wife of A",
+      "text": "A-3, a vicious man who has been drinking, violently tries to assault A's wife, B.",
       "text_part2": "",
       "lead_ups": [
         "410",
@@ -14482,7 +14482,7 @@ const PLOTTO_DATA = {
     },
     "483b": {
       "id": "483b",
-      "text": "B, wife of A, is by subtlety made a prisoner by A-3, a rejected lover, in his apartment",
+      "text": "A-3, a man B once rejected, tricks her into his apartment and holds her prisoner, though she is now A's wife.",
       "text_part2": "",
       "lead_ups": [
         "398b",
@@ -14544,7 +14544,7 @@ const PLOTTO_DATA = {
     },
     "485": {
       "id": "485",
-      "text": "A, husband of B, is wealthy, cultured and of high social standing. A indulges a taste for low companionship and questionable adventures",
+      "text": "B's husband, A, is wealthy, cultured and socially prominent, but he has a taste for low company and questionable adventures.",
       "text_part2": "",
       "lead_ups": [
         "395",
@@ -14565,7 +14565,7 @@ const PLOTTO_DATA = {
     },
     "486a": {
       "id": "486a",
-      "text": "A, married to B, falls in love with B-3",
+      "text": "A, married to B, falls in love with B-3.",
       "text_part2": "",
       "lead_ups": [
         "378",
@@ -14587,7 +14587,7 @@ const PLOTTO_DATA = {
     },
     "486b": {
       "id": "486b",
-      "text": "A has two wives, B and B-3, two homes several miles apart, two names by which he is known in two different communities, two circles of acquaintances, and practices two professions",
+      "text": "A leads two lives in two communities a few miles apart, each with its own wife (B and B-3), home, name, friends and profession.",
       "text_part2": "",
       "lead_ups": [
         "395",
@@ -14610,7 +14610,7 @@ const PLOTTO_DATA = {
     },
     "487": {
       "id": "487",
-      "text": "A is estranged from his wife, B. A, estranged from his wife, B, seeks a reconciliation, and then quarrels with B as to which of them caused the estrangement—and the estrangement continues",
+      "text": "A tries to reconcile with his estranged wife, B, but they quarrel over whose fault the split was, and they stay apart.",
       "text_part2": "",
       "lead_ups": [
         "373",
@@ -14630,7 +14630,7 @@ const PLOTTO_DATA = {
     },
     "488a": {
       "id": "488a",
-      "text": "A marries B because he thinks she is poor. A discovers, after his marriage with B, that she is wealthy in her own right",
+      "text": "A marries B because he thinks she's poor, then discovers that she's wealthy in her own right.",
       "text_part2": "",
       "lead_ups": [
         "93a",
@@ -14650,7 +14650,7 @@ const PLOTTO_DATA = {
     },
     "488b": {
       "id": "488b",
-      "text": "A marries a woman he does not love. A has committed a transgression; B knows of the transgression, and A marries her in order to safeguard his evil secret",
+      "text": "A has done something wrong and B knows it, so, to keep his secret safe, he marries her although he doesn't love her.",
       "text_part2": "",
       "lead_ups": [
         "367a",
@@ -14669,7 +14669,7 @@ const PLOTTO_DATA = {
     },
     "489": {
       "id": "489",
-      "text": "A begins divorce proceedings against his wife, B. A seeks to divorce B, thinking to find happiness in a new love",
+      "text": "Hoping to find happiness with a new love, A starts divorce proceedings against his wife, B.",
       "text_part2": "",
       "lead_ups": [
         "486a",
@@ -14690,7 +14690,7 @@ const PLOTTO_DATA = {
     },
     "490a": {
       "id": "490a",
-      "text": "A and B, man and wife, keep themselves in poverty by spending all their money for rich furnishings to put in a mansion they are going to build when they become wealthy. A and B keep themselves poor by buying rich furnishings for the mansion they are some day going to build; but the furnishings, inadequately housed, fall into ruin before A and B are able to build their air castle",
+      "text": "A and B, husband and wife, keep themselves poor buying rich furnishings for the mansion they'll build someday, but the badly stored pieces are ruined before they can build their dream.",
       "text_part2": "",
       "lead_ups": [
         "484a",
@@ -14710,7 +14710,7 @@ const PLOTTO_DATA = {
     },
     "490b": {
       "id": "490b",
-      "text": "A, and B, man and wife, are to inherit money from a rich relative, A-2, when a child shall bless their union. A and B, childless, write a rich relative, A-2, that a son has been born to them. A-2 writes A and B that he is coming to see their child; and A and B find it necessary to resort to further simulation",
+      "text": "Childless A and B, husband and wife, will inherit from a rich relative, A-2, once they have a child, so they write that they have a son. When A-2 announces he's coming to see the boy, they have to deceive him further.",
       "text_part2": "",
       "lead_ups": [
         "484b",
@@ -14730,7 +14730,7 @@ const PLOTTO_DATA = {
     },
     "491a": {
       "id": "491a",
-      "text": "B is the wife of A, and loves him devotedly. B insists on dominating A in business affairs",
+      "text": "A's wife, B, loves him devotedly but insists on controlling his business affairs.",
       "text_part2": "",
       "lead_ups": [
         "372",
@@ -14750,7 +14750,7 @@ const PLOTTO_DATA = {
     },
     "491b": {
       "id": "491b",
-      "text": "B, wife of A, insists on living beyond her husband's means. B, through foolish extravagance, brings A close to ruin",
+      "text": "A's wife, B, insists on living beyond their means, and her extravagance brings them close to ruin.",
       "text_part2": "",
       "lead_ups": [
         "510",
@@ -14769,7 +14769,7 @@ const PLOTTO_DATA = {
     },
     "492a": {
       "id": "492a",
-      "text": "B's husband, A, loves her devotedly. A is of a parsimonious nature and gives B little money",
+      "text": "B's husband, A, loves her devotedly, but he's stingy and gives her little money.",
       "text_part2": "",
       "lead_ups": [
         "370",
@@ -14788,7 +14788,7 @@ const PLOTTO_DATA = {
     },
     "492b": {
       "id": "492b",
-      "text": "B's husband, A, is a poor man. B loves jewels and fine clothes which her husband, A, is unable to give her. B is persuaded to accept a valuable piece of jewelry from an old admirer, A-3. B tells A, her husband, that a valuable piece of jewelry, given her by A-3, is set with imitation stones and that she bought it for herself",
+      "text": "B loves jewels and fine clothes that her poor husband, A, can't give her. She's persuaded to accept a valuable piece of jewelry from an old admirer, A-3, and tells A that the stones are fake and she bought it herself.",
       "text_part2": "",
       "lead_ups": [
         "370",
@@ -14807,7 +14807,7 @@ const PLOTTO_DATA = {
     },
     "493": {
       "id": "493",
-      "text": "B's husband, A, is affectionate and kindly and puts on his 'Sunday manners' in company; but when he and A are alone, he is cross-grained, petty and tyrannical",
+      "text": "In company, B's husband, A, is kind and affectionate, but when they're alone he's bad-tempered, petty and tyrannical.",
       "text_part2": "",
       "lead_ups": [
         "485",
@@ -14826,7 +14826,7 @@ const PLOTTO_DATA = {
     },
     "494": {
       "id": "494",
-      "text": "B, wife of A, is shallow, foolish and faithless. B, married to A, flirts with an unmarried man, A-3",
+      "text": "A's wife, B, is shallow, foolish and unfaithful, and she flirts with an unmarried man, A-3.",
       "text_part2": "",
       "lead_ups": [
         "508",
@@ -14846,7 +14846,7 @@ const PLOTTO_DATA = {
     },
     "495": {
       "id": "495",
-      "text": "B, wife of A, falls in love with young and reckless A-3",
+      "text": "B, wife of A, falls in love with young and reckless A-3.",
       "text_part2": "",
       "lead_ups": [
         "492a",
@@ -14869,7 +14869,7 @@ const PLOTTO_DATA = {
     },
     "496a": {
       "id": "496a",
-      "text": "A falls ill. A's wife, B, from whom he is seeking a divorce, nurses him back to health",
+      "text": "A falls ill. A's wife, B, from whom he is seeking a divorce, nurses him back to health.",
       "text_part2": "",
       "lead_ups": [
         "489",
@@ -14891,7 +14891,7 @@ const PLOTTO_DATA = {
     },
     "496b": {
       "id": "496b",
-      "text": "A's wife, B, deserts him and obtains a divorce. A falls ill. B-3, who loved A before he married B, nurses A back to health",
+      "text": "A's wife, B, deserts him and obtains a divorce. A falls ill. B-3, who loved A before he married B, nurses A back to health.",
       "text_part2": "",
       "lead_ups": [
         "420",
@@ -14913,7 +14913,7 @@ const PLOTTO_DATA = {
     },
     "496c": {
       "id": "496c",
-      "text": "A, who's dominated by his wife, B, discovers that she has an undivorced husband, A-3, still living. A secretly abandons her, leaving her to A-3",
+      "text": "A, who is dominated by his wife, B, discovers that she never divorced her first husband, A-3, who is still alive. He secretly leaves her to A-3.",
       "text_part2": "",
       "lead_ups": [
         "473",
@@ -14935,7 +14935,7 @@ const PLOTTO_DATA = {
     },
     "497": {
       "id": "497",
-      "text": "A has recently lost his wife, B. A finds his memories of his deceased wife, B, an inspiration and a sustaining power",
+      "text": "A has recently lost his wife, B, and finds that his memories of her inspire and sustain him.",
       "text_part2": "",
       "lead_ups": [
         "546a",
@@ -14957,7 +14957,7 @@ const PLOTTO_DATA = {
     },
     "498": {
       "id": "498",
-      "text": "A seeks to find his deceased wife, B. A believes that his deceased wife, B, has returned to earth to comfort him",
+      "text": "A searches for his dead wife, B, believing she has returned to earth to comfort him.",
       "text_part2": "",
       "lead_ups": [
         "576a",
@@ -14980,7 +14980,7 @@ const PLOTTO_DATA = {
     },
     "499a": {
       "id": "499a",
-      "text": "A and B, husband and wife, are estranged from each other. A and B, estranged, undergo a character transformation through love for their child, CH, and become reconciled",
+      "text": "Estranged husband and wife A and B are changed by their love for their child, CH, and reconcile.",
       "text_part2": "",
       "lead_ups": [
         "463",
