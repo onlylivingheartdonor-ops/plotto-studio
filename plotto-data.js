@@ -12877,7 +12877,7 @@ const PLOTTO_DATA = {
     },
     "423a": {
       "id": "423a",
-      "text": "A and B, man and wife, each secretly leaves home on the same day. A believes he has deserted B, and B believes she has deserted A",
+      "text": "A and B, husband and wife, secretly leave home on the same day, each believing they have deserted the other.",
       "text_part2": "",
       "lead_ups": [
         "418",
@@ -12899,7 +12899,7 @@ const PLOTTO_DATA = {
     },
     "423b": {
       "id": "423b",
-      "text": "A and B, man and wife, are wealthy and socially popular. A and B are so occupied with social engagements that they have no time for the enjoyment of each other's society. A and B seek solitude where they can be alone together. A and B find the solitude they crave in [1] a lonely lighthouse, [2] on a desert island or [3] by pretending they leave for an extended trip abroad, closing their magnificent home and living secretly in humble furnished quarters",
+      "text": "Wealthy, popular A and his wife, B, are so busy socially that they never get time together, so they go looking for solitude. They find it [1] in a lonely lighthouse, [2] on a desert island, or [3] by pretending to leave on a long trip abroad, closing up their mansion and secretly living in cheap furnished rooms.",
       "text_part2": "",
       "lead_ups": [
         "429b",
@@ -12919,7 +12919,7 @@ const PLOTTO_DATA = {
     },
     "424": {
       "id": "424",
-      "text": "A, an artist, works secretly as a day laborer in order to help his wife, B, who is also an artist. A tells B he is 'realizing money on his art'",
+      "text": "A, an artist, secretly works as a day laborer to help his wife, B, also an artist, and tells her the money comes from selling his art.",
       "text_part2": "",
       "lead_ups": [
         "461",
@@ -12941,7 +12941,7 @@ const PLOTTO_DATA = {
     },
     "425": {
       "id": "425",
-      "text": "A has a son with his wife, B. After B dies, A, traveling abroad, marries B-3, then abandons her and returns to his own country. He carefully keeps this secret from his son, SN-A",
+      "text": "A and his wife, B, have a son, SN. After B dies, A marries B-3 while abroad, then abandons her and returns home. He carefully hides all of this from SN.",
       "text_part2": "",
       "lead_ups": [
         "349",
@@ -12965,7 +12965,7 @@ const PLOTTO_DATA = {
     },
     "426": {
       "id": "426",
-      "text": "A, married to B and desiring his freedom, resorts to craftiness. A persuades his friend, A-2, to elope with B",
+      "text": "To get out of his marriage, A talks his friend, A-2, into running off with his wife, B.",
       "text_part2": "",
       "lead_ups": [
         "378",
@@ -12988,7 +12988,7 @@ const PLOTTO_DATA = {
     },
     "427": {
       "id": "427",
-      "text": "A, married to B, is impelled by an unusual motive to furnish a suite of bachelor lodgings in another town. He does this unknown to B. A secretly retires to his bachelor apartments and lives a hermitlike existence",
+      "text": "Without telling his wife, B, A furnishes a bachelor apartment in another town and, for an unusual reason, slips away to live there like a hermit.",
       "text_part2": "",
       "lead_ups": [
         "378",
@@ -13014,7 +13014,7 @@ const PLOTTO_DATA = {
     },
     "428": {
       "id": "428",
-      "text": "A and B, a married couple, are artists who can't make a living from their art. Without telling each other, each looks for a way to save their finances",
+      "text": "A and B, a married couple, are artists who can't make a living from their art, so each secretly looks for another way to earn money.",
       "text_part2": "",
       "lead_ups": [
         "354a",
@@ -13034,7 +13034,7 @@ const PLOTTO_DATA = {
     },
     "429a": {
       "id": "429a",
-      "text": "A, married to B, is impelled by an unusual motive to drop out of sight, lose his personality and go adventuring in the underworld",
+      "text": "For an unusual reason, A disappears without a trace, takes a new identity and goes looking for adventure in the underworld, leaving his wife, B, with no clue as to why.",
       "text_part2": "",
       "lead_ups": [
         "420",
@@ -13057,7 +13057,7 @@ const PLOTTO_DATA = {
     },
     "429b": {
       "id": "429b",
-      "text": "A and B, married and devotedly in love with each other, are impelled by an unusual motive to drop out of sight, leave the world they know and search for an environment more to their liking",
+      "text": "Deeply in love, A and his wife, B, have an unusual reason to vanish from the world they know and look for a place that suits them better.",
       "text_part2": "",
       "lead_ups": [
         "423b",
@@ -13076,7 +13076,7 @@ const PLOTTO_DATA = {
     },
     "430": {
       "id": "430",
-      "text": "A, husband of B, is heavily in debt. A disappears mysteriously",
+      "text": "Deep in debt, A vanishes, and his wife, B, has no idea what happened to him.",
       "text_part2": "",
       "lead_ups": [
         "455b",
@@ -13099,7 +13099,7 @@ const PLOTTO_DATA = {
     },
     "431": {
       "id": "431",
-      "text": "A, jaded by his massive fortune, marries B in the hopes she will spend it all, returning him to a normal life",
+      "text": "A, weary of his huge fortune, marries B, hoping she'll spend it all so he can live a normal life.",
       "text_part2": "",
       "lead_ups": [
         "748",
@@ -13188,7 +13188,7 @@ const PLOTTO_DATA = {
     },
     "433b": {
       "id": "433b",
-      "text": "A's wife, B, is loved by A-3. A-3 seeks craftily to win B, the wife of A",
+      "text": "A-3 loves A's wife, B, and schemes to win her.",
       "text_part2": "",
       "lead_ups": [
         "434a",
@@ -13210,7 +13210,7 @@ const PLOTTO_DATA = {
     },
     "434a": {
       "id": "434a",
-      "text": "A's wife, B, seems to have an 'affair' with another man, A-3. A is maneuvered by A-3 into gambling with money not his own, and losing it",
+      "text": "A's wife, B, seems to be having an affair with A-3, who tricks A into gambling away money that isn't his.",
       "text_part2": "",
       "lead_ups": [
         "553",
@@ -13232,7 +13232,7 @@ const PLOTTO_DATA = {
     },
     "434b": {
       "id": "434b",
-      "text": "A is craftily maneuvered into misfortune by A-3. A, in the power of A-3, is compelled to divorce his wife, B",
+      "text": "Caught in a trap set by A-3, A is forced to divorce his wife, B.",
       "text_part2": "",
       "lead_ups": [
         "433b",
@@ -13254,7 +13254,7 @@ const PLOTTO_DATA = {
     },
     "435a": {
       "id": "435a",
-      "text": "A marries B, a woman who, unknown to A, is already married to A-3, a husband who is living and undivorced. A-2, a friend of A's, sends A-3 to A, B's second husband, and exposure of deceitful B follows",
+      "text": "A marries B, not knowing she's still married to A-3, who is very much alive. Then A's friend, A-2, sends A-3 to see him, and B's deceit is exposed.",
       "text_part2": "",
       "lead_ups": [
         "402",
@@ -13276,7 +13276,7 @@ const PLOTTO_DATA = {
     },
     "435b": {
       "id": "435b",
-      "text": "A's wife, B, is untrue to him, a fact of which A is in ignorance. A-2 discovers B's unfaithfulness, and informs A, who is on his death bed obstinately refusing treatment that would heal him. A, desperately ill, fired by tales of his wife, B's, unfaithfulness, makes up his mind to live and takes treatment that cures him",
+      "text": "A is on his deathbed and stubbornly refusing treatment when his friend, A-2, tells him his wife, B, has been unfaithful. The news fires him up so much that he decides to live, takes the treatment and recovers.",
       "text_part2": "",
       "lead_ups": [
         "466b",
@@ -13296,7 +13296,7 @@ const PLOTTO_DATA = {
     },
     "436": {
       "id": "436",
-      "text": "A, husband of B, a very beautiful woman, persuades B to pretend that she is his sister. A fears that he will be killed by some admirer of his wife, B, so that the admirer may marry B",
+      "text": "A fears that one of his beautiful wife's admirers will kill him in order to marry her, so he persuades B to pose as his sister.",
       "text_part2": "",
       "lead_ups": [
         "458b",
@@ -13339,7 +13339,7 @@ const PLOTTO_DATA = {
     },
     "438": {
       "id": "438",
-      "text": "A seeks to achieve the refinement of cruelty in persecuting his wife, B. A secretly and mysteriously sequestrates himself and fosters the deception that he is dead",
+      "text": "To torment his wife, B, as cruelly as he can, A secretly disappears and lets her believe he's dead.",
       "text_part2": "",
       "lead_ups": [
         "503a",
@@ -13361,7 +13361,7 @@ const PLOTTO_DATA = {
     },
     "439": {
       "id": "439",
-      "text": "B's friend, A-3, seeks to save her from persecution at the hands of her brutal husband, A. B's friend, A-3, forces a quarrel on B's brutal husband, A, hoping A will kill him, thus entangling himself with the law and freeing B of his tyranny. A-3 accomplishes his heroic sacrifice",
+      "text": "To free his friend B from her brutal husband, A, A-3 picks a quarrel with him, hoping A will kill him and be arrested for it. His sacrifice succeeds.",
       "text_part2": "",
       "lead_ups": [
         "376",
@@ -13378,7 +13378,7 @@ const PLOTTO_DATA = {
     },
     "440": {
       "id": "440",
-      "text": "A is impelled by an unusual motive to marry B, a woman he does not love. A succeeds by a stratagem in leaving his unloved wife, B, and, under a fictitious name, marries B-3, the woman he loves",
+      "text": "For an unusual reason, A marries B, whom he doesn't love. He then tricks his way out of the marriage and, under a false name, marries B-3, the woman he does love.",
       "text_part2": "",
       "lead_ups": [
         "488b",
@@ -13399,7 +13399,7 @@ const PLOTTO_DATA = {
     },
     "441": {
       "id": "441",
-      "text": "B, wife of A, is a drug addict. B keeps her husband, A, in ignorance of the fact that she is a drug addict",
+      "text": "B hides her drug addiction from her husband, A.",
       "text_part2": "",
       "lead_ups": [
         "33",
@@ -13443,7 +13443,7 @@ const PLOTTO_DATA = {
     },
     "443": {
       "id": "443",
-      "text": "B's husband, A, leaves for town, as he declares, to meet a friend, A-2. A's friend, A-2, sends a letter to A; it arrives during A's absence, and B opens it. A-2, friend of A, is in a foreign country; and B conceals the letter from A-2 and, the next time A leaves home 'to meet A-2,' B trails him",
+      "text": "A tells his wife, B, that he's going to town to see his friend, A-2. While he's away, she opens a letter from A-2 showing that he's in a foreign country. She hides it, and the next time A leaves \"to meet A-2,\" she follows him.",
       "text_part2": "",
       "lead_ups": [
         "386",
@@ -13465,7 +13465,7 @@ const PLOTTO_DATA = {
     },
     "444": {
       "id": "444",
-      "text": "B elopes with A-3, who has artfully inspired doubts of her husband, A's, loyalty",
+      "text": "A-3 cleverly makes B doubt her husband A's loyalty, and she runs off with A-3.",
       "text_part2": "",
       "lead_ups": [
         "433b",
@@ -13490,7 +13490,7 @@ const PLOTTO_DATA = {
     },
     "445a": {
       "id": "445a",
-      "text": "B, wife of A, is mistakenly supposed by A to have an 'affair' with A-3. B, wife of A, detests A-3, but calls on him at his apartment at night. B forces A-3, at the revolver point, to return to her money which he has taken craftily from A",
+      "text": "A wrongly believes his wife, B, is having an affair with A-3. She actually detests A-3, but she goes to his apartment at night and, at gunpoint, forces him to give her back the money he swindled out of A.",
       "text_part2": "",
       "lead_ups": [
         "553",
