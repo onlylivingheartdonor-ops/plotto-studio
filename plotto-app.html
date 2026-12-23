@@ -1144,6 +1144,13 @@
         #doc-editor {
             font-size: 18px;
         }
+        #doc-editor.is-blank::before {
+            content: "What you push from each screen will appear here.";
+            display: block;
+            opacity: 0.55;
+            font-style: italic;
+            pointer-events: none;
+        }
         #doc-editor h2[data-doc-section] {
             font-size: 24px;
             font-weight: 700;
@@ -1432,6 +1439,18 @@
 
     <div id="toast" class="toast"></div>
 
+    <div id="start-ask" class="ask-overlay" hidden>
+        <div class="ask-box" role="dialog" aria-modal="true" aria-labelledby="start-title">
+            <h2 id="start-title">Continue or start a new story?</h2>
+            <p>Your last story is still here.</p>
+            <div class="ask-actions">
+                <button type="button" class="btn btn-primary" data-start="continue">Continue</button>
+                <button type="button" class="btn" data-start="new">Start a New Story</button>
+                <button type="button" class="btn" data-start="open">Open a Story File</button>
+            </div>
+        </div>
+    </div>
+
     <div id="new-story-ask" class="ask-overlay" hidden>
         <div class="ask-box" role="dialog" aria-modal="true" aria-labelledby="ask-title">
             <h2 id="ask-title">Start a new story?</h2>
@@ -1465,7 +1484,7 @@
         <div class="sidebar" id="sidebar">
             <nav class="sidebar-nav" id="sidebar-nav">
                 <button class="nav-item active" data-tab="landing" title="Home"><span class="icon">🏠</span>Home</button>
-                <button class="nav-item" data-tab="doitforme" title="Do it for me"><span class="icon">✨</span>Do it for me</button>
+                <button class="nav-item" data-tab="doitforme" title="Do It For Me"><span class="icon">✨</span>Do It For Me</button>
                 <button class="nav-item" data-tab="world" title="World"><span class="icon">🌍</span>World</button>
                 <button class="nav-item" data-tab="genre" title="Genre"><span class="icon">🎭</span>Genre</button>
                 <button class="nav-item" data-tab="builder" title="Plot"><span class="icon">📝</span>Plot</button>
@@ -1547,8 +1566,8 @@
                         <button type="button" class="btn btn-sm" data-go="structure" aria-label="Start with Structure">Start here →</button>
                     </div>
                     <div class="home-row">
-                        <div><h3>✨ Do it for me</h3><p>Stuck, or just curious? Get a whole first pass, then change whatever you like.</p></div>
-                        <button type="button" class="btn btn-sm" data-go="doitforme" aria-label="Start with Do it for me">Start here →</button>
+                        <div><h3>✨ Do It For Me</h3><p>Stuck, or just curious? Get a whole first pass, then change whatever you like.</p></div>
+                        <button type="button" class="btn btn-sm" data-go="doitforme" aria-label="Start with Do It For Me">Start here →</button>
                     </div>
                 </div>
 
@@ -1565,7 +1584,7 @@
 
             <!-- DO IT FOR ME -->
             <div class="tab-content" id="tab-doitforme">
-                <div class="main-header"><h2>✨ Do it for me</h2></div>
+                <div class="main-header"><h2>✨ Do It For Me</h2></div>
                 <div class="card card-compact">
                     <p class="text-sm">One click gives you a first draft to react to. It fills in these sections of your Document:</p>
                     <ul class="text-sm" style="margin:8px 0 8px 20px;line-height:1.8;">
@@ -1578,7 +1597,7 @@
                     </ul>
                     <p class="text-sm text-muted">You'll be asked once before anything is replaced.</p>
                     <div class="landing-cta-wrap">
-                        <button class="btn btn-primary" id="doitforme-run-btn">✨ Do it for me</button>
+                        <button class="btn btn-primary" id="doitforme-run-btn">✨ Do It For Me</button>
                     </div>
                 </div>
             </div>
@@ -1947,13 +1966,13 @@
                 <div class="main-header"><h2>❓ Help & Overview</h2><div class="actions"><button class="btn btn-sm" id="tour-toggle-sidebar">🎓 Take the Tour</button></div></div>
                 <div class="help-section"><h3>🎯 What is Plotto Studio?</h3><p>A new version of William Wallace Cook’s <em>Plotto</em> (1928). Cook’s conflicts are building blocks: pick the ones that fit your story and change whatever you like.</p></div>
                 <div class="help-section"><h3>📄 The Document pane</h3><p>The pane on the right is your story on paper. Each screen has a <strong>Push to Document</strong> button, which replaces that section of the Document with your current choices. You can edit the Document directly, then export it as RTF, Word or PDF.</p></div>
-                <div class="help-section"><h3>✨ Do it for me</h3><p>Fills in a whole first draft for you to react to. It asks once before replacing anything.</p></div>
+                <div class="help-section"><h3>✨ Do It For Me</h3><p>Fills in a whole first draft for you to react to. It asks once before replacing anything.</p></div>
                 <div class="help-section"><h3>🌍 World and 🎭 Genre</h3><p>Pick a world type and a genre, and reshape their descriptions to fit your story. The World screen also has a notes box of your own.</p></div>
                 <div class="help-section"><h3>📝 Plot</h3><ul><li><strong>A-Plot:</strong> say what your hero wants and what is in the way, then build a chain or pick beats yourself. Lock the beats you want to keep.</li><li><strong>B-Plot:</strong> a second thread alongside the main one.</li><li><strong>Conflict Browser:</strong> search all the conflicts, filter by group, see what could come before or after, and add one to either plot.</li><li><strong>Outline:</strong> turn your beats into events and theme notes. Add rows with <strong>+</strong>, remove them with the red <strong>✕</strong>.</li><li><strong>Brainstorm:</strong> a random conflict, a free-write pad and a writing challenge.</li><li><strong>Plot Doctor:</strong> describe what is stuck, choose a goal and obstacle, and get conflicts that might move it.</li></ul></div>
                 <div class="help-section"><h3>🧑‍🤝‍🧑 Characters</h3><p>Change names, generate new ones, tick traits and add your own notes.</p></div>
                 <div class="help-section"><h3>💭 Theme</h3><p>Say what a character comes to learn, or borrow a theme from the list. Themes can be edited or removed.</p></div>
                 <div class="help-section"><h3>📈 Structure</h3><p>Choose a story shape and see where your plot beats fall on it.</p></div>
-                <div class="help-section"><h3>💾 Saving your work</h3><ul><li>Your work is kept in this browser as you go. Clearing the browser’s data erases it.</li><li><strong>Save Story to File</strong> (on the Saved screen) keeps a copy of everything. <strong>Open Story File</strong> brings it back.</li><li><strong>New Story</strong> clears everything, and offers to save first.</li><li>Quick saves hold only plot chains and names.</li></ul></div>
+                <div class="help-section"><h3>💾 Saving your work</h3><ul><li>Your work is kept in this browser as you go. Clearing the browser’s data erases it.</li><li>When you come back, choose to continue, start a new story or open a story file.</li><li><strong>Save Story to File</strong> (on the Saved screen) keeps a copy of everything. <strong>Open Story File</strong> brings it back.</li><li><strong>New Story</strong> clears everything, and offers to save first.</li><li>Quick saves hold only plot chains and names.</li></ul></div>
                 <div class="help-section"><h3>⌨️ Keyboard Shortcuts</h3><ul><li><strong>Ctrl+S</strong> — Quick save the current plot</li><li><strong>Ctrl+Shift+E</strong> — Export plot</li></ul></div>
             </div>
 
@@ -1983,22 +2002,7 @@
                 <button type="button" class="btn-icon-sm" onclick="docCmd('insertUnorderedList')" title="Bulleted list">•</button>
                 <button type="button" class="btn-icon-sm" onclick="docCmd('insertOrderedList')" title="Numbered list">1.</button>
             </div>
-            <div id="doc-editor" class="notes-editor" contenteditable="true" oninput="saveDocumentState()" style="flex:1;overflow:auto;max-height:none;border:none;border-radius:0;padding:16px 20px;">
-                <h2 data-doc-section="World">World</h2>
-                <p class="text-muted"><em>Not yet added. Push from the World tab when ready.</em></p>
-                <h2 data-doc-section="Genre">Genre</h2>
-                <p class="text-muted"><em>Not yet added. Push from the Wizard when ready.</em></p>
-                <h2 data-doc-section="Plot">Plot</h2>
-                <p class="text-muted"><em>Not yet added. Push from the Plot Builder when ready.</em></p>
-                <h2 data-doc-section="Characters">Characters</h2>
-                <p class="text-muted"><em>Not yet added. Push from the Name Generator when ready.</em></p>
-                <h2 data-doc-section="Theme">Theme</h2>
-                <p class="text-muted"><em>Not yet added. Push from the Theme Builder when ready.</em></p>
-                <h2 data-doc-section="Structure">Structure</h2>
-                <p class="text-muted"><em>Not yet added. Push from the Structure view when ready.</em></p>
-                <h2 data-doc-section="Notes">Notes</h2>
-                <p><em>Type freely here — this section is never overwritten by a push from another tab.</em></p>
-            </div>
+            <div id="doc-editor" class="notes-editor" contenteditable="true" oninput="saveDocumentState()" style="flex:1;overflow:auto;max-height:none;border:none;border-radius:0;padding:16px 20px;"></div>
         </div>
 
         </div> <!-- /split -->
@@ -2295,7 +2299,11 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             applyTheme();
             const message = sessionStorage.getItem('plotto_message');
             if (message) { sessionStorage.removeItem('plotto_message'); showToast(message); }
-            if (!state.tourSeen && state.aChain.length === 0 && state.masterplot.a === null) {
+            // just after New or Open there is nothing to ask
+            if (!message && hasStory()) {
+                document.getElementById('start-ask').hidden = false;
+                document.querySelector('[data-start="continue"]').focus();
+            } else if (!state.tourSeen && state.aChain.length === 0 && state.masterplot.a === null) {
                 setTimeout(() => showTour(), 500);
             }
         }
@@ -3026,7 +3034,64 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             saveDocumentState();
         }
 
+        const DOC_ORDER = ['World', 'Genre', 'Plot', 'Characters', 'Theme', 'Structure', 'Notes'];
+
+        function markBlankDocument() {
+            const editor = document.getElementById('doc-editor');
+            editor.classList.toggle('is-blank', !editor.textContent.trim() && !editor.querySelector('h2, li, img, table'));
+        }
+
+        function sectionNodes(heading) {
+            const nodes = [];
+            let node = heading.nextSibling;
+            while (node && !(node.nodeType === 1 && node.hasAttribute('data-doc-section'))) {
+                nodes.push(node);
+                node = node.nextSibling;
+            }
+            return nodes;
+        }
+
+        function removeDocSection(sectionName) {
+            const heading = document.querySelector(`#doc-editor h2[data-doc-section="${sectionName}"]`);
+            if (!heading) return;
+            sectionNodes(heading).forEach(n => n.remove());
+            heading.remove();
+            saveDocumentState();
+        }
+
+        // Documents saved by earlier versions hold a placeholder under every heading
+        function dropPlaceholderSections() {
+            document.querySelectorAll('#doc-editor h2[data-doc-section]').forEach(heading => {
+                const nodes = sectionNodes(heading);
+                const text = nodes.map(n => n.textContent).join('').trim();
+                if (/^(Not yet added\. Push from the [\w ]+ when ready\.|Type freely here — this section is never overwritten by a push from another tab\.)$/.test(text)) {
+                    nodes.forEach(n => n.remove());
+                    heading.remove();
+                }
+            });
+        }
+
+        // Find a section's heading, creating it in the usual order if needed
+        function ensureDocSection(sectionName) {
+            const editor = document.getElementById('doc-editor');
+            const find = name => editor.querySelector(`h2[data-doc-section="${name}"]`);
+            const make = name => {
+                const h = document.createElement('h2');
+                h.dataset.docSection = name;
+                h.textContent = name;
+                return h;
+            };
+            if (find(sectionName)) return find(sectionName);
+            // anything typed into a blank page becomes Notes, which no push touches
+            if (!editor.querySelector('h2[data-doc-section]') && editor.textContent.trim()) editor.prepend(make('Notes'));
+            const later = DOC_ORDER.slice(DOC_ORDER.indexOf(sectionName) + 1).map(find).find(Boolean);
+            const heading = make(sectionName);
+            editor.insertBefore(heading, later || null);
+            return heading;
+        }
+
         function saveDocumentState() {
+            markBlankDocument();
             state.document = document.getElementById('doc-editor').innerHTML;
             saveState();
         }
@@ -3037,7 +3102,9 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         function loadDocumentState() {
             if (state.document) {
                 document.getElementById('doc-editor').innerHTML = state.document;
+                dropPlaceholderSections();
             }
+            markBlankDocument();
         }
 
         // Replaces everything between a named section heading and the next
@@ -3047,8 +3114,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         function replaceDocSection(sectionName, newHtml) {
             loadDocumentState(); // make sure we're editing the latest saved version
             const editor = document.getElementById('doc-editor');
-            const heading = editor.querySelector(`h2[data-doc-section="${sectionName}"]`);
-            if (!heading) return false;
+            const heading = ensureDocSection(sectionName);
 
             let node = heading.nextSibling;
             while (node && !(node.nodeType === 1 && node.hasAttribute && node.hasAttribute('data-doc-section'))) {
@@ -3791,9 +3857,8 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         }
 
         function syncThemeSection() {
-            replaceDocSection('Theme', state.themes.length
-                ? state.themes.map(t => `<p>${escapeHtmlAttr(themeSentence(t))}</p>`).join('')
-                : '<p class="text-muted"><em>Not yet added. Push from the Theme Builder when ready.</em></p>');
+            if (!state.themes.length) { removeDocSection('Theme'); return; }
+            replaceDocSection('Theme', state.themes.map(t => `<p>${escapeHtmlAttr(themeSentence(t))}</p>`).join(''));
         }
 
         function themeSentence(t) {
@@ -5485,13 +5550,39 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             reader.readAsText(file);
         }
 
+        function hasStory() {
+            const lists = [state.aChain, state.bChain, state.outline, state.themes];
+            const texts = [state.want, state.obstacle, state.notes, state.world.type, state.world.notes, state.world.description,
+                state.genreChoice.type, state.structureShape, state.masterplot.a, state.masterplot.b, state.masterplot.c,
+                ...Object.values(state.characterNotes || {}), document.getElementById('doc-editor').textContent.trim()];
+            return lists.some(l => l && l.length) || texts.some(Boolean);
+        }
+
+        let newStoryFromStart = false;   // Cancel then goes back to the opening box
+
+        function answerStart(e) {
+            const choice = e.target.dataset.start;
+            if (!choice) return;
+            if (choice === 'open') { document.getElementById('story-file').click(); return; }
+            document.getElementById('start-ask').hidden = true;
+            if (choice === 'new') {
+                newStoryFromStart = true;
+                document.getElementById('new-story-ask').hidden = false;
+            }
+        }
+
+        function leaveNewStory() {
+            if (newStoryFromStart) document.getElementById('start-ask').hidden = false;
+            newStoryFromStart = false;
+        }
+
         function answerNewStory(e) {
             const choice = e.target.dataset.ask;
             if (!choice) return;
             document.getElementById('new-story-ask').hidden = true;
-            if (choice === 'cancel') return;
+            if (choice === 'cancel') { leaveNewStory(); return; }
             if (choice === 'save') {
-                if (!saveStoryFile()) return;
+                if (!saveStoryFile()) { leaveNewStory(); return; }
                 setTimeout(() => replaceStory({}, 'New story started.'), 800);   // let the download begin
             } else {
                 replaceStory({}, 'New story started.');
@@ -5540,7 +5631,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         const rail = tab => `[data-tab="${tab}"]`;
         const tourSteps = [
             { tab: 'landing', title: 'Welcome to Plotto Studio', content: 'A quick walk through the app. You can close it at any time and come back with the Tour button.' },
-            { tab: 'doitforme', at: rail('doitforme'), title: '✨ Do it for me', content: 'One click gives you a whole first draft to react to. You are asked once before anything is replaced.' },
+            { tab: 'doitforme', at: rail('doitforme'), title: '✨ Do It For Me', content: 'One click gives you a whole first draft to react to. You are asked once before anything is replaced.' },
             { tab: 'world', at: rail('world'), title: '🌍 World', content: 'Pick the kind of world your story happens in, and keep your own notes about it.' },
             { tab: 'genre', at: rail('genre'), title: '🎭 Genre', content: 'Pick the kind of story, then reshape the description to fit yours.' },
             { tab: 'builder', at: rail('builder'), title: '📝 Plot', content: 'Say what your hero wants, then build a plot from Cook’s conflicts. Outline, Brainstorm and Plot Doctor are tabs here too.' },
@@ -5822,6 +5913,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             document.getElementById('story-file').addEventListener('change', openStoryFile);
             document.getElementById('story-new-btn').addEventListener('click', () => { document.getElementById('new-story-ask').hidden = false; });
             document.getElementById('new-story-ask').addEventListener('click', answerNewStory);
+            document.getElementById('start-ask').addEventListener('click', answerStart);
 
             // Want and obstacle
             ['want', 'obstacle'].forEach(key => {
