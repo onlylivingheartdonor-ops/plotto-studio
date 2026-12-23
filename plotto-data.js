@@ -66,313 +66,313 @@ const PLOTTO_DATA = {
   "bClauses": [
     {
       "id": "1",
-      "text": "Engaging in a difficult venture when promised a reward for high achievement"
+      "text": "Taking on a hard challenge for a promised reward"
     },
     {
       "id": "2",
-      "text": "Falling in love at a time when certain obligations forbid love"
+      "text": "Falling in love when it's forbidden"
     },
     {
       "id": "3",
-      "text": "Seeking to demonstrate the power of love by a test of courage"
+      "text": "Trying to prove the power of love through a test of courage"
     },
     {
       "id": "4",
-      "text": "Being impelled by inordinate fancy to exercise mistaken judgment in a love affair"
+      "text": "Letting a wild notion lead to a bad decision in love"
     },
     {
       "id": "5",
-      "text": "Becoming involved in a hopeless love affair and seeking to make the best of a disheartening situation"
+      "text": "Trying to make the best of a hopeless love affair"
     },
     {
       "id": "6",
-      "text": "Challenging in a quest of love the relentless truth that East is East and West is West and never the twain shall meet"
+      "text": "Defying, for love, the belief that two different worlds can never meet"
     },
     {
       "id": "7",
-      "text": "Becoming involved in a love affair that encounters unforeseen obstacles"
+      "text": "Running into unexpected obstacles in love"
     },
     {
       "id": "8",
-      "text": "Confronting a situation in which wealth is made conditional upon a certain course of action in a love affair"
+      "text": "Being offered wealth, with romantic strings attached"
     },
     {
       "id": "9",
-      "text": "Being put to a test in which love will be lost if more material fortunes are advanced"
+      "text": "Facing a test where choosing money means losing love"
     },
     {
       "id": "10",
-      "text": "Suffering an estrangement due to mistaken judgment"
+      "text": "Becoming estranged because of poor judgment"
     },
     {
       "id": "11",
-      "text": "Confronting a situation in which courage and devotion alone can save the fortunes of one beloved"
+      "text": "Needing courage and devotion to save a loved one from ruin"
     },
     {
       "id": "12",
-      "text": "Falling into misfortune through disloyalty in love"
+      "text": "Coming to grief through disloyalty in love"
     },
     {
       "id": "13",
-      "text": "Seeking by craftiness to escape misfortune"
+      "text": "Using cunning to escape misfortune"
     },
     {
       "id": "14",
-      "text": "Falling into misfortune through the wiles of a crafty schemer"
+      "text": "Being brought to ruin by a crafty schemer"
     },
     {
       "id": "15",
-      "text": "Finding a sustaining power in misfortune"
+      "text": "Finding the strength to carry on through misfortune"
     },
     {
       "id": "16",
-      "text": "Being delivered from misfortune by one who in confidence confesses a secret of transgression"
+      "text": "Being saved by someone's private confession of wrongdoing"
     },
     {
       "id": "17",
-      "text": "Bearing patiently with misfortunes and seeking to attain cherished aims honorably"
+      "text": "Enduring hardship while honorably pursuing a dream"
     },
     {
       "id": "18",
-      "text": "Rebelling against a power that controls personal abilities and holds them in subjection"
+      "text": "Rebelling against a power that holds his or her talents captive"
     },
     {
       "id": "19",
-      "text": "Meeting with misfortune and being cast away in a primitive isolated and savage environment"
+      "text": "Being stranded in a wild and isolated place"
     },
     {
       "id": "20",
-      "text": "Becoming involved with conditions in which misfortune is indicated"
+      "text": "Getting into a situation that seems headed for disaster"
     },
     {
       "id": "21",
-      "text": "Falling into misfortune through mistaken judgment"
+      "text": "Coming to grief through poor judgment"
     },
     {
       "id": "22",
-      "text": "Following a wrong course through mistaken judgment"
+      "text": "Taking a wrong path through poor judgment"
     },
     {
       "id": "23",
-      "text": "Becoming involved in a complication that has to do with mistaken judgment and suspicion"
+      "text": "Getting tangled in suspicion and poor judgment"
     },
     {
       "id": "24",
-      "text": "Becoming the victim of mistaken judgment in carrying out a venture"
+      "text": "Making a costly mistake while pursuing a goal"
     },
     {
       "id": "25",
-      "text": "Seeking to save a person who is accused of transgression"
+      "text": "Trying to save someone accused of wrongdoing"
     },
     {
       "id": "26",
-      "text": "Seeking secretly to preserve another from danger"
+      "text": "Secretly trying to protect someone from danger"
     },
     {
       "id": "27",
-      "text": "Refusing to betray another's secret and calmly facing persecution because of the refusal"
+      "text": "Refusing to betray a secret and calmly facing persecution for it"
     },
     {
       "id": "28",
-      "text": "Facing a situation in which the misfortunes of one greatly esteemed call for courage and sagacious venture"
+      "text": "Taking a bold, clever risk for an admired person in trouble"
     },
     {
       "id": "29",
-      "text": "Aiding another to hide from the world a fateful secret"
+      "text": "Helping someone hide a life-changing secret"
     },
     {
       "id": "30",
-      "text": "Enlisting wholeheartedly in the service of a needy unfortunate and conferring aid of the utmost value"
+      "text": "Devoting oneself to helping someone in desperate need"
     },
     {
       "id": "31",
-      "text": "Living a lonely cheerless life and seeking companionship"
+      "text": "Leading a lonely life and longing for company"
     },
     {
       "id": "32",
-      "text": "Seeking to conceal identity because of a lofty idealism"
+      "text": "Keeping an identity secret for the best of reasons"
     },
     {
       "id": "33",
-      "text": "Resisting secretly and from an honorable motive a mandate considered discreditable"
+      "text": "Secretly and honorably resisting a shameful order"
     },
     {
       "id": "34",
-      "text": "Embarking upon a venture of insurrection in the hope of ameliorating certain evil conditions"
+      "text": "Joining a rebellion in the hope of righting wrongs"
     },
     {
       "id": "35",
-      "text": "Becoming involved in a complication that challenges the value of cherished ideals"
+      "text": "Facing a problem that puts deeply held beliefs to the test"
     },
     {
       "id": "36",
-      "text": "Undergoing an experience that results in a remarkable character change"
+      "text": "Going through an experience that brings a remarkable change of character"
     },
     {
       "id": "37",
-      "text": "Seeking against difficulties to realize a cherished ideal"
+      "text": "Struggling against the odds to live up to a high principle"
     },
     {
       "id": "38",
-      "text": "Committing a grievous mistake and seeking in secret to live down its evil results"
+      "text": "Making a terrible mistake and secretly trying to make up for it"
     },
     {
       "id": "39",
-      "text": "Forsaking cherished ambitions to carry out an obligation"
+      "text": "Giving up an ambition to meet an obligation"
     },
     {
       "id": "40",
-      "text": "Embarking upon a venture in which one obligation is opposed by another obligation"
+      "text": "Taking on a task that pits one duty against another"
     },
     {
       "id": "41",
-      "text": "Finding an obligation at variance with ambition inclination or necessity"
+      "text": "Finding that duty clashes with ambition, desire or need"
     },
     {
       "id": "42",
-      "text": "Falling into misfortune while seeking honorably to discharge an obligation"
+      "text": "Coming to grief while honorably trying to meet an obligation"
     },
     {
       "id": "43",
-      "text": "Seeking to overcome personal limitations in carrying out a venture"
+      "text": "Trying to overcome personal limitations to reach a goal"
     },
     {
       "id": "44",
-      "text": "Seeking by unusual methods to conquer personal limitations"
+      "text": "Using unusual methods to overcome personal limitations"
     },
     {
       "id": "45",
-      "text": "Seeking to forward a venture and encountering family sentiment as an obstacle"
+      "text": "Pursuing a goal that runs up against family feelings"
     },
     {
       "id": "46",
-      "text": "Seeking retaliation for a grievous wrong that is either real or imagined"
+      "text": "Seeking revenge for a great wrong, real or imagined"
     },
     {
       "id": "47",
-      "text": "Finding apparently an object greatly coveted and obtaining apparently the object"
+      "text": "Seeming to find and gain something greatly desired"
     },
     {
       "id": "48",
-      "text": "Assuming the character of a criminal in a perfectly honest venture"
+      "text": "Posing as a criminal for a perfectly honest purpose"
     },
     {
       "id": "49",
-      "text": "Assuming a fictitious character when embarking upon a certain venture"
+      "text": "Taking on a false identity to pursue a goal"
     },
     {
       "id": "50",
-      "text": "Being impelled by an unusual motive to engage in a crafty scheme"
+      "text": "Hatching a clever scheme for an unusual reason"
     },
     {
       "id": "51",
-      "text": "Devising a clever and plausible delusion in order to forward certain ambitious plans"
+      "text": "Inventing a convincing deception to further an ambitious plan"
     },
     {
       "id": "52",
-      "text": "Encountering a would-be transgressor and seeking to prevent a transgression"
+      "text": "Meeting a would-be wrongdoer and trying to stop the wrong"
     },
     {
       "id": "53",
-      "text": "Opposing the plans of a crafty schemer"
+      "text": "Working against a crafty schemer's plans"
     },
     {
       "id": "54",
-      "text": "Becoming involved in a puzzling complication that has to do with an object possessing mysterious powers"
+      "text": "Getting caught up in a puzzle over an object with mysterious powers"
     },
     {
       "id": "55",
-      "text": "Becoming involved in a mysterious complication and seeking to make the utmost of a bizarre experience"
+      "text": "Getting caught up in a mystery and making the most of a bizarre experience"
     },
     {
       "id": "56",
-      "text": "Seeking to test the value of a mysterious communication and becoming involved in weird complexities"
+      "text": "Checking out a mysterious message and getting drawn into strange complications"
     },
     {
       "id": "57",
-      "text": "Seeking to unravel a puzzling complication"
+      "text": "Trying to solve a baffling problem"
     },
     {
       "id": "58",
-      "text": "Engaging in a venture and then mysteriously disappearing"
+      "text": "Setting out on a venture and mysteriously disappearing"
     },
     {
       "id": "59",
-      "text": "Engaging in a venture and becoming involved with the occult and the fantastic"
+      "text": "Setting out on a venture and running into the occult and the fantastic"
     },
     {
       "id": "60",
-      "text": "Becoming involved through curiosity aroused by mystery in a strange venture"
+      "text": "Being lured by curiosity into a strange adventure"
     },
     {
       "id": "61",
-      "text": "Becoming aware of an important secret that calls for decisive action"
+      "text": "Learning an important secret that demands decisive action"
     },
     {
       "id": "62",
-      "text": "Becoming involved in any sort of complication"
+      "text": "Getting into whatever complication you choose"
     }
   ],
   "cClauses": [
     {
       "id": "1",
-      "text": "Pays a grim penalty in an unfortunate undertaking"
+      "text": "Pays a heavy price for an ill-fated decision."
     },
     {
       "id": "2",
-      "text": "Emerges happily from a serious entanglement"
+      "text": "Escapes a serious predicament and ends up happy."
     },
     {
       "id": "3",
-      "text": "Foils a guilty plotter and defeats a subtle plot"
+      "text": "Stops a schemer and defeats a clever plot."
     },
     {
       "id": "4",
-      "text": "Undertakes a role that leads straight to catastrophe"
+      "text": "Takes on a role that leads straight to disaster."
     },
     {
       "id": "5",
-      "text": "Emerges from a trying ordeal with sorely garnered wisdom"
+      "text": "Comes through a painful ordeal wiser for it."
     },
     {
       "id": "6",
-      "text": "Makes the supreme sacrifice in carrying out an undertaking"
+      "text": "Sacrifices his or her life in the completion of a task."
     },
     {
       "id": "7",
-      "text": "Reverses certain opinions when their fallacy is revealed"
+      "text": "Changes long-held views after learning they're wrong."
     },
     {
       "id": "8",
-      "text": "Achieves a spiritual victory"
+      "text": "Achieves a spiritual victory."
     },
     {
       "id": "9",
-      "text": "Achieves success and happiness in a hard undertaking"
+      "text": "Succeeds at a hard task and finds happiness."
     },
     {
       "id": "10",
-      "text": "Meets with an experience whereby an error is corrected"
+      "text": "Learns from an experience that corrects a mistake."
     },
     {
       "id": "11",
-      "text": "Discovers the folly of trying to appear otherwise than as one is in reality"
+      "text": "Learns how foolish it is to pretend to be someone else."
     },
     {
       "id": "12",
-      "text": "Rescues integrity from a serious entanglement"
+      "text": "Gets out of a compromising situation with integrity intact."
     },
     {
       "id": "13",
-      "text": "Comes finally to the blank wall of enigma"
+      "text": "Ends up facing a mystery that can't be solved."
     },
     {
       "id": "14",
-      "text": "Achieves a complete and permanent character transformation"
+      "text": "Changes completely and for good."
     },
     {
       "id": "15",
-      "text": "Meets any fate good or evil"
+      "text": "Ends up however you choose, for better or worse."
     }
   ],
   "characterSymbols": [
@@ -591,7 +591,12 @@ const PLOTTO_DATA = {
     {
       "symbol": "X",
       "label": "an inanimate object or object of mystery"
-    }
+    },
+    {"symbol": "SR-A2", "label": "sister of A-2"},
+    {"symbol": "CH-1", "label": "a first child"},
+    {"symbol": "CH-2", "label": "a second child"},
+    {"symbol": "X-1", "label": "a first object"},
+    {"symbol": "X-2", "label": "a second object"}
   ],
   "conflicts": {
     "1a": {
@@ -6324,7 +6329,7 @@ const PLOTTO_DATA = {
     },
     "181b": {
       "id": "181b",
-      "text": "A's son, SN, is determined to marry B, whom A considers unworthy of him. To stop the marriage, A pursues B himself, planning to marry her instead.",
+      "text": "A's son, SN-A, is determined to marry B, whom A considers unworthy of him. To stop the marriage, A pursues B himself, planning to marry her instead.",
       "text_part2": "",
       "lead_ups": [
         "135",
@@ -6340,7 +6345,7 @@ const PLOTTO_DATA = {
       "characters": [
         "A",
         "B",
-        "SN"
+        "SN-A"
       ]
     },
     "181c": {
@@ -12923,7 +12928,7 @@ const PLOTTO_DATA = {
     },
     "425": {
       "id": "425",
-      "text": "A and his wife, B, have a son, SN. After B dies, A marries B-3 while abroad, then abandons her and returns home. He carefully hides all of this from SN.",
+      "text": "A and his wife, B, have a son, SN-A. After B dies, A marries B-3 while abroad, then abandons her and returns home. He carefully hides all of this from SN-A.",
       "text_part2": "",
       "lead_ups": [
         "349",
@@ -12942,7 +12947,7 @@ const PLOTTO_DATA = {
         "A",
         "B",
         "B-3",
-        "SN"
+        "SN-A"
       ]
     },
     "426": {
@@ -18274,7 +18279,8 @@ const PLOTTO_DATA = {
       "subgroup": "Misfortune",
       "characters": [
         "A",
-        "CH"
+        "CH-1",
+        "CH-2"
       ]
     },
     "610": {
@@ -18564,7 +18570,7 @@ const PLOTTO_DATA = {
     },
     "622": {
       "id": "622",
-      "text": "A mistakenly believes his son, SN, died in an accident.",
+      "text": "A mistakenly believes his son, SN-A, died in an accident.",
       "text_part2": "",
       "lead_ups": [
         "611a",
@@ -18584,7 +18590,7 @@ const PLOTTO_DATA = {
       "subgroup": "Misfortune",
       "characters": [
         "A",
-        "SN"
+        "SN-A"
       ]
     },
     "623": {
@@ -18661,7 +18667,7 @@ const PLOTTO_DATA = {
     },
     "626": {
       "id": "626",
-      "text": "A's scientific experiment goes awry, seriously injuring his daughter, D.",
+      "text": "A's scientific experiment goes awry, seriously injuring his daughter, D-A.",
       "text_part2": "",
       "lead_ups": [
         "959",
@@ -18676,7 +18682,7 @@ const PLOTTO_DATA = {
       "subgroup": "Misfortune",
       "characters": [
         "A",
-        "D"
+        "D-A"
       ]
     },
     "627": {
@@ -19736,7 +19742,7 @@ const PLOTTO_DATA = {
     },
     "674": {
       "id": "674",
-      "text": "A loses his son, SN, who was the center of all his ambitions. Overwhelmed by sorrow, A struggles to find the drive to go on.",
+      "text": "A loses his son, SN-A, who was the center of all his ambitions. Overwhelmed by sorrow, A struggles to find the drive to go on.",
       "text_part2": "",
       "lead_ups": [
         "622",
@@ -19751,7 +19757,7 @@ const PLOTTO_DATA = {
       "subgroup": "Misfortune",
       "characters": [
         "A",
-        "SN"
+        "SN-A"
       ]
     },
     "675": {
@@ -22800,7 +22806,7 @@ const PLOTTO_DATA = {
     },
     "800": {
       "id": "800",
-      "text": "B is under the delusion that her son, SN, is brilliant and gifted, when he is really below average.",
+      "text": "B is under the delusion that her son, SN-B, is brilliant and gifted, when he is really below average.",
       "text_part2": "",
       "lead_ups": [
         "514",
@@ -22817,7 +22823,7 @@ const PLOTTO_DATA = {
       "subgroup": "Mistaken Judgment",
       "characters": [
         "B",
-        "SN"
+        "SN-B"
       ]
     },
     "801": {
@@ -23092,7 +23098,7 @@ const PLOTTO_DATA = {
     },
     "810": {
       "id": "810",
-      "text": "A is old and feels like a failure. When his son SN wins a grueling college contest and says it was his father's example that drove him, A finds new purpose in his work.",
+      "text": "A is old and feels like a failure. When his son SN-A wins a grueling college contest and says it was his father's example that drove him, A finds new purpose in his work.",
       "text_part2": "",
       "lead_ups": [
         "461",
@@ -23108,7 +23114,7 @@ const PLOTTO_DATA = {
       "subgroup": "Helpfulness",
       "characters": [
         "A",
-        "SN"
+        "SN-A"
       ]
     },
     "811": {
@@ -23168,7 +23174,7 @@ const PLOTTO_DATA = {
     },
     "813": {
       "id": "813",
-      "text": "A fears that his son, SN, is acting disgracefully. He tries to shield SN from the consequences.",
+      "text": "A fears that his son, SN-A, is acting disgracefully. He tries to shield SN-A from the consequences.",
       "text_part2": "",
       "lead_ups": [
         "425",
@@ -23183,7 +23189,7 @@ const PLOTTO_DATA = {
       "subgroup": "Helpfulness",
       "characters": [
         "A",
-        "SN"
+        "SN-A"
       ]
     },
     "814": {
@@ -23441,7 +23447,7 @@ const PLOTTO_DATA = {
     },
     "821": {
       "id": "821",
-      "text": "A's son, SN, is arrested for a crime. In trying to save him, A lands in serious trouble himself.",
+      "text": "A's son, SN-A, is arrested for a crime. In trying to save him, A lands in serious trouble himself.",
       "text_part2": "",
       "lead_ups": [
         "623",
@@ -23457,7 +23463,7 @@ const PLOTTO_DATA = {
       "subgroup": "Helpfulness",
       "characters": [
         "A",
-        "SN"
+        "SN-A"
       ]
     },
     "822": {
@@ -23525,7 +23531,7 @@ const PLOTTO_DATA = {
     },
     "825": {
       "id": "825",
-      "text": "A, aware that his end is approaching, seeks to protect his adopted daughter, D, by making a will.",
+      "text": "A, aware that his end is approaching, seeks to protect his adopted daughter, D-A, by making a will.",
       "text_part2": "",
       "lead_ups": [
         "641",
@@ -23539,7 +23545,7 @@ const PLOTTO_DATA = {
       "subgroup": "Helpfulness",
       "characters": [
         "A",
-        "D"
+        "D-A"
       ]
     },
     "826": {
@@ -24946,7 +24952,7 @@ const PLOTTO_DATA = {
     },
     "881": {
       "id": "881",
-      "text": "A gives up happiness because he thinks he owes his son, SN, a debt. SN learns a hidden truth about A's past and convinces him to fix his mistake — and reclaim his life.",
+      "text": "A gives up happiness because he thinks he owes his son, SN-A, a debt. SN-A learns a hidden truth about A's past and convinces him to fix his mistake — and reclaim his life.",
       "text_part2": "",
       "lead_ups": [
         "813",
@@ -24962,7 +24968,7 @@ const PLOTTO_DATA = {
       "subgroup": "Deliverance",
       "characters": [
         "A",
-        "SN"
+        "SN-A"
       ]
     },
     "882": {
@@ -25333,7 +25339,7 @@ const PLOTTO_DATA = {
     },
     "896": {
       "id": "896",
-      "text": "B learns that her son, SN, is suspected of a crime. She knows he is innocent and who is guilty, but that knowledge makes protecting him dangerous and difficult.",
+      "text": "B learns that her son, SN-B, is suspected of a crime. She knows he is innocent and who is guilty, but that knowledge makes protecting him dangerous and difficult.",
       "text_part2": "",
       "lead_ups": [
         "467",
@@ -25348,7 +25354,7 @@ const PLOTTO_DATA = {
       "subgroup": "Deliverance",
       "characters": [
         "B",
-        "SN"
+        "SN-B"
       ]
     },
     "897": {
@@ -26136,7 +26142,7 @@ const PLOTTO_DATA = {
     },
     "928b": {
       "id": "928b",
-      "text": "A, proud of his son, SN, watches him die an inglorious death that brings shame and grief.",
+      "text": "A, proud of his son, SN-A, watches him die an inglorious death that brings shame and grief.",
       "text_part2": "",
       "lead_ups": [
         "800"
@@ -26150,7 +26156,7 @@ const PLOTTO_DATA = {
       "subgroup": "Idealism",
       "characters": [
         "A",
-        "SN"
+        "SN-A"
       ]
     },
     "929": {
@@ -26249,7 +26255,7 @@ const PLOTTO_DATA = {
     },
     "934": {
       "id": "934",
-      "text": "A, a father, sacrifices his own happiness to do what he sees as his duty and to spare his son, SN, from disgrace.",
+      "text": "A, a father, sacrifices his own happiness to do what he sees as his duty and to spare his son, SN-A, from disgrace.",
       "text_part2": "",
       "lead_ups": [
         "181b",
@@ -26265,7 +26271,7 @@ const PLOTTO_DATA = {
       "subgroup": "Idealism",
       "characters": [
         "A",
-        "SN"
+        "SN-A"
       ]
     },
     "935": {
@@ -27367,7 +27373,7 @@ const PLOTTO_DATA = {
     },
     "982a": {
       "id": "982a",
-      "text": "A agrees to take charge of NW, a youth so unmanageable that his uncle and guardian, A's friend A-2, has given up on him.",
+      "text": "A agrees to take charge of NW-A, a youth so unmanageable that his uncle and guardian, A's friend A-2, has given up on him.",
       "text_part2": "",
       "lead_ups": [
         "611a",
@@ -27382,7 +27388,7 @@ const PLOTTO_DATA = {
       "subgroup": "Obligation",
       "characters": [
         "A",
-        "NW",
+        "NW-A",
         "A-2"
       ]
     },
@@ -27638,7 +27644,7 @@ const PLOTTO_DATA = {
     },
     "994": {
       "id": "994",
-      "text": "B, a widow, is happiest living independently, but family obligations force her to move in with her married son, SN.",
+      "text": "B, a widow, is happiest living independently, but family obligations force her to move in with her married son, SN-B.",
       "text_part2": "",
       "lead_ups": [
         "574b",
@@ -27653,7 +27659,7 @@ const PLOTTO_DATA = {
       "subgroup": "Obligation",
       "characters": [
         "B",
-        "SN"
+        "SN-B"
       ]
     },
     "995": {
@@ -27723,7 +27729,7 @@ const PLOTTO_DATA = {
     },
     "997b": {
       "id": "997b",
-      "text": "U, a rich relative, will leave A double his fortune if A can spend all of it within a year, without giving any away or spending a cent foolishly.",
+      "text": "U-A, a rich relative, will leave A double his fortune if A can spend all of it within a year, without giving any away or spending a cent foolishly.",
       "text_part2": "",
       "lead_ups": [
         "925",
@@ -27739,7 +27745,7 @@ const PLOTTO_DATA = {
       "subgroup": "Obligation",
       "characters": [
         "A",
-        "U"
+        "U-A"
       ]
     },
     "998": {
@@ -27760,7 +27766,7 @@ const PLOTTO_DATA = {
     },
     "999": {
       "id": "999",
-      "text": "A's nephew and ward, NW, is wild and reckless, and A can't control him. A sends him west to a friend, A-2, who vows to either tame him or break him.",
+      "text": "A's nephew and ward, NW-A, is wild and reckless, and A can't control him. A sends him west to a friend, A-2, who vows to either tame him or break him.",
       "text_part2": "",
       "lead_ups": [
         "611a",
@@ -27771,7 +27777,7 @@ const PLOTTO_DATA = {
       "subgroup": "Obligation",
       "characters": [
         "A",
-        "NW",
+        "NW-A",
         "A-2"
       ]
     },
@@ -27814,7 +27820,7 @@ const PLOTTO_DATA = {
     },
     "1001b": {
       "id": "1001b",
-      "text": "A stands to inherit from his uncle, U, if he never leaves his native land. After he promises B, U's enemy, that he'll travel abroad once she's gone, he has to choose between the promise and the fortune.",
+      "text": "A stands to inherit from his uncle, U-A, if he never leaves his native land. After he promises B, U-A's enemy, that he'll travel abroad once she's gone, he has to choose between the promise and the fortune.",
       "text_part2": "",
       "lead_ups": [
         "117",
@@ -27828,7 +27834,7 @@ const PLOTTO_DATA = {
       "subgroup": "Obligation",
       "characters": [
         "A",
-        "U",
+        "U-A",
         "B"
       ]
     },
@@ -28011,7 +28017,7 @@ const PLOTTO_DATA = {
     },
     "1009b": {
       "id": "1009b",
-      "text": "After giving all her money to her son, SN, B, a widow, has no choice but to live with him.",
+      "text": "After giving all her money to her son, SN-B, B, a widow, has no choice but to live with him.",
       "text_part2": "",
       "lead_ups": [
         "531",
@@ -28026,7 +28032,7 @@ const PLOTTO_DATA = {
       "subgroup": "Obligation",
       "characters": [
         "B",
-        "SN"
+        "SN-B"
       ]
     },
     "1010": {
@@ -28070,7 +28076,7 @@ const PLOTTO_DATA = {
     },
     "1012": {
       "id": "1012",
-      "text": "A's grandchild, GCH, short on cash, buys him a birthday present, X, on credit. The gift won't be delivered until it's paid for, so A ends up paying for his own present.",
+      "text": "A's grandchild, GCH-A, short on cash, buys him a birthday present, X, on credit. The gift won't be delivered until it's paid for, so A ends up paying for his own present.",
       "text_part2": "",
       "lead_ups": [
         "276",
@@ -28081,7 +28087,7 @@ const PLOTTO_DATA = {
       "subgroup": "Obligation",
       "characters": [
         "A",
-        "GCH",
+        "GCH-A",
         "X"
       ]
     },
@@ -29034,7 +29040,7 @@ const PLOTTO_DATA = {
     },
     "1053": {
       "id": "1053",
-      "text": "A, hearing a familiar name by chance, finds his long-lost son, SN.",
+      "text": "A, hearing a familiar name by chance, finds his long-lost son, SN-A.",
       "text_part2": "",
       "lead_ups": [
         "622",
@@ -29050,7 +29056,7 @@ const PLOTTO_DATA = {
       "subgroup": "Chance",
       "characters": [
         "A",
-        "SN"
+        "SN-A"
       ]
     },
     "1054": {
@@ -29097,7 +29103,7 @@ const PLOTTO_DATA = {
     },
     "1056": {
       "id": "1056",
-      "text": "Hiding somewhere with no food, A steals from the larder of his neighbor, A-4, who half believes a 'ghost' is responsible — until A, caught in a trap, turns out to be A-4's missing son, SN.",
+      "text": "Hiding somewhere with no food, A steals from the larder of his neighbor, A-4, who half believes a 'ghost' is responsible — until A, caught in a trap, turns out to be A-4's missing son.",
       "text_part2": "",
       "lead_ups": [
         "622",
@@ -29112,8 +29118,7 @@ const PLOTTO_DATA = {
       "subgroup": "Chance",
       "characters": [
         "A",
-        "A-4",
-        "SN"
+        "A-4"
       ]
     },
     "1057a": {
@@ -29305,7 +29310,7 @@ const PLOTTO_DATA = {
     },
     "1065": {
       "id": "1065",
-      "text": "In exchange for a college education, A spends ten years in the service of his miserly uncle, U, and his ambition withers. U has promised A his whole estate, but dies bankrupt, leaving A with no money and no drive.",
+      "text": "In exchange for a college education, A spends ten years in the service of his miserly uncle, U-A, and his ambition withers. U-A has promised A his whole estate, but dies bankrupt, leaving A with no money and no drive.",
       "text_part2": "",
       "lead_ups": [
         "114",
@@ -29322,7 +29327,7 @@ const PLOTTO_DATA = {
       "subgroup": "Personal Limitations",
       "characters": [
         "A",
-        "U"
+        "U-A"
       ]
     },
     "1066": {
@@ -30249,7 +30254,7 @@ const PLOTTO_DATA = {
     },
     "1108": {
       "id": "1108",
-      "text": "A is so absorbed in business that he keeps meaning to get in touch with his son, SN, but never does.",
+      "text": "A is so absorbed in business that he keeps meaning to get in touch with his son, SN-A, but never does.",
       "text_part2": "",
       "lead_ups": [
         "675",
@@ -30260,7 +30265,7 @@ const PLOTTO_DATA = {
       "subgroup": "Personal Limitations",
       "characters": [
         "A",
-        "SN"
+        "SN-A"
       ]
     },
     "1109": {
@@ -30678,7 +30683,7 @@ const PLOTTO_DATA = {
     },
     "1127": {
       "id": "1127",
-      "text": "A is a cousin of CN, and CN is to inherit the wealth of a deceased relative, A-8. If CN were out of the way, A would be the legal heir.",
+      "text": "A is a cousin of CN-A, and CN-A is to inherit the wealth of a deceased relative, A-8. If CN-A were out of the way, A would be the legal heir.",
       "text_part2": "",
       "lead_ups": [
         "1299",
@@ -30693,7 +30698,7 @@ const PLOTTO_DATA = {
       "subgroup": "Personal Limitations",
       "characters": [
         "A",
-        "CN",
+        "CN-A",
         "A-8"
       ]
     },
@@ -31482,7 +31487,7 @@ const PLOTTO_DATA = {
     },
     "1158": {
       "id": "1158",
-      "text": "B, traveling alone, invents a fictitious aunt, AUX, as a chaperone.",
+      "text": "B, traveling alone, invents a fictitious aunt, AU-B, as a chaperone.",
       "text_part2": "",
       "lead_ups": [
         "766",
@@ -31498,7 +31503,7 @@ const PLOTTO_DATA = {
       "subgroup": "Simulation",
       "characters": [
         "B",
-        "AUX"
+        "AU-B"
       ]
     },
     "1159": {
@@ -32091,7 +32096,7 @@ const PLOTTO_DATA = {
     },
     "1183": {
       "id": "1183",
-      "text": "A, wanting a fresh start, assumes the identity of his late friend, A-2. A-2's sister, SR, unaware of her brother's death, starts a correspondence with A, believing she is writing to her brother.",
+      "text": "A, wanting a fresh start, assumes the identity of his late friend, A-2. A-2's sister, SR-A2, unaware of her brother's death, starts a correspondence with A, believing she is writing to her brother.",
       "text_part2": "",
       "lead_ups": [
         "695a",
@@ -32108,7 +32113,7 @@ const PLOTTO_DATA = {
       "characters": [
         "A",
         "A-2",
-        "SR"
+        "SR-A2"
       ]
     },
     "1184": {
@@ -32343,7 +32348,7 @@ const PLOTTO_DATA = {
     },
     "1196": {
       "id": "1196",
-      "text": "A is taken by B, a dying woman, for her son, SN. Out of compassion, he lets the delusion stand to comfort her in her final moments.",
+      "text": "A is taken by B, a dying woman, for her son, SN-B. Out of compassion, he lets the delusion stand to comfort her in her final moments.",
       "text_part2": "",
       "lead_ups": [
         "636",
@@ -32360,7 +32365,7 @@ const PLOTTO_DATA = {
       "characters": [
         "A",
         "B",
-        "SN"
+        "SN-B"
       ]
     },
     "1197": {
@@ -32443,7 +32448,7 @@ const PLOTTO_DATA = {
     },
     "1201": {
       "id": "1201",
-      "text": "A's cousin, CN, has long been mysteriously missing. When their uncle, U, dies and leaves CN a large estate, A impersonates CN.",
+      "text": "A's cousin, CN-A, has long been mysteriously missing. When their uncle, U-A, dies and leaves CN-A a large estate, A impersonates CN-A.",
       "text_part2": "",
       "lead_ups": [
         "1414a",
@@ -32457,8 +32462,8 @@ const PLOTTO_DATA = {
       "subgroup": "Simulation",
       "characters": [
         "A",
-        "CN",
-        "U"
+        "CN-A",
+        "U-A"
       ]
     },
     "1202a": {
@@ -34227,7 +34232,7 @@ const PLOTTO_DATA = {
     },
     "1270": {
       "id": "1270",
-      "text": "A disapproves of his nephew, NW. When A, who is dying, sends for a lawyer, A-8, to draw up his will, NW tricks him by posing as A-8.",
+      "text": "A disapproves of his nephew, NW-A. When A, who is dying, sends for a lawyer, A-8, to draw up his will, NW-A tricks him by posing as A-8.",
       "text_part2": "",
       "lead_ups": [
         "825",
@@ -34241,7 +34246,7 @@ const PLOTTO_DATA = {
       "subgroup": "Craftiness",
       "characters": [
         "A",
-        "NW",
+        "NW-A",
         "A-8"
       ]
     },
@@ -34773,7 +34778,7 @@ const PLOTTO_DATA = {
     },
     "1289a": {
       "id": "1289a",
-      "text": "A, a wealthy man, is targeted by A-5 and A-5, who are trying to convince him to disinherit his son, SN.",
+      "text": "A, a wealthy man, is targeted by A-5 and A-5, who are trying to convince him to disinherit his son, SN-A.",
       "text_part2": "",
       "lead_ups": [
         "830",
@@ -34785,7 +34790,7 @@ const PLOTTO_DATA = {
       "characters": [
         "A",
         "A-5",
-        "SN"
+        "SN-A"
       ]
     },
     "1289b": {
@@ -34810,7 +34815,7 @@ const PLOTTO_DATA = {
     },
     "1289c": {
       "id": "1289c",
-      "text": "U, A's rich uncle, promises to leave his wealth to A once A and his wife, B, have a son. A produces a baby and says it's his son, but U discovers it's a girl, and the scheme fails.",
+      "text": "U-A, A's rich uncle, promises to leave his wealth to A once A and his wife, B, have a son. A produces a baby and says it's his son, but U-A discovers it's a girl, and the scheme fails.",
       "text_part2": "",
       "lead_ups": [
         "490b",
@@ -34825,7 +34830,7 @@ const PLOTTO_DATA = {
       "subgroup": "Craftiness",
       "characters": [
         "A",
-        "U",
+        "U-A",
         "B"
       ]
     },
@@ -38576,7 +38581,7 @@ const PLOTTO_DATA = {
     },
     "1432": {
       "id": "1432",
-      "text": "A dies and leaves his fortune to a nephew, NW, who has been mysteriously missing for years.",
+      "text": "A dies and leaves his fortune to a nephew, NW-A, who has been mysteriously missing for years.",
       "text_part2": "",
       "lead_ups": [
         "1127",
@@ -38590,7 +38595,7 @@ const PLOTTO_DATA = {
       "subgroup": "Mystery",
       "characters": [
         "A",
-        "NW"
+        "NW-A"
       ]
     },
     "1433a": {
@@ -39161,7 +39166,7 @@ const PLOTTO_DATA = {
     },
     "1450": {
       "id": "1450",
-      "text": "A is compelled to significantly change his plans when he makes the astounding discovery that he is the father of B's son, SN.",
+      "text": "A is compelled to significantly change his plans when he makes the astounding discovery that he is the father of B's son, SN-B.",
       "text_part2": "",
       "lead_ups": [
         "1220a",
@@ -39177,7 +39182,7 @@ const PLOTTO_DATA = {
       "characters": [
         "A",
         "B",
-        "SN"
+        "SN-B"
       ]
     },
     "1451a": {

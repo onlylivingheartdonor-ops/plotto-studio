@@ -821,6 +821,31 @@
             outline: 2px solid var(--accent);
             outline-offset: 2px;
         }
+        .names-line, .plot-tabbar, .ab-tip { flex-shrink: 0; }
+        .plot-tabbar .plot-tabs { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+        #tab-builder > .plot-panel { min-height: 260px; }
+        #panel-a > #aplot-card { display: flex; flex-direction: column; }
+        #panel-a > #aplot-card > * { flex-shrink: 0; }
+        .ab-tip { margin-bottom: 8px; }
+        .aplot-switch { display: flex; margin-bottom: 8px; border: 1px solid var(--accent); border-radius: 8px; overflow: hidden; }
+        .aplot-switch button { flex: 1; padding: 6px 8px; font: inherit; font-size: 14px; font-weight: 600; border: none; cursor: pointer; background: var(--bg-card); color: var(--accent); }
+        .aplot-switch button.active { background: var(--accent); color: #fff; }
+        .aplot-ways .landing-column[hidden] { display: none; }
+        .aplot-heading { font-size: 15px; border-top: 2px solid var(--border); padding-top: 10px; margin-bottom: 8px; }
+        #panel-output[hidden] { display: none; }
+        #builder-conflict-list .conflict-item { cursor: default; }
+        .add-btns { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+
+        .plot-tabbar .plot-tab { padding: 4px 8px; }
+        @media (max-height: 850px) {
+            .sidebar-nav { gap: 1px; }
+            .sidebar-nav .nav-item { padding: 3px 2px; gap: 1px; font-size: 13px; }
+            .sidebar-nav .nav-item[data-tab="landing"] { margin-bottom: 2px; padding-bottom: 4px; }
+            .sidebar-footer { padding-top: 4px; margin-top: 4px; gap: 0; }
+            .sidebar-footer .btn { padding: 2px; gap: 1px; font-size: 13px; }
+            .sidebar { padding: 6px 0; }
+        }
+
         .accordion-toggle {
             cursor: pointer;
             user-select: none;
@@ -1327,11 +1352,66 @@
                 grid-template-columns: 1fr;
             }
         }
+
+        /* ---- Contrast pass: white surfaces, visible edges, color only where it matters ---- */
+        :root {
+            --text: #0f172a; --text-muted: #3d4a5c; --border: #bcc6d4;
+            --bg: #f3f5f8; --bg-input: #eef2f7; --accent: #1d4ed8; --accent-hover: #1e40af;
+            --field: #ffffff; --field-border: #7c8a9e;
+            --tip-bg: #fff1c2; --tip-edge: #d97706; --tip-text: #3b2a00;
+            --zone-masterplot: #ffffff; --zone-chain: #ffffff; --zone-output: #ffffff; --zone-browser: #ffffff;
+        }
+        .dark {
+            --text: #f2f6fc; --text-muted: #bac6da; --border: #44567b;
+            --bg: #0d1424; --bg-input: #223049; --accent: #60a5fa; --accent-hover: #93bbfc;
+            --field: #0b1120; --field-border: #7386ab;
+            --tip-bg: #3b2d08; --tip-edge: #f59e0b; --tip-text: #ffe8a8;
+            --zone-masterplot: #182235; --zone-chain: #182235; --zone-output: #182235; --zone-browser: #182235;
+        }
+        .main { background: var(--bg-card); border-top: 6px solid var(--section-accent, var(--accent)); }
+        #tab-world, #tab-names, #tab-structure, #tab-theme, #tab-genre, #tab-builder { background-image: none; }
+        .main-header { border-bottom-width: 2px; }
+        .card { background: var(--bg-card); border: 1px solid var(--border); box-shadow: var(--shadow); }
+        select, input, textarea { background: var(--field); border: 1px solid var(--field-border); }
+        input::placeholder, textarea::placeholder { color: var(--text-muted); }
+        .btn { border: 1px solid var(--field-border); background: var(--bg-card); color: var(--text); }
+        .btn:hover { background: var(--bg-input); }
+        .btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+        .btn-primary:hover { background: var(--accent-hover); color: #fff; }
+        .dark .btn-primary, .dark .aplot-switch button.active, .dark .plot-tab.active { color: #0b1120; }
+        .sidebar-footer .btn { border: none; background: none; }
+        .sidebar-nav .nav-item, .sidebar-footer .btn { color: var(--text); }
+        .sidebar-nav .nav-item.active { background: var(--section-accent, var(--accent)); color: var(--bg-card); }
+        .sidebar-nav .nav-item[data-tab="landing"].active .icon { color: inherit; }
+        .plot-tab { color: var(--text); font-weight: 600; }
+        .plot-tab.active, .plot-tab.active:hover { background: var(--accent); color: #fff; border-bottom-color: var(--accent); }
+        .ab-tip { background: var(--tip-bg); color: var(--tip-text); border-left: 6px solid var(--tip-edge); border-radius: 6px; padding: 8px 12px; margin-bottom: 8px; }
+        .conflict-item .id { font-size: 12px; font-weight: 500; color: var(--text-muted); }
+        #doc-editor { background: var(--field); }
+        #builder-conflict-list .pick-row { display: flex; gap: 8px; align-items: flex-start; cursor: pointer; }
+        .pick-row input { width: auto; margin-top: 3px; flex-shrink: 0; accent-color: var(--accent); }
+        .pick-row.selected, .pick-row.selected:hover { background: var(--bg-input); box-shadow: inset 4px 0 0 var(--accent); }
+        .browser-bar[hidden] { display: none; }
+        .browser-bar { display: flex; flex-wrap: wrap; gap: 6px; flex-shrink: 0; margin-top: 8px; }
+        .btn:disabled, .btn:disabled:hover { opacity: .4; cursor: default; }
+        #builder-conflict-list .conflict-item .text { font-size: 1rem; line-height: 1.5; color: var(--text); }
+        #builder-conflict-list .browse-row { cursor: pointer; }
+        #builder-conflict-list .browse-row .add-btns { display: none; }
+        #builder-conflict-list .browse-row.open { background: var(--bg-input); box-shadow: inset 4px 0 0 var(--accent); }
+        #builder-conflict-list .browse-row.open .add-btns { display: flex; }
+        .picked-box { margin: 8px 6px 4px; padding: 8px 10px; background: var(--bg-input); border: 1px solid var(--border); border-radius: 6px; font-size: 1rem; line-height: 1.5; color: var(--text); }
+        .picked-box p { margin: 2px 0 0; }
+        .pick-hint { font-weight: 400; color: var(--text-muted); }
+        .added-popup { position: fixed; z-index: 1000; display: flex; gap: 10px; align-items: center; padding: 10px 14px; background: var(--text); color: var(--bg-input); border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.3); font-size: .9rem; }
+        .added-popup[hidden] { display: none; }
+        .added-popup button { background: none; border: 0; padding: 0; color: inherit; font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
+        .browser-heading { font-size: 15px; margin: 8px 10px 4px; }
     </style>
 </head>
 <body>
 
     <div id="toast" class="toast"></div>
+    <div id="added-popup" class="added-popup" role="status" hidden><span></span><button type="button"></button></div>
 
     <div id="tour" class="tour-overlay">
         <div class="tour-box">
@@ -1348,6 +1428,7 @@
         <div class="sidebar" id="sidebar">
             <nav class="sidebar-nav" id="sidebar-nav">
                 <button class="nav-item active" data-tab="landing" title="Home"><span class="icon">🏠</span>Home</button>
+                <button class="nav-item" data-tab="doitforme" title="Do it for me"><span class="icon">✨</span>Do it for me</button>
                 <button class="nav-item" data-tab="world" title="World"><span class="icon">🌍</span>World</button>
                 <button class="nav-item" data-tab="genre" title="Genre"><span class="icon">🎭</span>Genre</button>
                 <button class="nav-item" data-tab="builder" title="Plot"><span class="icon">📝</span>Plot</button>
@@ -1420,37 +1501,72 @@
                 </div>
             </div>
 
+            <!-- DO IT FOR ME -->
+            <div class="tab-content" id="tab-doitforme">
+                <div class="main-header"><h2>✨ Do it for me</h2></div>
+                <div class="card card-compact">
+                    <p class="text-sm">One click gives you a first draft to react to. It fills in these sections of your Document:</p>
+                    <ul class="text-sm" style="margin:8px 0 8px 20px;line-height:1.8;">
+                        <li><strong>Genre</strong></li>
+                        <li><strong>Plot</strong>, a linked chain that fits the genre (it also replaces your A-Plot)</li>
+                        <li><strong>World</strong></li>
+                        <li><strong>Characters</strong>, names only (locked names are kept)</li>
+                        <li><strong>Theme</strong></li>
+                        <li><strong>Structure</strong></li>
+                    </ul>
+                    <p class="text-sm text-muted">You'll be asked once before anything is replaced.</p>
+                    <div class="landing-cta-wrap">
+                        <button class="btn btn-primary" id="doitforme-run-btn">✨ Do it for me</button>
+                    </div>
+                </div>
+            </div>
+
             <!-- PLOT BUILDER -->
             <div class="tab-content" id="tab-builder">
                 <div class="main-header">
                     <h2>📝 Plot Builder</h2>
                 </div>
 
-                <!-- Names (simplified) -->
-                <div class="card card-compact">
-                    <div class="flex-between">
-                        <span class="card-title">🎲 Names</span>
-                        <button class="btn btn-sm" id="builder-refresh-names">🎲 Regenerate Names</button>
-                    </div>
-                    <p class="text-xs text-muted" style="margin-top:6px;">Names are generated automatically to keep things moving, and they'll show up wherever your plot does. Want to choose or describe them yourself? Head to the <a href="#" class="plot-subnav-link" data-tab="names">Characters</a> tab.</p>
+                <!-- Names -->
+                <div class="flex-between names-line">
+                    <span class="text-xs text-muted">Names fill in automatically. <a href="#" class="plot-subnav-link" data-tab="names">Change them</a></span>
+                    <button class="btn btn-sm" id="builder-refresh-names">🎲 Regenerate Names</button>
                 </div>
 
+                <div class="flex-between plot-tabbar">
+                    <div class="plot-tabs" id="plot-tabs">
+                        <button class="plot-tab active" data-plot="a">📝 A-Plot</button>
+                        <button class="plot-tab" data-plot="b">B-Plot</button>
+                        <button class="plot-tab" data-plot="browser">🔍 Conflict Browser</button>
+                    </div>
+                    <div class="flex">
+                        <button class="btn btn-sm" id="output-push-doc">📄 Push to Document</button>
+                        <button class="btn btn-sm" id="output-copy">📋 Copy</button>
+                        <button class="btn btn-sm" id="builder-clear-chain">✕ Clear All</button>
+                    </div>
+                </div>
+
+                <div class="plot-panel active" id="panel-a">
                 <!-- A-Plot Assembly -->
-                <div class="card zone-chain card-compact" id="aplot-card" style="flex:1;display:flex;flex-direction:column;min-height:0;overflow:auto;">
+                <div class="card zone-chain card-compact" id="aplot-card" style="flex:1;min-height:0;overflow:auto;">
                     <div class="card-title">📝 A-Plot — Your Main Plot</div>
                     <p class="text-xs text-muted mb-8">Your story's central thread — a real, connected chain of events pulled from Cook's own cross-references, not picked at random.</p>
 
-                    <div class="landing-columns" style="margin-bottom:14px;">
-                        <div class="landing-column" style="padding:16px 20px;">
-                            <h3 style="font-size:14px;">Generate one for me</h3>
+                    <p class="text-xs text-muted ab-tip"><strong>Tip:</strong> <span class="ab-tip-text">Try switching the main characters.</span></p>
+
+                    <div class="aplot-switch" id="aplot-switch">
+                        <button type="button" class="active" data-way="auto">Build a chain</button>
+                        <button type="button" data-way="manual">Pick beats myself</button>
+                    </div>
+
+                    <div class="aplot-ways" style="margin-bottom:14px;">
+                        <div class="landing-column" data-way="auto" style="padding:16px 20px;">
                             <p style="font-size:12.5px;">One connected chain, built automatically. Lock the beats you like, then regenerate the rest.</p>
                             <div class="landing-cta-wrap">
                                 <button class="btn btn-primary btn-sm" id="aplot-auto-btn">🎲 Generate A-Plot</button>
                             </div>
                         </div>
-                        <div class="landing-or-badge">OR</div>
-                        <div class="landing-column" style="padding:16px 20px;">
-                            <h3 style="font-size:14px;">Choose it myself</h3>
+                        <div class="landing-column" data-way="manual" style="padding:16px 20px;" hidden>
                             <p style="font-size:12.5px;">Pick a starting Masterplot, then shuffle and save the beats you want, one at a time.</p>
                             <div class="masterplot-selects" style="margin-top:8px;">
                                 <div><label class="text-xs">A Clause</label><select id="builder-a"></select></div>
@@ -1465,51 +1581,36 @@
                     </div>
 
                     <div id="aplot-candidate-area" style="display:none;"></div>
+                    <h3 class="aplot-heading">Your A-Plot</h3>
                     <div id="aplot-assembly">
-                        <div class="empty-state"><span class="icon">📝</span><h3>No A-Plot yet</h3><p>Choose a path above to get started.</p></div>
+                        <div class="empty-state"><span class="icon">📝</span><h3>No A-Plot yet</h3><p>Use the choice above to get started.</p></div>
                     </div>
                 </div>
+                </div>
 
-                <!-- B-Plot / Output -->
-                <div class="card zone-chain card-compact" style="flex:1;display:flex;flex-direction:column;min-height:0;overflow:hidden;">
-                    <div class="flex-between" style="flex-shrink:0;">
-                        <div class="plot-tabs" id="plot-tabs">
-                            <button class="plot-tab active" data-plot="b">B-Plot (Secondary)</button>
-                            <button class="plot-tab" data-plot="output">📝 Output</button>
-                        </div>
-                        <div class="flex">
-                            <button class="btn btn-sm" id="builder-gen-bplot">➕ Generate B-Plot</button>
-                            <button class="btn btn-sm" id="builder-clear-chain">✕ Clear All</button>
-                        </div>
+                <!-- B-Plot -->
+                <div class="plot-panel card zone-chain card-compact" id="panel-b">
+                    <div class="flex-between" style="flex-shrink:0;margin-bottom:8px;">
+                        <span class="card-title">B-Plot (Secondary)</span>
+                        <button class="btn btn-sm" id="builder-gen-bplot">➕ Generate B-Plot</button>
                     </div>
-
-                    <!-- B-Plot -->
-                    <div class="plot-panel active" id="panel-b">
-                        <div id="builder-b-chain" class="chain-view" style="max-height:200px;min-height:80px;">
+                        <div id="builder-b-chain" class="chain-view" style="flex:1;min-height:80px;">
                             <div class="empty-state"><span class="icon">📝</span><h3>No B-Plot yet</h3><p>Click "Generate B-Plot" to create a secondary plot.</p></div>
                         </div>
-                    </div>
+                </div>
 
                     <!-- Output -->
-                    <div class="plot-panel" id="panel-output">
+                    <div class="plot-panel card zone-chain card-compact" id="panel-output" hidden>
                         <div class="flex-between" style="flex-shrink:0;margin-bottom:8px;">
                             <span class="text-sm text-muted">Editable output — combine all plots</span>
-                            <div class="flex" style="gap:6px;">
-                                <button class="btn btn-sm" id="output-push-doc">📄 Push to Document</button>
-                                <button class="btn btn-sm" id="output-copy">📋 Copy</button>
-                            </div>
                         </div>
                         <textarea id="plot-output-text" class="plot-output" style="flex:1;width:100%;min-height:250px;resize:vertical;font-family:var(--font);font-size:14px;line-height:1.7;white-space:pre-wrap;background:var(--zone-output);padding:14px 16px;border:1px solid var(--border);border-radius:var(--radius);" placeholder="Your plot will appear here. You can edit it directly."></textarea>
                         <div id="wizard-container" style="display:none;flex:1;overflow:auto;background:var(--zone-output);padding:14px 16px;border:1px solid var(--border);border-radius:var(--radius);"></div>
                     </div>
-                </div>
 
                 <!-- Conflict Browser -->
-                <div class="card zone-browser card-compact">
-                    <div class="accordion-toggle" id="conflict-accordion-toggle">
-                        <span>▶</span> 🔍 Conflict Browser <span class="text-xs text-muted">(click to expand)</span>
-                    </div>
-                    <div class="accordion-body" id="conflict-accordion-body">
+                <div class="plot-panel card zone-browser card-compact" id="panel-browser">
+                    <p class="text-xs text-muted ab-tip"><strong>Tip:</strong> <span class="ab-tip-text">Try switching the main characters.</span></p>
                         <div class="flex" style="margin-top:4px;gap:4px;">
                             <input type="text" id="builder-search" placeholder="Search conflicts..." style="flex:1;min-width:80px;padding:4px 8px;font-size:14px;" />
                             <select id="builder-group-filter" style="width:auto;padding:4px 8px;font-size:14px;">
@@ -1520,10 +1621,15 @@
                             </select>
                             <button class="btn btn-sm" id="builder-browse-btn">Browse</button>
                         </div>
-                        <div id="builder-conflict-list" class="conflict-list" style="max-height:200px;margin-top:4px;">
+                        <div id="builder-conflict-list" class="conflict-list" style="flex:1;min-height:0;max-height:none;margin-top:4px;">
                             <div class="empty-state"><span class="icon">📖</span><h3>No conflicts</h3><p>Click Browse to see conflicts.</p></div>
                         </div>
-                    </div>
+                        <div class="browser-bar" id="browser-bar" hidden>
+                            <button type="button" class="btn btn-sm" data-add="a" disabled>Add to A</button>
+                            <button type="button" class="btn btn-sm" data-add="b" disabled>Add to B</button>
+                            <button type="button" class="btn btn-sm" data-dir="before" data-label="⬆ What came before" disabled>⬆ What came before</button>
+                            <button type="button" class="btn btn-sm" data-dir="next" data-label="⬇ What could happen next" disabled>⬇ What could happen next</button>
+                        </div>
                 </div>
 
                 <!-- More tools (relocated to the bottom, pending a permanent home) -->
@@ -2085,6 +2191,11 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             'GCH-A': 'Oliver',
             'GCH-B': 'Amelia',
             'CH': 'Child',
+            'SR-A2': 'Clara',
+            'CH-1': 'Max',
+            'CH-2': 'Lily',
+            'X-1': 'The First Object',
+            'X-2': 'The Second Object',
             'AX': 'The Stranger',
             'BX': 'The Lady',
             'X': 'The Object'
@@ -2312,7 +2423,8 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             const symbols = Object.keys(state.characters).sort((a, b) => b.length - a.length);
             for (const sym of symbols) {
                 const name = state.characters[sym] || sym;
-                const regex = new RegExp('\\b' + sym.replace('-', '\\-') + '\\b', 'g');
+                const notArticle = sym === 'A' ? '(?! (?:wealthy|mysterious) )' : '';
+                const regex = new RegExp('\\b' + sym.replace('-', '\\-') + '\\b' + notArticle, 'g');
                 result = result.replace(regex, name);
             }
             return result;
@@ -2331,40 +2443,57 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         // PLOT CHAINS
         // ============================================================
 
-        function addToAChain(id) {
+        function addToAChain(id, quiet) {
             if (!CONFLICT_MAP[id]) {
                 showToast('Conflict not found: ' + id);
                 return;
             }
             if (state.aChain.includes(id)) {
-                showToast('Already in A-Plot: ' + id);
-                return;
+                if (!quiet) showToast('Already in A-Plot: ' + id);
+                return 'already';
             }
             state.aChain.push(id);
+            if (!state.aPlotMode) {
+                state.aPlotMode = 'manual';
+                state.aChainSaved = [...state.aChain];
+            } else if (state.aPlotMode === 'manual') {
+                state.aChainSaved.push(id);
+            }
             saveState();
             renderAChain();
             updateOutput();
-            showToast('Added to A-Plot: ' + id);
+            if (!quiet) showToast('Added to A-Plot: ' + id);
+            return 'added';
         }
 
-        function addToBChain(id) {
+        function addToBChain(id, quiet) {
             if (!CONFLICT_MAP[id]) {
                 showToast('Conflict not found: ' + id);
                 return;
             }
             if (state.bChain.includes(id)) {
-                showToast('Already in B-Plot: ' + id);
-                return;
+                if (!quiet) showToast('Already in B-Plot: ' + id);
+                return 'already';
             }
             state.bChain.push(id);
             saveState();
             renderBChain();
             updateOutput();
-            showToast('Added to B-Plot: ' + id);
+            if (!quiet) showToast('Added to B-Plot: ' + id);
+            return 'added';
         }
 
         function removeFromAChain(id) {
             state.aChain = state.aChain.filter(c => c !== id);
+            saveState();
+            renderAChain();
+            updateOutput();
+        }
+
+        // Remove one entry from a built chain; other locks stay put
+        function removeBuiltBeat(index) {
+            if (index < state.aChainLockedCount) state.aChainLockedCount--;
+            state.aChain.splice(index, 1);
             saveState();
             renderAChain();
             updateOutput();
@@ -2400,8 +2529,12 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                 candidateArea.innerHTML = '';
             }
 
+            // Locks on hand-picked beats, by entry; drop any that no longer apply
+            state.aManualLocks = state.aPlotMode === 'manual'
+                ? (state.aManualLocks || []).filter(id => state.aChain.includes(id)) : [];
+
             if (state.aChain.length === 0) {
-                assembly.innerHTML = `<div class="empty-state"><span class="icon">📝</span><h3>No A-Plot yet</h3><p>Choose a path above to get started.</p></div>`;
+                assembly.innerHTML = `<div class="empty-state"><span class="icon">📝</span><h3>No A-Plot yet</h3><p>Use the choice above to get started.</p></div>`;
                 return;
             }
 
@@ -2422,6 +2555,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                             <span class="num">${i + 1}.</span>
                             <span class="text">${text}</span>
                             ${lockHtml}
+                            <span class="del" title="Remove this entry" style="${isLocked ? 'visibility:hidden' : ''}" onclick="removeBuiltBeat(${i})">✕</span>
                         </div>
                     `;
                 }).join('');
@@ -2429,12 +2563,14 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                 assembly.innerHTML = state.aChain.map((id, i) => {
                     const c = CONFLICT_MAP[id];
                     const text = c ? escapeHtmlAttr(replaceSymbols(c.text)) : `[Missing: ${id}]`;
+                    const isLocked = state.aManualLocks.includes(id);
                     return `
-                        <div class="aplot-beat" draggable="true" data-index="${i}" ondragstart="aplotDragStart(event)" ondragover="aplotDragOver(event)" ondrop="aplotDrop(event)" ondragend="aplotDragEnd(event)">
+                        <div class="aplot-beat ${isLocked ? 'locked' : ''}" draggable="true" data-index="${i}" ondragstart="aplotDragStart(event)" ondragover="aplotDragOver(event)" ondrop="aplotDrop(event)" ondragend="aplotDragEnd(event)">
                             <span class="drag-handle" title="Drag to reorder">⠿</span>
                             <span class="num">${i + 1}.</span>
                             <span class="text">${text}</span>
-                            <span class="del" onclick="removeSavedBeat(${i})">✕</span>
+                            <span class="aplot-lock-toggle" title="${isLocked ? 'Unlock' : 'Lock'}" onclick="toggleSavedLock(${i})">${isLocked ? '🔒' : '🔓'}</span>
+                            <span class="del" title="Remove this entry" style="${isLocked ? 'visibility:hidden' : ''}" onclick="removeSavedBeat(${i})">✕</span>
                         </div>
                     `;
                 }).join('');
@@ -2557,6 +2693,14 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
 
         function skipCandidateBeat() {
             state.aChainCandidate = null;
+            saveState();
+            renderAChain();
+        }
+
+        function toggleSavedLock(index) {
+            const id = state.aChain[index];
+            state.aManualLocks = state.aManualLocks.includes(id)
+                ? state.aManualLocks.filter(x => x !== id) : [...state.aManualLocks, id];
             saveState();
             renderAChain();
         }
@@ -2843,8 +2987,10 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             return true;
         }
 
+        let skipDocConfirm = false;
+
         function pushToDocumentSection(sectionName, htmlContent) {
-            if (!confirm(`This will replace the current "${sectionName}" section with what's shown here now. Anything currently in that section will be overwritten. Continue?`)) {
+            if (!skipDocConfirm && !confirm(`This will replace the current "${sectionName}" section with what's shown here now. Anything currently in that section will be overwritten. Continue?`)) {
                 return;
             }
             const ok = replaceDocSection(sectionName, htmlContent);
@@ -3135,6 +3281,16 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         // ------------------------------------------------------------
 
         function doItForMe() {
+            if (!confirm('This will replace your A-Plot and the World, Genre, Plot, Characters, Theme and Structure sections of your Document. Continue?')) return;
+            skipDocConfirm = true;
+            try {
+                runFirstPass();
+            } finally {
+                skipDocConfirm = false;
+            }
+        }
+
+        function runFirstPass() {
             // Genre + a coherently-matched B-clause for Plot, reusing the
             // same mapping the Wizard already uses so the two never clash.
             const genreIds = ['love', 'mystery', 'revenge', 'adventure', 'married', 'tragedy'];
@@ -3144,6 +3300,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             const genreId = genreIds[Math.floor(Math.random() * genreIds.length)];
             const bId = genreBClauseMap[genreId];
 
+            refreshNames();
             selectGenreType(genreId);
             pushGenreToDocument();
 
@@ -3165,6 +3322,10 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                 const startId = starting[Math.floor(Math.random() * starting.length)];
                 const targetLength = 3 + Math.floor(Math.random() * 3);
                 state.aChain = walkConflictChain(startId, targetLength, []);
+                state.aPlotMode = 'auto';
+                state.aChainLockedCount = 0;
+                state.aChainSaved = [];
+                state.aChainCandidate = null;
                 saveState();
                 renderAChain();
                 updateOutput();
@@ -3179,7 +3340,6 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
 
             // Characters — names only, never descriptions (those stay the
             // writer's own words, always).
-            refreshNames();
             pushCharactersToDocument();
 
             // Structure rides on whatever's already in Plot — no separate
@@ -3686,38 +3846,25 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         // OUTPUT
         // ============================================================
 
+        // The A/B tip uses whatever names are in play
+        function updateTips() {
+            const a = state.characters['A'], b = state.characters['B'];
+            const tip = a && b && a !== 'A' && b !== 'B'
+                ? `Main characters can be switched. Try switching ${a} and ${b} for more plot variation.`
+                : 'Try switching the main characters.';
+            document.querySelectorAll('.ab-tip-text').forEach(el => { el.textContent = tip; });
+        }
+
         function updateOutput() {
             const output = document.getElementById('plot-output-text');
-            let text = 'A-PLOT:\n';
-            if (state.aChain.length === 0) {
-                text += '  (No A-Plot generated yet.)\n';
-            } else {
-                let index = 1;
-                for (const id of state.aChain) {
-                    const c = CONFLICT_MAP[id];
-                    if (c) {
-                        const t = replaceSymbols(c.text);
-                        text += `  ${index}. ${t}\n`;
-                        index++;
-                    }
-                }
-            }
-
-            text += '\nB-PLOT:\n';
-            if (state.bChain.length === 0) {
-                text += '  (No B-Plot generated yet. Click "Generate B-Plot" to add one.)\n';
-            } else {
-                let index = 1;
-                for (const id of state.bChain) {
-                    const c = CONFLICT_MAP[id];
-                    if (c) {
-                        const t = replaceSymbols(c.text);
-                        text += `  ${index}. ${t}\n`;
-                        index++;
-                    }
-                }
-            }
+            const list = (title, chain) => {
+                const lines = chain.map(id => CONFLICT_MAP[id]).filter(Boolean)
+                    .map((c, i) => `  ${i + 1}. ${replaceSymbols(c.text)}\n`);
+                return lines.length ? `${title}:\n${lines.join('')}` : '';
+            };
+            const text = [list('A-PLOT', state.aChain), list('B-PLOT', state.bChain)].filter(Boolean).join('\n');
             output.value = text;
+            updateTips();
         }
 
         // ============================================================
@@ -3818,10 +3965,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         }
 
         function showWizardStep(step) {
-            document.querySelectorAll('.plot-tab').forEach(t => t.classList.remove('active'));
-            document.querySelector('.plot-tab[data-plot="output"]').classList.add('active');
-            document.querySelectorAll('.plot-panel').forEach(p => p.classList.remove('active'));
-            document.getElementById('panel-output').classList.add('active');
+            showPlotTab('output');
 
             const outputArea = document.getElementById('plot-output-text');
             const wizardContainer = document.getElementById('wizard-container');
@@ -4044,10 +4188,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             showToast('✨ Inspiration generated! Check the Plot Builder.');
             switchTab('builder');
 
-            document.querySelectorAll('.plot-tab').forEach(t => t.classList.remove('active'));
-            document.querySelector('.plot-tab[data-plot="output"]').classList.add('active');
-            document.querySelectorAll('.plot-panel').forEach(p => p.classList.remove('active'));
-            document.getElementById('panel-output').classList.add('active');
+            showPlotTab('output');
 
             const output = document.getElementById('plot-output-text');
             let text = '✨ INSPIRE ME — Your Random Plot\n';
@@ -4081,51 +4222,195 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         // CONFLICT BROWSER
         // ============================================================
 
-        function browseConflicts() {
+        let browserHistory = [];   // earlier views, to go Back to
+        let browserView = null;    // null = the search list, otherwise { id, dir }
+        let browserSelected = null;
+        let browserScroll = 0;
+
+        // The search list: each entry has its own buttons
+        function moreButton(c, dir, label) {
+            const n = followableIds(dir === 'before' ? c.lead_ups : c.carry_ons).length;
+            return n ? `<button type="button" class="btn btn-sm" data-go="${c.id}" data-dir="${dir}">${label} (${n})</button>` : '';
+        }
+
+        function browserListItemHtml(c) {
+            return `
+                <div class="conflict-item browse-row${c.id === browserSelected ? ' open' : ''}" data-id="${c.id}" tabindex="0">
+                    <span class="id">${c.id}</span>
+                    <span class="text">${replaceSymbols(c.text)}</span>
+                    <div class="add-btns">
+                        ${moreButton(c, 'before', '⬆ What came before')}
+                        ${moreButton(c, 'next', '⬇ What could happen next')}
+                    </div>
+                    <div class="add-btns">
+                        <button type="button" class="btn btn-sm" data-add="a">Add to A</button>
+                        <button type="button" class="btn btn-sm" data-add="b">Add to B</button>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Before / next views: pick one, then use the bar underneath
+        function browserItemHtml(c) {
+            const on = c.id === browserSelected;
+            return `
+                <label class="conflict-item pick-row${on ? ' selected' : ''}">
+                    <input type="radio" name="browser-pick" value="${c.id}"${on ? ' checked' : ''} />
+                    <span><span class="id">${c.id}</span><span class="text">${replaceSymbols(c.text)}</span></span>
+                </label>
+            `;
+        }
+
+        function updateBrowserBar() {
+            const c = browserSelected && CONFLICT_MAP[browserSelected];
+            document.querySelectorAll('#browser-bar [data-add]').forEach(btn => { btn.disabled = !c; });
+            document.querySelectorAll('#browser-bar [data-dir]').forEach(btn => {
+                const n = c ? followableIds(btn.dataset.dir === 'before' ? c.lead_ups : c.carry_ons).length : 0;
+                btn.disabled = !n;
+                btn.textContent = btn.dataset.label + (c ? ` (${n})` : '');
+            });
+        }
+
+        function browserResults() {
             const search = document.getElementById('builder-search').value.toLowerCase();
             const group = document.getElementById('builder-group-filter').value;
-            const container = document.getElementById('builder-conflict-list');
 
             let results = Object.values(CONFLICT_MAP);
             if (group) results = results.filter(c => c.group === group);
-            if (search) results = results.filter(c => {
-                const text = c.text.toLowerCase();
-                const id = c.id.toLowerCase();
-                return text.includes(search) || id.includes(search);
-            });
+            if (search) {
+                results = results.filter(c => c.text.toLowerCase().includes(search) || c.id.toLowerCase().includes(search));
+                // an exact number goes to the top
+                results.sort((x, y) => (y.id.toLowerCase() === search) - (x.id.toLowerCase() === search));
+            }
+            return results;
+        }
 
-            if (results.length === 0) {
-                container.innerHTML = `<div class="empty-state"><span class="icon">📖</span><h3>No conflicts found</h3></div>`;
+        function renderBrowser() {
+            hideAddedPopup();
+            const container = document.getElementById('builder-conflict-list');
+            if (browserView !== null) {
+                const from = CONFLICT_MAP[browserView.id];
+                const before = browserView.dir === 'before';
+                const entries = followableIds(before ? from.lead_ups : from.carry_ons).map(id => CONFLICT_MAP[id]);
+                container.innerHTML = '<button type="button" class="btn btn-sm" data-back="1">← Back</button>' +
+                    `<div class="picked-box"><strong>You picked</strong><p>${replaceSymbols(from.text)}</p></div>` +
+                    `<h3 class="browser-heading">${before ? 'What came before' : 'What could happen next'} <span class="pick-hint">(select one)</span></h3>` +
+                    entries.map(browserItemHtml).join('');
+            } else {
+                const results = browserResults();
+                container.innerHTML = results.length
+                    ? results.map(browserListItemHtml).join('')
+                    : `<div class="empty-state"><span class="icon">📖</span><h3>No conflicts found</h3></div>`;
+            }
+            document.getElementById('browser-bar').hidden = browserView === null;
+            updateBrowserBar();
+        }
+
+        // Browse button / Enter: start again from the list
+        function browseConflicts() {
+            browserHistory = [];
+            browserView = null;
+            browserSelected = null;
+            renderBrowser();
+            document.getElementById('builder-conflict-list').scrollTop = 0;
+        }
+
+        function browserPick(e) {
+            if (e.target.name !== 'browser-pick') return;
+            browserSelected = e.target.value;
+            document.querySelectorAll('#builder-conflict-list .pick-row').forEach(row => {
+                row.classList.toggle('selected', row.contains(e.target));
+            });
+            updateBrowserBar();
+        }
+
+        function browserFollow(id, dir) {
+            const list = document.getElementById('builder-conflict-list');
+            browserHistory.push({ view: browserView, selected: browserSelected, scroll: list.scrollTop });
+            browserView = { id, dir };
+            browserSelected = null;
+            renderBrowser();
+            list.scrollTop = 0;
+        }
+
+        function browserClick(e) {
+            const btn = e.target.closest('button');
+            if (!btn) {
+                const row = e.target.closest('.browse-row');
+                if (row) toggleBrowserRow(row);
                 return;
             }
-
-            let html = '';
-            for (const c of results) {
-                const text = replaceSymbols(c.text);
-                const leadUps = c.lead_ups ? c.lead_ups.join(', ') : '—';
-                const carryOns = c.carry_ons ? c.carry_ons.join(', ') : '—';
-                html += `
-                    <div class="conflict-item" data-id="${c.id}">
-                        <div>
-                            <span class="id">${c.id}</span>
-                            <span class="text">${text}</span>
-                        </div>
-                        <div class="refs">⬆ ${leadUps} &nbsp;|&nbsp; ⬇ ${carryOns} &nbsp;|&nbsp; <span class="tag">${displayGroup(c.group)}</span></div>
-                    </div>
-                `;
+            if (btn.dataset.go) {
+                browserFollow(btn.dataset.go, btn.dataset.dir);
+            } else if (btn.dataset.add) {
+                const id = btn.closest('.conflict-item').dataset.id;
+                addFromBrowser(btn, id);
+            } else if (btn.dataset.back) {
+                const last = browserHistory.pop();
+                if (!last) return;
+                browserView = last.view;
+                browserSelected = last.selected;
+                renderBrowser();
+                document.getElementById('builder-conflict-list').scrollTop = last.scroll;
             }
-            container.innerHTML = html;
+        }
 
-            container.querySelectorAll('.conflict-item').forEach(el => {
-                el.addEventListener('click', function() {
-                    const activePlot = document.querySelector('.plot-tab.active');
-                    if (activePlot && activePlot.dataset.plot === 'b') {
-                        addToBChain(this.dataset.id);
-                    } else {
-                        addToAChain(this.dataset.id);
-                    }
-                });
-            });
+        // Search list: an entry shows its buttons only when clicked
+        function toggleBrowserRow(row) {
+            const open = !row.classList.contains('open');
+            document.querySelectorAll('#builder-conflict-list .browse-row.open').forEach(r => r.classList.remove('open'));
+            row.classList.toggle('open', open);
+            browserSelected = open ? row.dataset.id : null;
+        }
+
+        // Popup beside the button, so it is clear the entry was added
+        function addFromBrowser(btn, id) {
+            const plot = btn.dataset.add;
+            const result = (plot === 'b' ? addToBChain : addToAChain)(id, true);
+            if (!result) return;
+            const name = plot === 'b' ? 'B-Plot' : 'A-Plot';
+            const pop = document.getElementById('added-popup');
+            pop.querySelector('span').textContent = result === 'already'
+                ? `Already in ${name}. See it on the ${name} tab.`
+                : `✓ Added to ${name}. See it on the ${name} tab.`;
+            const go = pop.querySelector('button');
+            go.textContent = `Go to ${name}`;
+            go.onclick = () => { hideAddedPopup(); showPlotTab(plot); };
+            pop.hidden = false;
+            const r = btn.getBoundingClientRect();
+            const top = r.top - pop.offsetHeight - 8;
+            pop.style.top = (top > 8 ? top : r.bottom + 8) + 'px';
+            pop.style.left = Math.max(8, Math.min(r.left, window.innerWidth - pop.offsetWidth - 8)) + 'px';
+            clearTimeout(pop._timer);
+            pop._timer = setTimeout(hideAddedPopup, 6000);
+        }
+
+        function hideAddedPopup() {
+            document.getElementById('added-popup').hidden = true;
+        }
+
+        function browserAction(e) {
+            const btn = e.target.closest('button');
+            if (!btn || !browserSelected) return;
+            if (btn.dataset.add) addFromBrowser(btn, browserSelected);
+            else browserFollow(browserSelected, btn.dataset.dir);
+        }
+
+        // ------------------------------------------------------------
+        // Plot page tabs
+        // ------------------------------------------------------------
+        function showAPlotWay(way) {
+            document.querySelectorAll('#aplot-switch button').forEach(b => b.classList.toggle('active', b.dataset.way === way));
+            document.querySelectorAll('.aplot-ways .landing-column').forEach(c => { c.hidden = c.dataset.way !== way; });
+        }
+
+        let lastPlot = 'a';   // where the Library and Brainstorm add to
+
+        function showPlotTab(name) {
+            hideAddedPopup();
+            if (name === 'a' || name === 'b') lastPlot = name;
+            document.querySelectorAll('.plot-tab').forEach(t => t.classList.toggle('active', t.dataset.plot === name));
+            document.querySelectorAll('.plot-panel').forEach(p => p.classList.toggle('active', p.id === 'panel-' + name));
         }
 
         // ============================================================
@@ -4407,8 +4692,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
 
             container.querySelectorAll('.conflict-item').forEach(el => {
                 el.addEventListener('click', function() {
-                    const activePlot = document.querySelector('.plot-tab.active');
-                    if (activePlot && activePlot.dataset.plot === 'b') {
+                    if (lastPlot === 'b') {
                         addToBChain(this.dataset.id);
                     } else {
                         addToAChain(this.dataset.id);
@@ -4442,8 +4726,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             const display = document.getElementById('brainstorm-random-display');
             const id = display.dataset.id;
             if (id) {
-                const activePlot = document.querySelector('.plot-tab.active');
-                if (activePlot && activePlot.dataset.plot === 'b') {
+                if (lastPlot === 'b') {
                     addToBChain(id);
                 } else {
                     addToAChain(id);
@@ -4680,8 +4963,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
 
             container.querySelectorAll('.conflict-item').forEach(el => {
                 el.addEventListener('click', function() {
-                    const activePlot = document.querySelector('.plot-tab.active');
-                    if (activePlot && activePlot.dataset.plot === 'b') {
+                    if (lastPlot === 'b') {
                         addToBChain(this.dataset.id);
                     } else {
                         addToAChain(this.dataset.id);
@@ -4777,6 +5059,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         // have a matching Document section get their own identity color.
         const SECTION_COLORS = {
             landing: ['--landing-bg', '--landing-accent'],
+            doitforme: ['--landing-bg', '--landing-accent'],
             world: ['--world-bg', '--world-accent'],
             genre: ['--genre-bg', '--genre-accent'],
             builder: ['--plot-bg', '--plot-accent'],
@@ -4868,11 +5151,23 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             document.getElementById('builder-export').addEventListener('click', exportPlot);
             document.getElementById('builder-save-plot').addEventListener('click', saveCurrentPlot);
             document.getElementById('builder-browse-btn').addEventListener('click', browseConflicts);
+            document.getElementById('builder-conflict-list').addEventListener('click', browserClick);
+            document.getElementById('builder-conflict-list').addEventListener('change', browserPick);
+            document.getElementById('builder-conflict-list').addEventListener('keydown', e => {
+                if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('browse-row')) {
+                    e.preventDefault();
+                    toggleBrowserRow(e.target);
+                }
+            });
+            document.getElementById('browser-bar').addEventListener('click', browserAction);
+            document.querySelectorAll('#aplot-switch button').forEach(b => b.addEventListener('click', () => showAPlotWay(b.dataset.way)));
+            showAPlotWay(state.aPlotMode === 'manual' ? 'manual' : 'auto');
             document.getElementById('output-push-doc').addEventListener('click', pushPlotToDocument);
             document.getElementById('world-push-doc').addEventListener('click', pushWorldToDocument);
             document.getElementById('genre-push-doc').addEventListener('click', pushGenreToDocument);
             document.getElementById('landing-start-btn').addEventListener('click', function() { switchTab('world'); });
             document.getElementById('landing-doitforme-btn').addEventListener('click', doItForMe);
+            document.getElementById('doitforme-run-btn').addEventListener('click', doItForMe);
             document.querySelectorAll('.plot-subnav-link').forEach(el => {
                 el.addEventListener('click', function(e) {
                     e.preventDefault();
@@ -4921,29 +5216,18 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
 
             // Plot tabs
             document.querySelectorAll('.plot-tab').forEach(tab => {
-                tab.addEventListener('click', function() {
-                    document.querySelectorAll('.plot-tab').forEach(t => t.classList.remove('active'));
-                    this.classList.add('active');
-                    document.querySelectorAll('.plot-panel').forEach(p => p.classList.remove('active'));
-                    document.getElementById('panel-' + this.dataset.plot).classList.add('active');
-                });
-            });
-
-
-            // Accordion toggle
-            document.getElementById('conflict-accordion-toggle').addEventListener('click', function() {
-                const body = document.getElementById('conflict-accordion-body');
-                body.classList.toggle('open');
-                this.innerHTML = body.classList.contains('open') ?
-                    '▼ 🔍 Conflict Browser' :
-                    '▶ 🔍 Conflict Browser <span class="text-xs text-muted">(click to expand)</span>';
+                tab.addEventListener('click', function() { showPlotTab(this.dataset.plot); });
             });
 
             // Output copy
             document.getElementById('output-copy').addEventListener('click', function() {
-                const textarea = document.getElementById('plot-output-text');
+                // the text box is hidden, so copy from a temporary one
+                const textarea = document.createElement('textarea');
+                textarea.value = document.getElementById('plot-output-text').value;
+                document.body.appendChild(textarea);
                 textarea.select();
                 document.execCommand('copy');
+                textarea.remove();
                 showToast('Copied to clipboard!');
             });
 
