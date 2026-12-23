@@ -37081,7 +37081,7 @@ const PLOTTO_DATA = {
     },
     "1370c": {
       "id": "1370c",
-      "text": "A, discovering a 'pocket' of gold in the desert, dies before he can take out the gold. A, near death, draws a cryptic map on the page of a note book, locating the spot where a store of gold may be found",
+      "text": "A finds gold in a remote place (such as a desert) but is dying before he can take it out, so he draws a cryptic map showing where it is.",
       "text_part2": "",
       "lead_ups": [
         "1298",
@@ -37101,7 +37101,7 @@ const PLOTTO_DATA = {
     },
     "1371": {
       "id": "1371",
-      "text": "A is positive, in his own mind, that his friend, A-2, has been murdered by A-5. A suspects A-5, seemingly an honest man, of a crime, and tries to prove him guilty",
+      "text": "A is sure that A-5, a seemingly honest man, murdered his friend, A-2, and sets out to prove it.",
       "text_part2": "",
       "lead_ups": [
         "1290a",
@@ -37182,7 +37182,7 @@ const PLOTTO_DATA = {
     },
     "1374": {
       "id": "1374",
-      "text": "A has a character weakness that prevents him from achieving success in his ventures. A has a dream, or an unusual experience, psychic or otherwise, which enables him to conquer a serious character weakness and become successful in his undertakings",
+      "text": "A has a weakness of character that keeps him from succeeding, until a dream or strange experience helps him overcome it.",
       "text_part2": "",
       "lead_ups": [
         "475",
@@ -37202,7 +37202,7 @@ const PLOTTO_DATA = {
     },
     "1375": {
       "id": "1375",
-      "text": "A, in a desperate mental conflict with a superstitious obsession, succeeds in scoring a victory for sense and reason—all by his own unaided powers",
+      "text": "A fights a desperate inner battle with a superstitious obsession and, with no help from anyone, lets reason win.",
       "text_part2": "",
       "lead_ups": [
         "53",
@@ -37224,7 +37224,7 @@ const PLOTTO_DATA = {
     },
     "1376": {
       "id": "1376",
-      "text": "A, seeking evidence against a gang of crooks, poses as a burglar to blend in more convincingly. As a detective operating undercover, he's mistakenly suspected of being a real crook by those who don't know his true purpose",
+      "text": "A, a detective, poses as a burglar to get evidence against a criminal gang, and people who don't know what he's doing take him for a real one.",
       "text_part2": "",
       "lead_ups": [
         "485",
@@ -37249,7 +37249,7 @@ const PLOTTO_DATA = {
     },
     "1377a": {
       "id": "1377a",
-      "text": "A's friend, A-2, loses by theft a mysterious object, X, supposed to bring good fortune to its possessor, and A seeks to recover X for A-2. A finds the thief, A-5, by looking for a man who suddenly becomes prosperous. A-5, stealing X, is inspired by superstition to put forth efforts which make him prosperous",
+      "text": "A sets out to recover a lucky object, X, stolen from his friend, A-2, and finds the thief, A-5, by looking for a man who has suddenly prospered, spurred on by his belief in X.",
       "text_part2": "",
       "lead_ups": [
         "1141",
@@ -37297,7 +37297,7 @@ const PLOTTO_DATA = {
     },
     "1378": {
       "id": "1378",
-      "text": "A has long been mysteriously missing. A's father, F-A, has a conviction born of simple faith that A, long mysteriously missing, will some day come back to him",
+      "text": "A has long been mysteriously missing, but his father, F-A, has a simple faith that he will come back some day.",
       "text_part2": "",
       "lead_ups": [
         "681b",
@@ -37317,7 +37317,7 @@ const PLOTTO_DATA = {
     },
     "1379": {
       "id": "1379",
-      "text": "A is a man of adventurous nature who seeks to accomplish a dangerous venture. A, hearing of a mysterious and dangerous object, X, in a canyon of the lonely mountains, decides to investigate",
+      "text": "A, an adventurous man, hears of a mysterious and dangerous object, X, in a remote place (such as a mountain canyon) and goes to investigate.",
       "text_part2": "",
       "lead_ups": [
         "259-3",
@@ -37360,7 +37360,7 @@ const PLOTTO_DATA = {
     },
     "1381": {
       "id": "1381",
-      "text": "A is puzzled to account for certain objects, X1, X2, X3, which come mysteriously into his possession. A, unable to explain events of a seemingly supernatural nature, has a feeling that a ghostly visitor is at work",
+      "text": "Objects (X1, X2, X3) keep turning up mysteriously in A's possession, and unable to explain it, he begins to suspect a ghost.",
       "text_part2": "",
       "lead_ups": [
         "562",
@@ -37385,7 +37385,7 @@ const PLOTTO_DATA = {
     },
     "1382a": {
       "id": "1382a",
-      "text": "A comes innocently into possession of an object of mystery, X, highly prized by the person, or the people, who lost it or had it stolen. A suffers weird adventures and undergoes strange dangers when unknown persons seek by stealth to take from A a mysterious object, X, which has come innocently into his possession",
+      "text": "A innocently comes to possess a mysterious object, X, that its owners badly want back, and faces strange dangers as unknown people secretly try to take it from him.",
       "text_part2": "",
       "lead_ups": [
         "789",
@@ -37408,7 +37408,7 @@ const PLOTTO_DATA = {
     },
     "1382b": {
       "id": "1382b",
-      "text": "A buys a little trick box, X, in an old curiosity shop and is unable to open it. A has a little trick box, X, which he is not able to open. One night it opens of its own accord, and A finds a jewel in the box",
+      "text": "A buys a little trick box, X, in a curio shop and can't open it, until one night it opens by itself and he finds a jewel inside.",
       "text_part2": "",
       "lead_ups": [
         "1384",
@@ -37429,7 +37429,7 @@ const PLOTTO_DATA = {
     },
     "1383": {
       "id": "1383",
-      "text": "A, proceeding about his business and caught in a crowd, is confronted suddenly by a strange woman, BX, who thrusts a mysterious object, X, into his hand and, without a word, disappears",
+      "text": "A is caught in a crowd when a strange woman, BX, pushes a mysterious object, X, into his hand and disappears without a word.",
       "text_part2": "",
       "lead_ups": [
         "1389b",
@@ -37473,7 +37473,7 @@ const PLOTTO_DATA = {
     },
     "1385": {
       "id": "1385",
-      "text": "A's friend, A-2, has just died suddenly, and the fact is not known to any one but A. A is believed to be his dead friend, A-2, and he leaves those who suppose him to be A-2 with the statement that he 'goes to keep a tryst with death'",
+      "text": "A's friend, A-2, has just died, and only A knows it. Taken for A-2, A leaves those who believe it, saying that he has an appointment with death.",
       "text_part2": "",
       "lead_ups": [
         "603b",
@@ -37517,7 +37517,7 @@ const PLOTTO_DATA = {
     },
     "1386b": {
       "id": "1386b",
-      "text": "A, a young artist in needy circumstances, has a picture rejected by a customer, B. A, a needy young artist with an ordered picture left on his hands, discovers in the picture a map locating buried treasure",
+      "text": "A, a struggling young artist, is left with a painting that B, his customer, commissioned but then rejects, and discovers in it a map to buried treasure.",
       "text_part2": "",
       "lead_ups": [
         "903",
@@ -37537,7 +37537,7 @@ const PLOTTO_DATA = {
     },
     "1387": {
       "id": "1387",
-      "text": "A, carrying out an occult venture, falls into a strange sort of trance during which he accomplishes remarkable things of which he has no remembrance when he awakes",
+      "text": "During an occult experiment, A falls into a strange trance and does remarkable things that he can't remember when he wakes.",
       "text_part2": "",
       "lead_ups": [
         "233",
@@ -37557,7 +37557,7 @@ const PLOTTO_DATA = {
     },
     "1388": {
       "id": "1388",
-      "text": "A, a young man in dire need of money, has a mysterious caller, A-4. A is offered a large sum of money by A-4 if he will take part in a secret venture, the nature of which A-4 will not disclose",
+      "text": "A, badly in need of money, is offered a large sum by a mysterious visitor, A-4, to take part in a secret venture that A-4 won't explain.",
       "text_part2": "",
       "lead_ups": [
         "111",
@@ -37578,7 +37578,7 @@ const PLOTTO_DATA = {
     },
     "1389a": {
       "id": "1389a",
-      "text": "A has recurring spells by day or night when he becomes a somnambulist, doing things of which he has no remembrance in his waking moments",
+      "text": "A has spells of sleepwalking, by day or night, in which he does things he can't remember afterward.",
       "text_part2": "",
       "lead_ups": [
         "179a",
@@ -37601,7 +37601,7 @@ const PLOTTO_DATA = {
     },
     "1389b": {
       "id": "1389b",
-      "text": "A is a dreamy, mysterious person who makes a study of occult phenomena. He encounters a trying experience",
+      "text": "A, a dreamy, mysterious man who studies the occult, goes through a trying experience.",
       "text_part2": "",
       "lead_ups": [
         "586",
@@ -37621,7 +37621,7 @@ const PLOTTO_DATA = {
     },
     "1390": {
       "id": "1390",
-      "text": "A receives a blow on the head which causes him to lose his original personality and return to a fictitious personality which he had previously assumed",
+      "text": "A blow on the head makes A forget who he really is and go back to being someone he once pretended to be.",
       "text_part2": "",
       "lead_ups": [
         "548a",
@@ -37683,7 +37683,7 @@ const PLOTTO_DATA = {
     },
     "1393": {
       "id": "1393",
-      "text": "A receives a call from a mysterious stranger, AX, who is peculiarly dressed and seems to have hypnotic powers. A tries to solve the mystery of a stranger, AX",
+      "text": "A is visited by a strangely dressed stranger, AX, who seems to have hypnotic powers, and A tries to solve the mystery of who he is.",
       "text_part2": "",
       "lead_ups": [
         "1024",
@@ -37726,7 +37726,7 @@ const PLOTTO_DATA = {
     },
     "1395": {
       "id": "1395",
-      "text": "A receives a mysterious, but obviously important, communication from B, far away - but it is difficult to decipher",
+      "text": "A receives a mysterious but clearly important message from B, far away, that is hard to decipher.",
       "text_part2": "",
       "lead_ups": [
         "419",
@@ -37745,7 +37745,7 @@ const PLOTTO_DATA = {
     },
     "1396": {
       "id": "1396",
-      "text": "A is a 'cub' reporter. The 'star' reporter, A-8, from a distant place sends a cipher despatch which the best minds in the newspaper office are unable to translate. A attempts the task",
+      "text": "A, a rookie reporter, tries to crack a coded message from the star reporter, A-8, who is far away, after the best minds in the newsroom have failed.",
       "text_part2": "",
       "lead_ups": [
         "1093",
@@ -37764,7 +37764,7 @@ const PLOTTO_DATA = {
     },
     "1397": {
       "id": "1397",
-      "text": "A discovers that his cigar will not burn. On investigation, he discovers that the cigar is merely a rolled paper, X, camouflaged with a tobacco wrapper—the rolled paper, X, being an important message",
+      "text": "A's cigar won't light, and he finds that it is really an important message, X, rolled up in a tobacco wrapper.",
       "text_part2": "",
       "lead_ups": [
         "541",
@@ -37805,7 +37805,7 @@ const PLOTTO_DATA = {
     },
     "1399": {
       "id": "1399",
-      "text": "A seeks wealth, his by right, which has been concealed. A seeks wealth which his father, F-A, has left him, but concealed in a place whose location has been lost",
+      "text": "A searches for a fortune that his father, F-A, left him, hidden in a place that no one now knows.",
       "text_part2": "",
       "lead_ups": [
         "110-3",
@@ -37849,7 +37849,7 @@ const PLOTTO_DATA = {
     },
     "1401": {
       "id": "1401",
-      "text": "A's curiosity and interest are aroused by a certain unredeemed pledge, X, in a pawnshop. A buys a mysterious object, X, in a pawnshop, and attempts to satisfy his curiosity regarding it",
+      "text": "A, curious about an unclaimed object, X, in a pawnshop, buys it and tries to learn its secret.",
       "text_part2": "",
       "lead_ups": [
         "739",
