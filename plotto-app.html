@@ -827,6 +827,15 @@
         #panel-a > #aplot-card { display: flex; flex-direction: column; }
         #panel-a > #aplot-card > * { flex-shrink: 0; }
         .ab-tip { margin-bottom: 8px; }
+        .ask-overlay { position: fixed; inset: 0; z-index: 2000; display: flex; align-items: center; justify-content: center; background: rgba(0, 0, 0, 0.45); }
+        .ask-overlay[hidden] { display: none; }
+        .ask-box { width: min(420px, calc(100vw - 24px)); background: var(--bg-card); border-radius: var(--radius); padding: 20px 22px; box-shadow: 0 16px 48px rgba(0, 0, 0, 0.3); }
+        .ask-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+        .want-boxes { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+        .want-boxes label { flex: 1 1 200px; font-size: 14px; font-weight: 600; }
+        .want-boxes textarea { display: block; width: 100%; margin-top: 4px; font: inherit; font-weight: 400; padding: 6px 8px; }
+        .plot-panel-actions { gap: 6px; margin-bottom: 8px; flex-shrink: 0; justify-content: flex-end; }
+        .plot-tabbar { flex-wrap: wrap; gap: 6px; }
         .aplot-switch { display: flex; margin-bottom: 8px; border: 1px solid var(--accent); border-radius: 8px; overflow: hidden; }
         .aplot-switch button { flex: 1; padding: 6px 8px; font: inherit; font-size: 14px; font-weight: 600; border: none; cursor: pointer; background: var(--bg-card); color: var(--accent); }
         .aplot-switch button.active { background: var(--accent); color: #fff; }
@@ -1214,11 +1223,10 @@
         .outline-editable:focus {
             background: var(--bg-input);
         }
-        .outline-row-actions {
-            display: flex;
-            justify-content: flex-end;
-            padding: 4px 6px 0;
-        }
+        .outline-notes-wrap { position: relative; }
+        .outline-notes-wrap textarea { width: 100%; padding-right: 30px; }
+        .outline-x { position: absolute; top: 4px; right: 4px; width: 20px; height: 20px; padding: 0; border: none; border-radius: 3px; background: #b00020; color: #fff; font-size: 12px; font-weight: 700; line-height: 20px; cursor: pointer; }
+        .outline-x:hover { background: #7a0016; }
         .outline-delete-btn {
             border: 1px solid #b00020;
             border-radius: 5px;
@@ -1423,6 +1431,18 @@
 <body>
 
     <div id="toast" class="toast"></div>
+
+    <div id="new-story-ask" class="ask-overlay" hidden>
+        <div class="ask-box" role="dialog" aria-modal="true" aria-labelledby="ask-title">
+            <h2 id="ask-title">Start a new story?</h2>
+            <p>This clears everything in the story you have now. Your quick saves stay.</p>
+            <div class="ask-actions">
+                <button type="button" class="btn btn-primary" data-ask="save">Save first, then start</button>
+                <button type="button" class="btn" data-ask="discard">Start without saving</button>
+                <button type="button" class="btn" data-ask="cancel">Cancel</button>
+            </div>
+        </div>
+    </div>
     <div id="added-popup" class="added-popup" role="status" hidden><span></span><button type="button"></button></div>
 
     <div id="tour" class="tour-overlay">
@@ -1580,8 +1600,11 @@
                         <button class="plot-tab active" data-plot="a">📝 A-Plot</button>
                         <button class="plot-tab" data-plot="b">B-Plot</button>
                         <button class="plot-tab" data-plot="browser">🔍 Conflict Browser</button>
+                        <button class="plot-tab" data-plot="outline">🗂️ Outline</button>
+                        <button class="plot-tab" data-plot="brainstorm">💡 Brainstorm</button>
+                        <button class="plot-tab" data-plot="doctor">🩺 Plot Doctor</button>
                     </div>
-                    <div class="flex">
+                    <div class="flex" id="plot-actions">
                         <button class="btn btn-sm" id="output-push-doc">📄 Push to Document</button>
                         <button class="btn btn-sm" id="output-copy">📋 Copy</button>
                         <button class="btn btn-sm" id="builder-clear-chain">✕ Clear All</button>
@@ -1593,6 +1616,13 @@
                 <div class="card zone-chain card-compact" id="aplot-card" style="flex:1;min-height:0;overflow:auto;">
                     <div class="card-title">📝 A-Plot — Your Main Plot</div>
                     <p class="text-xs text-muted mb-8">Your story's central thread — a real, connected chain of events pulled from Cook's own cross-references, not picked at random.</p>
+
+                    <div class="want-boxes">
+                        <label><span id="want-label">What does your hero want?</span>
+                            <textarea id="plot-want" rows="2" placeholder="One clear thing: to clear his name, to win her back..."></textarea></label>
+                        <label><span>What’s in the way?</span>
+                            <textarea id="plot-obstacle" rows="2" placeholder="The person, rule, fear or fact that stops it."></textarea></label>
+                    </div>
 
                     <p class="text-xs text-muted ab-tip"><strong>Tip:</strong> <span class="ab-tip-text">Try switching the main characters.</span></p>
 
@@ -1674,8 +1704,59 @@
                         </div>
                 </div>
 
+                <div class="plot-panel" id="panel-outline">
+                <div class="flex plot-panel-actions">
+                    <button class="btn btn-sm" id="outline-rebuild-btn">🔄 Rebuild from Current Plot</button>
+                    <button class="btn btn-sm" id="outline-add-row-btn">➕ Add Row</button>
+                </div>
+                <div class="card" style="flex:1;overflow:auto;padding:0;display:flex;flex-direction:column;min-height:0;">
+                    <div id="outline-empty" class="empty-state"><span class="icon">🗂️</span><h3>No outline yet</h3><p>Generate a plot on the A-Plot tab, then open this tab to build your outline.</p></div>
+                    <table id="outline-table" class="outline-table" style="display:none;">
+                        <colgroup><col style="width:40%"><col style="width:30%"><col style="width:30%"></colgroup>
+                        <thead><tr><th>Plotto Beat</th><th>Your Event / Idea</th><th>Theme Notes</th></tr></thead>
+                        <tbody id="outline-tbody"></tbody>
+                    </table>
+                </div>
+                            </div>
+
+                <div class="plot-panel" id="panel-brainstorm">
+                                <div class="grid-2" style="flex:1;min-height:0;">
+                    <div class="card" style="display:flex;flex-direction:column;">
+                        <div class="flex-between"><span class="card-title">🎲 Random Conflict</span><button class="btn btn-sm" id="brainstorm-random-btn">Surprise Me</button></div>
+                        <div id="brainstorm-random-display" class="text-muted mt-8" style="min-height:50px;flex:1;">Click Surprise Me for inspiration.</div>
+                        <button class="btn btn-sm mt-8" id="brainstorm-use-btn">➕ Use in Plot</button>
+                    </div>
+                    <div class="card" style="display:flex;flex-direction:column;">
+                        <span class="card-title">✍️ Free Write</span>
+                        <textarea id="brainstorm-freewrite" placeholder="Jot down ideas, scenes, dialogue..." style="flex:1;min-height:80px;"></textarea>
+                    </div>
+                </div>
+                <div class="card card-compact">
+                    <div class="flex-between"><span class="card-title">⚡ Prompt Generator</span><button class="btn btn-sm" id="brainstorm-prompt-btn">Give Me a Challenge</button></div>
+                    <div id="brainstorm-prompt-display" class="text-muted text-sm mt-8" style="min-height:24px;"></div>
+                </div>
+                            </div>
+
+                <div class="plot-panel" id="panel-doctor">
+                                <div class="card card-compact">
+                    <p class="text-sm text-muted mb-8">Describe your plot problem. The Plot Doctor will search for relevant conflicts.</p>
+                    <textarea id="doctor-problem" placeholder="Example: My protagonist is trapped in a burning building and I don't know how he escapes..." style="min-height:60px;"></textarea>
+                    <div class="flex mt-8" style="gap:6px;">
+                        <div style="flex:1;"><label class="text-xs text-muted">Goal</label><select id="doctor-goal" style="font-size:14px;"><option value="">— Select —</option><option value="revenge">Revenge</option><option value="save">Save someone</option><option value="escape">Escape danger</option><option value="prove">Prove innocence</option><option value="justice">Get justice</option><option value="love">Win love</option><option value="wealth">Achieve wealth</option><option value="truth">Discover truth</option></select></div>
+                        <div style="flex:1;"><label class="text-xs text-muted">Obstacle</label><select id="doctor-obstacle" style="font-size:14px;"><option value="">— Select —</option><option value="enemy">An enemy</option><option value="legal">Legal trouble</option><option value="weakness">Personal weakness</option><option value="circumstance">Circumstance</option><option value="love">Love / relationship</option><option value="secret">A secret</option><option value="death">Threat of death</option></select></div>
+                        <button class="btn btn-primary btn-sm" id="doctor-search-btn" style="align-self:flex-end;">🔍 Find</button>
+                    </div>
+                </div>
+                <div class="card card-compact" style="flex:1;overflow:hidden;display:flex;flex-direction:column;min-height:0;">
+                    <span class="card-title">Results</span>
+                    <div id="doctor-results-list" class="conflict-list" style="flex:1;min-height:0;max-height:none;margin-top:4px;">
+                        <div class="empty-state"><span class="icon">🔍</span><h3>No search yet</h3><p>Describe your problem and click Find.</p></div>
+                    </div>
+                </div>
+                            </div>
+
                 <!-- More tools (relocated to the bottom, pending a permanent home) -->
-                <div class="card card-compact" style="margin-top:12px;">
+                <div class="card card-compact" id="plot-more" style="margin-top:12px;">
                     <div class="card-title text-xs text-muted">More tools</div>
                     <div class="flex" style="gap:8px;flex-wrap:wrap;margin-top:6px;">
                         <button class="btn btn-sm" id="builder-go-names">📛 Manage Names</button>
@@ -1683,31 +1764,8 @@
                         <button class="btn btn-sm" id="builder-save-plot">💾 Save Plot</button>
                         <button class="btn btn-sm btn-primary" id="builder-export">📤 Export</button>
                     </div>
-                    <div class="flex text-xs" style="gap:14px;margin-top:10px;">
-                        <span class="text-muted">Other plot tools:</span>
-                        <a href="#" class="plot-subnav-link" data-tab="outline">🗂️ Outline</a>
-                        <a href="#" class="plot-subnav-link" data-tab="doctor">🩺 Plot Doctor</a>
-                        <a href="#" class="plot-subnav-link" data-tab="brainstorm">💡 Brainstorm</a>
-                        <a href="#" class="plot-subnav-link" data-tab="library">📚 Library</a>
-                    </div>
                 </div>
 
-            </div>
-
-            <!-- OUTLINE -->
-            <div class="tab-content" id="tab-outline">
-                <div class="main-header"><h2>🗂️ Outline</h2><div class="actions">
-                    <button class="btn btn-sm" id="outline-rebuild-btn">🔄 Rebuild from Current Plot</button>
-                    <button class="btn btn-sm" id="outline-add-row-btn">➕ Add Row</button>
-                </div></div>
-                <div class="card" style="flex:1;overflow:auto;padding:0;display:flex;flex-direction:column;min-height:0;">
-                    <div id="outline-empty" class="empty-state"><span class="icon">🗂️</span><h3>No outline yet</h3><p>Generate a plot in the Plot Builder, then come back here to build your outline.</p></div>
-                    <table id="outline-table" class="outline-table" style="display:none;">
-                        <colgroup><col style="width:40%"><col style="width:30%"><col style="width:30%"></colgroup>
-                        <thead><tr><th>Plotto Beat</th><th>Your Event / Idea</th><th>Theme Notes</th></tr></thead>
-                        <tbody id="outline-tbody"></tbody>
-                    </table>
-                </div>
             </div>
 
             <!-- WORLD -->
@@ -1840,26 +1898,6 @@
                 </div>
             </div>
 
-            <!-- PLOT DOCTOR -->
-            <div class="tab-content" id="tab-doctor">
-                <div class="main-header"><h2>🩺 Plot Doctor</h2></div>
-                <div class="card card-compact">
-                    <p class="text-sm text-muted mb-8">Describe your plot problem. The Plot Doctor will search for relevant conflicts.</p>
-                    <textarea id="doctor-problem" placeholder="Example: My protagonist is trapped in a burning building and I don't know how he escapes..." style="min-height:60px;"></textarea>
-                    <div class="flex mt-8" style="gap:6px;">
-                        <div style="flex:1;"><label class="text-xs text-muted">Goal</label><select id="doctor-goal" style="font-size:14px;"><option value="">— Select —</option><option value="revenge">Revenge</option><option value="save">Save someone</option><option value="escape">Escape danger</option><option value="prove">Prove innocence</option><option value="justice">Get justice</option><option value="love">Win love</option><option value="wealth">Achieve wealth</option><option value="truth">Discover truth</option></select></div>
-                        <div style="flex:1;"><label class="text-xs text-muted">Obstacle</label><select id="doctor-obstacle" style="font-size:14px;"><option value="">— Select —</option><option value="enemy">An enemy</option><option value="legal">Legal trouble</option><option value="weakness">Personal weakness</option><option value="circumstance">Circumstance</option><option value="love">Love / relationship</option><option value="secret">A secret</option><option value="death">Threat of death</option></select></div>
-                        <button class="btn btn-primary btn-sm" id="doctor-search-btn" style="align-self:flex-end;">🔍 Find</button>
-                    </div>
-                </div>
-                <div class="card card-compact" style="flex:1;overflow:hidden;display:flex;flex-direction:column;min-height:0;">
-                    <span class="card-title">Results</span>
-                    <div id="doctor-results-list" class="conflict-list" style="flex:1;min-height:0;max-height:none;margin-top:4px;">
-                        <div class="empty-state"><span class="icon">🔍</span><h3>No search yet</h3><p>Describe your problem and click Find.</p></div>
-                    </div>
-                </div>
-            </div>
-
             <!-- NAME GENERATOR -->
             <div class="tab-content" id="tab-names">
                 <div class="main-header"><h2>🧑‍🤝‍🧑 Characters</h2><div class="actions">
@@ -1887,57 +1925,36 @@
                 </div>
             </div>
 
-            <!-- BRAINSTORM -->
-            <div class="tab-content" id="tab-brainstorm">
-                <div class="main-header"><h2>💡 Brainstorm</h2></div>
-                <div class="grid-2" style="flex:1;min-height:0;">
-                    <div class="card" style="display:flex;flex-direction:column;">
-                        <div class="flex-between"><span class="card-title">🎲 Random Conflict</span><button class="btn btn-sm" id="brainstorm-random-btn">Surprise Me</button></div>
-                        <div id="brainstorm-random-display" class="text-muted mt-8" style="min-height:50px;flex:1;">Click Surprise Me for inspiration.</div>
-                        <button class="btn btn-sm mt-8" id="brainstorm-use-btn">➕ Use in Plot</button>
-                    </div>
-                    <div class="card" style="display:flex;flex-direction:column;">
-                        <span class="card-title">✍️ Free Write</span>
-                        <textarea id="brainstorm-freewrite" placeholder="Jot down ideas, scenes, dialogue..." style="flex:1;min-height:80px;"></textarea>
-                    </div>
-                </div>
-                <div class="card card-compact">
-                    <div class="flex-between"><span class="card-title">⚡ Prompt Generator</span><button class="btn btn-sm" id="brainstorm-prompt-btn">Give Me a Challenge</button></div>
-                    <div id="brainstorm-prompt-display" class="text-muted text-sm mt-8" style="min-height:24px;"></div>
-                </div>
-            </div>
-
             <!-- SAVED PLOTS -->
             <div class="tab-content" id="tab-saved">
                 <div class="main-header"><h2>💾 Saved Plots</h2><div class="actions"><button class="btn btn-sm btn-primary" id="saved-save-btn">💾 Save</button><button class="btn btn-sm" id="saved-export-btn">📤 Export All</button><button class="btn btn-sm" id="saved-clear-btn">🗑️ Clear</button></div></div>
-                <div id="saved-list" class="saved-grid" style="flex:1;align-content:start;"></div>
-            </div>
-
-            <!-- LIBRARY -->
-            <div class="tab-content" id="tab-library">
-                <div class="main-header"><h2>📚 Library — All Conflicts</h2></div>
-                <div class="flex" style="flex-shrink:0;">
-                    <input type="text" id="library-search" placeholder="Search all conflicts..." style="flex:1;min-width:100px;" />
-                    <select id="library-group" style="width:auto;padding:4px 8px;font-size:14px;"><option value="">All Groups</option><option value="Love and Courtship">Love and Courtship</option><option value="Married Life">Married Life</option><option value="Enterprise">Venture</option></select>
-                    <button class="btn btn-primary btn-sm" id="library-search-btn">Search</button>
-                </div>
-                <div class="card" style="flex:1;overflow:hidden;display:flex;flex-direction:column;min-height:0;padding:8px;">
-                    <div id="library-results" class="conflict-list" style="flex:1;min-height:0;max-height:none;margin:0;">
-                        <div class="empty-state"><span class="icon">📚</span><h3>Search to browse</h3><p>Enter a keyword or select a group.</p></div>
+                <div class="card card-compact" style="flex-shrink:0;">
+                    <div class="card-title">Your whole story</div>
+                    <p class="text-xs text-muted mb-8">Everything you have made: plot, outline, characters, themes, world, genre, structure and Document. Save it to a file to keep it, back it up or move it to another computer.</p>
+                    <div class="flex" style="gap:6px;flex-wrap:wrap;">
+                        <button class="btn btn-sm btn-primary" id="story-save-btn">💾 Save Story to File</button>
+                        <button class="btn btn-sm" id="story-open-btn">📂 Open Story File</button>
+                        <button class="btn btn-sm" id="story-new-btn">✨ New Story</button>
                     </div>
+                    <input type="file" id="story-file" accept=".json,application/json" hidden>
                 </div>
+                <p class="text-xs text-muted">Below: quick saves of your plot chains and names, kept in this browser.</p>
+                <div id="saved-list" class="saved-grid" style="flex:1;align-content:start;"></div>
             </div>
 
             <!-- HELP -->
             <div class="tab-content" id="tab-help">
                 <div class="main-header"><h2>❓ Help & Overview</h2><div class="actions"><button class="btn btn-sm" id="tour-toggle-sidebar">🎓 Take the Tour</button></div></div>
-                <div class="help-section"><h3>🎯 What is Plotto Studio?</h3><p>A digital reimagining of William Wallace Cook's <em>Plotto</em> (1928). All 1,462 original conflicts, reorganized into a friendly, modern tool.</p></div>
-                <div class="help-section"><h3>📝 Plot Builder</h3><p>Select A, B, and C clauses to create a Masterplot. Browse conflicts and build a plot chain. All conflicts use your character names.</p></div>
-                <div class="help-section"><h3>🩺 Plot Doctor</h3><p>Describe your problem. The Doctor searches the conflict database for solutions tailored to your situation.</p></div>
-                <div class="help-section"><h3>📛 Name Generator</h3><p>Generate names from 9 origins. Click any name to assign it to a character. Lock names you want to keep.</p></div>
-                <div class="help-section"><h3>💡 Brainstorm</h3><p>Random conflicts, free-write notepad, and creative prompts to break through writer's block.</p></div>
-                <div class="help-section"><h3>💾 Saved Plots</h3><p>Save your plot chains, character maps, and notes. Export or load them later. All data stored locally.</p></div>
-                <div class="help-section"><h3>⌨️ Keyboard Shortcuts</h3><ul><li><strong>Ctrl+S</strong> — Save current plot</li><li><strong>Ctrl+Shift+E</strong> — Export plot</li></ul></div>
+                <div class="help-section"><h3>🎯 What is Plotto Studio?</h3><p>A new version of William Wallace Cook’s <em>Plotto</em> (1928). Cook’s conflicts are building blocks: pick the ones that fit your story and change whatever you like.</p></div>
+                <div class="help-section"><h3>📄 The Document pane</h3><p>The pane on the right is your story on paper. Each screen has a <strong>Push to Document</strong> button, which replaces that section of the Document with your current choices. You can edit the Document directly, then export it as RTF, Word or PDF.</p></div>
+                <div class="help-section"><h3>✨ Do it for me</h3><p>Fills in a whole first draft for you to react to. It asks once before replacing anything.</p></div>
+                <div class="help-section"><h3>🌍 World and 🎭 Genre</h3><p>Pick a world type and a genre, and reshape their descriptions to fit your story. The World screen also has a notes box of your own.</p></div>
+                <div class="help-section"><h3>📝 Plot</h3><ul><li><strong>A-Plot:</strong> say what your hero wants and what is in the way, then build a chain or pick beats yourself. Lock the beats you want to keep.</li><li><strong>B-Plot:</strong> a second thread alongside the main one.</li><li><strong>Conflict Browser:</strong> search all the conflicts, filter by group, see what could come before or after, and add one to either plot.</li><li><strong>Outline:</strong> turn your beats into events and theme notes. Add rows with <strong>+</strong>, remove them with the red <strong>✕</strong>.</li><li><strong>Brainstorm:</strong> a random conflict, a free-write pad and a writing challenge.</li><li><strong>Plot Doctor:</strong> describe what is stuck, choose a goal and obstacle, and get conflicts that might move it.</li></ul></div>
+                <div class="help-section"><h3>🧑‍🤝‍🧑 Characters</h3><p>Change names, generate new ones, tick traits and add your own notes.</p></div>
+                <div class="help-section"><h3>💭 Theme</h3><p>Say what a character comes to learn, or borrow a theme from the list. Themes can be edited or removed.</p></div>
+                <div class="help-section"><h3>📈 Structure</h3><p>Choose a story shape and see where your plot beats fall on it.</p></div>
+                <div class="help-section"><h3>💾 Saving your work</h3><ul><li>Your work is kept in this browser as you go. Clearing the browser’s data erases it.</li><li><strong>Save Story to File</strong> (on the Saved screen) keeps a copy of everything. <strong>Open Story File</strong> brings it back.</li><li><strong>New Story</strong> clears everything, and offers to save first.</li><li>Quick saves hold only plot chains and names.</li></ul></div>
+                <div class="help-section"><h3>⌨️ Keyboard Shortcuts</h3><ul><li><strong>Ctrl+S</strong> — Quick save the current plot</li><li><strong>Ctrl+Shift+E</strong> — Export plot</li></ul></div>
             </div>
 
         </div>
@@ -2276,6 +2293,8 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             loadDocumentState();
             setupEventListeners();
             applyTheme();
+            const message = sessionStorage.getItem('plotto_message');
+            if (message) { sessionStorage.removeItem('plotto_message'); showToast(message); }
             if (!state.tourSeen && state.aChain.length === 0 && state.masterplot.a === null) {
                 setTimeout(() => showTour(), 500);
             }
@@ -2564,6 +2583,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         }
 
         function renderAChain() {
+            updateWantLabels();
             const assembly = document.getElementById('aplot-assembly');
             const candidateArea = document.getElementById('aplot-candidate-area');
 
@@ -2928,10 +2948,10 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                     <td><textarea class="outline-editable" rows="2" placeholder="What event or idea does this spark?"
                         oninput="updateOutlineField('${row.id}', 'eventIdea', this.value)">${escapeHtmlAttr(row.eventIdea)}</textarea></td>
                     <td>
-                        <textarea class="outline-editable" rows="2" placeholder="Theme notes..."
-                            oninput="updateOutlineField('${row.id}', 'themeNotes', this.value)">${escapeHtmlAttr(row.themeNotes)}</textarea>
-                        <div class="outline-row-actions">
-                            <button class="outline-delete-btn" title="Delete row" onclick="deleteOutlineRow('${row.id}')">✕ Remove</button>
+                        <div class="outline-notes-wrap">
+                            <textarea class="outline-editable" rows="2" placeholder="Theme notes..."
+                                oninput="updateOutlineField('${row.id}', 'themeNotes', this.value)">${escapeHtmlAttr(row.themeNotes)}</textarea>
+                            <button type="button" class="outline-x" title="Remove this row" aria-label="Remove this row" onclick="deleteOutlineRow('${row.id}')">✕</button>
                         </div>
                     </td>
                 </tr>
@@ -2969,6 +2989,9 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         }
 
         function deleteOutlineRow(rowId) {
+            const row = state.outline.find(r => r.id === rowId);
+            const typed = row && (row.eventIdea || row.themeNotes || (row.source === 'custom' && row.text));
+            if (typed && !confirm('Remove this row and what you typed in it?')) return;
             state.outline = state.outline.filter(r => r.id !== rowId);
             saveState();
             if (state.outline.length === 0) {
@@ -2980,7 +3003,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
 
         function rebuildOutline() {
             if (state.aChain.length === 0 && state.bChain.length === 0) {
-                showToast('Generate a plot in the Plot Builder first.');
+                showToast('Add some conflicts to your plot first.');
                 return;
             }
             const hasContent = state.outline.some(r => r.eventIdea || r.themeNotes || (r.source === 'custom' && r.text));
@@ -3054,12 +3077,22 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             showToast(ok ? `Pushed to the "${sectionName}" section of your Document.` : 'Could not find that section in the Document.');
         }
 
+        function heroName() {
+            return state.characters['A'] || 'your hero';
+        }
+
+        function updateWantLabels() {
+            document.getElementById('want-label').textContent = `What does ${heroName()} want?`;
+        }
+
         function pushPlotToDocument() {
-            if (state.aChain.length === 0 && state.bChain.length === 0) {
-                showToast('Generate a plot in the Plot Builder first.');
+            if (state.aChain.length === 0 && state.bChain.length === 0 && !state.want && !state.obstacle) {
+                showToast('Add some conflicts to your plot first.');
                 return;
             }
             let html = '';
+            if (state.want) html += `<p><strong>What ${escapeHtmlAttr(heroName())} wants:</strong> ${escapeHtmlAttr(state.want)}</p>`;
+            if (state.obstacle) html += `<p><strong>What’s in the way:</strong> ${escapeHtmlAttr(state.obstacle)}</p>`;
             if (state.aChain.length > 0) {
                 html += '<h3>Main Plot</h3><ol>';
                 state.aChain.forEach(id => {
@@ -4063,7 +4096,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
 
         function pushStructureToDocument() {
             if (state.aChain.length === 0 && state.bChain.length === 0) {
-                showToast('Generate a plot in the Plot Builder first.');
+                showToast('Add some conflicts to your plot first.');
                 return;
             }
             let html = document.getElementById('structure-beats-list').innerHTML;
@@ -4860,13 +4893,17 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             document.querySelectorAll('.aplot-ways .landing-column').forEach(c => { c.hidden = c.dataset.way !== way; });
         }
 
-        let lastPlot = 'a';   // where the Library and Brainstorm add to
+        let lastPlot = 'a';   // where Brainstorm and Plot Doctor add to
 
         function showPlotTab(name) {
             hideAddedPopup();
             if (name === 'a' || name === 'b') lastPlot = name;
             document.querySelectorAll('.plot-tab').forEach(t => t.classList.toggle('active', t.dataset.plot === name));
             document.querySelectorAll('.plot-panel').forEach(p => p.classList.toggle('active', p.id === 'panel-' + name));
+            const building = !['outline', 'brainstorm', 'doctor'].includes(name);
+            document.getElementById('plot-actions').style.display = building ? '' : 'none';
+            document.getElementById('plot-more').style.display = building ? '' : 'none';
+            if (name === 'outline') renderOutline();
         }
 
         // ============================================================
@@ -5382,53 +5419,83 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         }
 
         // ============================================================
-        // LIBRARY
+        // STORY FILE (the whole story: save, open, start new)
         // ============================================================
 
-        function searchLibrary() {
-            const search = document.getElementById('library-search').value.toLowerCase();
-            const group = document.getElementById('library-group').value;
-            const container = document.getElementById('library-results');
+        const NOT_STORY = ['savedPlots', 'theme', 'currentTab', 'tourSeen'];
 
-            let results = Object.values(CONFLICT_MAP);
-            if (group) results = results.filter(c => c.group === group);
-            if (search) results = results.filter(c => {
-                const text = c.text.toLowerCase();
-                const id = c.id.toLowerCase();
-                return text.includes(search) || id.includes(search);
-            });
+        function saveStoryFile() {
+            const name = prompt('Name your story:', state.storyName || 'My Story');
+            if (!name) return false;
+            state.storyName = name;
+            saveState();
+            const story = Object.fromEntries(Object.entries(state).filter(([k]) => !NOT_STORY.includes(k)));
+            const file = name.replace(/[^\p{L}\p{N} ._-]/gu, '').trim() || 'My Story';
+            downloadFile(JSON.stringify({ app: 'plotto-studio', version: 1, story }, null, 2), `${file}.plotto.json`, 'application/json');
+            showToast('Story saved to your Downloads folder.');
+            return true;
+        }
 
-            if (results.length === 0) {
-                container.innerHTML = `<div class="empty-state"><span class="icon">📚</span><h3>No conflicts found</h3></div>`;
-                return;
-            }
-
-            let html = '';
-            for (const c of results.slice(0, 100)) {
-                const text = replaceSymbols(c.text);
-                html += `
-                    <div class="conflict-item" data-id="${c.id}">
-                        <div>
-                            <span class="id">${c.id}</span>
-                            <span class="text">${text}</span>
-                        </div>
-                        <div class="refs">${displayGroup(c.group)} · ${c.subgroup || 'General'}</div>
-                    </div>
-                `;
-            }
-            if (results.length > 100) html +=
-            `<div class="text-muted text-sm p-8">Showing 100 of ${results.length} results.</div>`;
-            container.innerHTML = html;
-
-            container.querySelectorAll('.conflict-item').forEach(el => {
-                el.addEventListener('click', function() {
-                    if (lastPlot === 'b') {
-                        addToBChain(this.dataset.id);
-                    } else {
-                        addToAChain(this.dataset.id);
-                    }
+        // Strip anything that could run code from a story file someone else made
+        function cleanStoryValue(v) {
+            if (Array.isArray(v)) return v.map(cleanStoryValue);
+            if (v && typeof v === 'object') return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, cleanStoryValue(x)]));
+            if (typeof v !== 'string' || !/<\s*[a-z!\/]/i.test(v)) return v;
+            const doc = new DOMParser().parseFromString(v, 'text/html');
+            let removed = false;   // ordinary text with a < in it is returned exactly as typed
+            doc.querySelectorAll('script, iframe, object, embed, link, meta, style, base, form, svg, math').forEach(el => { el.remove(); removed = true; });
+            doc.body.querySelectorAll('*').forEach(el => {
+                [...el.attributes].forEach(a => {
+                    if (a.name.startsWith('on') || /^\s*(javascript|data|vbscript):/i.test(a.value)) { el.removeAttribute(a.name); removed = true; }
                 });
             });
+            return removed ? doc.body.innerHTML : v;
+        }
+
+        // Replace the current story, then reload so every screen redraws from it
+        function replaceStory(story, message) {
+            const kept = Object.fromEntries(NOT_STORY.map(k => [k, state[k]]));
+            const next = { ...story, ...kept, currentTab: 'landing', tourSeen: true };
+            try {
+                localStorage.setItem('plotto_state_v9', JSON.stringify(next));
+                sessionStorage.setItem('plotto_message', message);
+            } catch (e) {
+                showToast('This browser would not store the story, so nothing was changed.');
+                return;
+            }
+            location.reload();
+        }
+
+        function openStoryFile(e) {
+            const file = e.target.files[0];
+            e.target.value = '';
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = () => {
+                let data;
+                try { data = JSON.parse(reader.result); } catch (err) { data = null; }
+                const story = data && data.app === 'plotto-studio' && data.story;
+                if (!story || !Array.isArray(story.aChain) || !story.characters) {
+                    showToast('That is not a Plotto Studio story file.');
+                    return;
+                }
+                if (!confirm('Opening this story replaces the one you have now. Continue?')) return;
+                replaceStory(cleanStoryValue(story), 'Story opened.');
+            };
+            reader.readAsText(file);
+        }
+
+        function answerNewStory(e) {
+            const choice = e.target.dataset.ask;
+            if (!choice) return;
+            document.getElementById('new-story-ask').hidden = true;
+            if (choice === 'cancel') return;
+            if (choice === 'save') {
+                if (!saveStoryFile()) return;
+                setTimeout(() => replaceStory({}, 'New story started.'), 800);   // let the download begin
+            } else {
+                replaceStory({}, 'New story started.');
+            }
         }
 
         // ============================================================
@@ -5476,12 +5543,12 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             { tab: 'doitforme', at: rail('doitforme'), title: '✨ Do it for me', content: 'One click gives you a whole first draft to react to. You are asked once before anything is replaced.' },
             { tab: 'world', at: rail('world'), title: '🌍 World', content: 'Pick the kind of world your story happens in, and keep your own notes about it.' },
             { tab: 'genre', at: rail('genre'), title: '🎭 Genre', content: 'Pick the kind of story, then reshape the description to fit yours.' },
-            { tab: 'builder', at: rail('builder'), title: '📝 Plot', content: 'Build your plot from Cook’s conflicts, or browse them and add the ones you like.' },
+            { tab: 'builder', at: rail('builder'), title: '📝 Plot', content: 'Say what your hero wants, then build a plot from Cook’s conflicts. Outline, Brainstorm and Plot Doctor are tabs here too.' },
             { tab: 'names', at: rail('names'), title: '🧑‍🤝‍🧑 Characters', content: 'Change names, tick traits and add notes.' },
             { tab: 'theme', at: rail('theme'), title: '💭 Theme', content: 'Say what a character comes to learn. You can edit or remove themes at any time.' },
             { tab: 'structure', at: rail('structure'), title: '📈 Structure', content: 'Choose a story shape and see where your plot beats fall on it.' },
             { tab: 'landing', at: '.document-panel', title: '📄 Your Document', content: 'When you push your decisions, they show up in this pane. Edit them here, then export to an RTF document, a Word document or PDF.' },
-            { tab: 'landing', at: rail('saved'), title: '💾 Saved', content: 'Save your plots and come back to them. They are stored in this browser.' },
+            { tab: 'landing', at: rail('saved'), title: '💾 Saved', content: 'Save your whole story to a file, open it again, or start a new one.' },
             { tab: 'landing', at: rail('help'), title: '❓ Help', content: 'A short explanation of the tools, if you get stuck.' }
         ];
 
@@ -5562,10 +5629,6 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             world: ['--world-bg', '--world-accent'],
             genre: ['--genre-bg', '--genre-accent'],
             builder: ['--plot-bg', '--plot-accent'],
-            outline: ['--plot-bg', '--plot-accent'],
-            doctor: ['--plot-bg', '--plot-accent'],
-            brainstorm: ['--plot-bg', '--plot-accent'],
-            library: ['--plot-bg', '--plot-accent'],
             names: ['--characters-bg', '--characters-accent'],
             theme: ['--theme-bg', '--theme-accent'],
             structure: ['--structure-bg', '--structure-accent']
@@ -5592,8 +5655,11 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                 el.classList.toggle('active', el.id === 'tab-' + tabId);
             });
             state.currentTab = tabId;
-            if (tabId === 'builder') browseConflicts();
-            if (tabId === 'outline') renderOutline();
+            if (tabId === 'builder') {
+                browseConflicts();
+                updateWantLabels();
+                if (document.getElementById('panel-outline').classList.contains('active')) renderOutline();
+            }
             if (tabId === 'world') renderWorldOptions();
             if (tabId === 'genre') renderGenreOptions();
             if (tabId === 'names') renderCharacterDescriptions();
@@ -5605,7 +5671,6 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             }
             if (tabId === 'structure') renderStructure();
             if (tabId === 'saved') renderSavedPlots();
-            if (tabId === 'library') searchLibrary();
             document.getElementById('main-content').scrollTop = 0;
         }
 
@@ -5627,7 +5692,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                     const action = this.dataset.action;
                     if (action === 'tour') showTour();
                     else if (action === 'wizard') startWizard();
-                    else if (action === 'doctor') switchTab('doctor');
+                    else if (action === 'doctor') { switchTab('builder'); showPlotTab('doctor'); }
                     else if (action === 'help') switchTab('help');
                     else if (action === 'inspire') generateInspiration();
                     else if (action === 'builder') switchTab('builder');
@@ -5751,6 +5816,21 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             document.getElementById('brainstorm-use-btn').addEventListener('click', useRandomConflict);
             document.getElementById('brainstorm-prompt-btn').addEventListener('click', generatePrompt);
 
+            // Story file
+            document.getElementById('story-save-btn').addEventListener('click', saveStoryFile);
+            document.getElementById('story-open-btn').addEventListener('click', () => document.getElementById('story-file').click());
+            document.getElementById('story-file').addEventListener('change', openStoryFile);
+            document.getElementById('story-new-btn').addEventListener('click', () => { document.getElementById('new-story-ask').hidden = false; });
+            document.getElementById('new-story-ask').addEventListener('click', answerNewStory);
+
+            // Want and obstacle
+            ['want', 'obstacle'].forEach(key => {
+                const box = document.getElementById('plot-' + key);
+                box.value = state[key] || '';
+                box.addEventListener('input', () => { state[key] = box.value; saveState(); });
+            });
+            document.getElementById('brainstorm-freewrite').value = state.notes || '';
+
             // Saved Plots
             document.getElementById('saved-save-btn').addEventListener('click', saveCurrentPlot);
             document.getElementById('saved-export-btn').addEventListener('click', exportAllPlots);
@@ -5761,12 +5841,6 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                     renderSavedPlots();
                     showToast('All plots cleared.');
                 }
-            });
-
-            // Library
-            document.getElementById('library-search-btn').addEventListener('click', searchLibrary);
-            document.getElementById('library-search').addEventListener('keyup', function(e) {
-                if (e.key === 'Enter') searchLibrary();
             });
 
             // Auto-save free write

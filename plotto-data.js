@@ -12,31 +12,31 @@ const PLOTTO_DATA = {
     },
     {
       "id": "3",
-      "text": "A lawless person"
+      "text": "A person who breaks the law"
     },
     {
       "id": "4",
-      "text": "An erring person"
+      "text": "A person who has gone wrong"
     },
     {
       "id": "5",
-      "text": "A benevolent person"
+      "text": "A kindhearted person"
     },
     {
       "id": "6",
-      "text": "A protecting person"
+      "text": "A protective person"
     },
     {
       "id": "7",
-      "text": "A person of ideals"
+      "text": "An idealist"
     },
     {
       "id": "8",
-      "text": "A person influenced by an obligation"
+      "text": "A person bound by duty"
     },
     {
       "id": "9",
-      "text": "A person subjected to adverse conditions"
+      "text": "A person facing hard times"
     },
     {
       "id": "10",
@@ -44,23 +44,23 @@ const PLOTTO_DATA = {
     },
     {
       "id": "11",
-      "text": "A person swayed by pretense"
+      "text": "A person caught in a pretense"
     },
     {
       "id": "12",
-      "text": "A subtle person"
+      "text": "A cunning person"
     },
     {
       "id": "13",
-      "text": "A person influenced by the occult and the mysterious"
+      "text": "A person drawn into the unexplained"
     },
     {
       "id": "14",
-      "text": "A normal person"
+      "text": "An ordinary person"
     },
     {
       "id": "15",
-      "text": "Any person"
+      "text": "Anyone at all"
     }
   ],
   "bClauses": [
@@ -31892,7 +31892,7 @@ const PLOTTO_DATA = {
     },
     "1174": {
       "id": "1174",
-      "text": "A and A-2 escape the police, A-6, A-6, and A-6, after a successful crime when A disguises himself as a woman.",
+      "text": "A and A-2 escape three police detectives after a successful crime when A disguises himself as a woman.",
       "text_part2": "",
       "lead_ups": [
         "1165",
