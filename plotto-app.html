@@ -209,8 +209,11 @@
             overflow: hidden;
         }
         .split.doc-collapsed .main { flex: 1 1 100%; }
-        .split.doc-collapsed .document-panel,
-        .split.doc-collapsed .doc-toggle { display: none; }
+        .split.doc-collapsed .document-panel { display: none; }
+        .split.doc-collapsed .doc-toggle { flex-direction: column; gap: 8px; width: 28px; }
+        .split.doc-collapsed .doc-toggle svg { transform: rotate(180deg); }
+        .doc-toggle span { display: none; writing-mode: vertical-rl; font-size: 12px; font-weight: 600; }
+        .split.doc-collapsed .doc-toggle span { display: block; }
         .main {
             flex: 1 1 50%;
             display: flex;
@@ -430,6 +433,7 @@
             .main, .document-panel { flex: 1 1 auto; width: 100%; }
             .document-panel { max-height: 480px; border-top: 1px solid var(--border); }
             .doc-toggle { display: none; }
+            .split.doc-collapsed .document-panel { display: flex; }
         }
         .main-header {
             display: flex;
@@ -1979,9 +1983,10 @@
 
         </div>
 
-        <!-- DOC TOGGLE (collapses the editor pane to show Document full-width) -->
-        <div class="doc-toggle" id="doc-toggle" title="Collapse editor pane">
-            <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+        <!-- DOC TOGGLE (hides or shows the Document pane) -->
+        <div class="doc-toggle" id="doc-toggle" title="Hide document">
+            <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+            <span>Show document</span>
         </div>
 
         <!-- DOCUMENT PANEL (always visible, right-hand side) -->
@@ -5667,8 +5672,13 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             { tab: 'landing', at: rail('help'), title: '❓ Help', content: 'A short explanation of the tools, if you get stuck.' }
         ];
 
+        function setDocumentHidden(hidden) {
+            document.getElementById('split-container').classList.toggle('doc-collapsed', hidden);
+            document.getElementById('doc-toggle').title = hidden ? 'Show document' : 'Hide document';
+        }
+
         function showTour() {
-            document.getElementById('split-container').classList.remove('doc-collapsed');
+            setDocumentHidden(false);
             document.getElementById('tour').classList.add('active');
             tourStep = 0;
             updateTour();
@@ -5821,7 +5831,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                 el.addEventListener('click', function() { switchTab(this.dataset.tab); });
             });
             document.getElementById('doc-toggle').addEventListener('click', function() {
-                document.getElementById('split-container').classList.toggle('doc-collapsed');
+                setDocumentHidden(!document.getElementById('split-container').classList.contains('doc-collapsed'));
             });
             document.getElementById('tour-next').addEventListener('click', nextTour);
 
