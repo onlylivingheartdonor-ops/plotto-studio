@@ -36278,7 +36278,7 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "1380",
-        "1282a",
+        "1382a",
         "1383"
       ],
       "carry_ons": [
