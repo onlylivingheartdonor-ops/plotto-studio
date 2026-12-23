@@ -15867,7 +15867,7 @@ const PLOTTO_DATA = {
     },
     "531": {
       "id": "531",
-      "text": "B, wife of A, is compelled to live with A's mother, M-A. B finds the conditions of her married life with A unpleasant",
+      "text": "B has to live with A's mother, M-A, and finds married life miserable.",
       "text_part2": "",
       "lead_ups": [
         "574b",
@@ -15908,7 +15908,7 @@ const PLOTTO_DATA = {
     },
     "532b": {
       "id": "532b",
-      "text": "B's long, beautiful tresses are greatly admired by her husband, A. B, in order to finance a certain venture involving her husband, A, sells her long hair",
+      "text": "B sells her long, beautiful hair, which her husband, A, greatly admires, to raise money to help him.",
       "text_part2": "",
       "lead_ups": [
         "469",
@@ -15949,7 +15949,7 @@ const PLOTTO_DATA = {
     },
     "534": {
       "id": "534",
-      "text": "B is forbidden by her husband, A, to engage in a certain venture. B engages in a certain venture which her husband, A, condemns and forbids her taking part in. B, engaging in a venture forbidden by her husband, A, discovers that A has a part in it; and, because of this discovery, B comes to an agreement with A which enables them to go forward happily in life with a better understanding of each other's rights and privileges",
+      "text": "B gets involved in something her husband, A, has forbidden, only to discover he's part of it. They reach a better understanding of each other's rights and go on happily.",
       "text_part2": "",
       "lead_ups": [
         "376",
@@ -15968,7 +15968,7 @@ const PLOTTO_DATA = {
     },
     "535": {
       "id": "535",
-      "text": "B, wife of A, saves A-3, a supposed transgressor, from the law by a public confession of her delinquency. A, because of his great love for his wife, B, forgives her delinquency and glories in her moral courage in making a confession of it",
+      "text": "B publicly confesses her own misconduct to save A-3, a suspected wrongdoer, from the law. Her husband, A, loves her so much that he forgives her and is proud of her courage.",
       "text_part2": "",
       "lead_ups": [
         "667",
@@ -15990,7 +15990,7 @@ const PLOTTO_DATA = {
     },
     "536": {
       "id": "536",
-      "text": "B, married to A, is about to elope with A-3. B, wife of A, is eloping with A-3 when they meet a stranger, A-2; and A-2, in the presence of both B and A-3, tells about a man, AX, who broke up a home by eloping with a friend's wife and then abandoning her. A-2 has recognized A-3 and, in order to save B, tells this story about him, hiding A-3's identity under a fictitious name. But it is enough. A-3 sneaks away, and B never sees him again",
+      "text": "A's wife, B, is running off with A-3 when they meet a stranger, A-2, who recognizes him. A-2 tells them a story about a man who ran off with a friend's wife and then abandoned her. The man is really A-3, who slips away, and B never sees him again.",
       "text_part2": "",
       "lead_ups": [
         "370",
@@ -16015,7 +16015,7 @@ const PLOTTO_DATA = {
     },
     "537": {
       "id": "537",
-      "text": "A's wife, B, is murdered at a certain hour of the night. A is suspected of having murdered his wife, B; but, at the hour the murder was committed, A was with B-3, a woman of spotless reputation and happily married",
+      "text": "A is suspected of murdering his wife, B, but at the hour she was killed he was with B-3, a happily married woman of spotless reputation.",
       "text_part2": "",
       "lead_ups": [
         "378",
@@ -16038,7 +16038,7 @@ const PLOTTO_DATA = {
     },
     "538": {
       "id": "538",
-      "text": "A, husband of B, en route to his home in the country, is caught in a storm and is out all night. A, absent from home all night, finds on reaching home in the morning, that his wife, B, is missing. A mistakenly supposes that his wife, B, has eloped with A-3",
+      "text": "Caught in a storm, A is out all night and finds his wife, B, gone in the morning. He wrongly assumes she's run off with A-3.",
       "text_part2": "",
       "lead_ups": [
         "438",
@@ -16079,7 +16079,7 @@ const PLOTTO_DATA = {
     },
     "539b": {
       "id": "539b",
-      "text": "A reads in a newspaper that his wife, B, has divorced him. B divorces A on the grounds of desertion",
+      "text": "A reads in the newspaper that his wife, B, has divorced him for desertion.",
       "text_part2": "",
       "lead_ups": [
         "429a",
@@ -16124,7 +16124,7 @@ const PLOTTO_DATA = {
     },
     "541": {
       "id": "541",
-      "text": "A, whenever he attempts to have X, a certain object of mystery, explained to him, meets with misfortune. A, showing X, a mysterious object of mystery, to his wife, B, is astounded when B, without explanation, begins divorce proceedings",
+      "text": "Whenever A tries to get X, a mysterious object, explained to him, misfortune strikes. When he shows it to his wife, B, he's astounded as she starts divorce proceedings without a word of explanation.",
       "text_part2": "",
       "lead_ups": [
         "1383",
@@ -16147,7 +16147,7 @@ const PLOTTO_DATA = {
     },
     "542": {
       "id": "542",
-      "text": "A labors under the mistaken belief that the altruism of his wife, B, is prompted by selfish motives",
+      "text": "A wrongly believes that the unselfish things his wife, B, does are done for selfish reasons.",
       "text_part2": "",
       "lead_ups": [
         "405",
@@ -16169,7 +16169,7 @@ const PLOTTO_DATA = {
     },
     "543": {
       "id": "543",
-      "text": "B, wife of A, is jealous of the attentions A gives his mother, M-A. B has a mistaken idea that her husband's mother, M-A, is trying to interfere between her and A",
+      "text": "B is jealous of the attention her husband, A, gives his mother, M-A, and wrongly believes M-A is trying to come between them.",
       "text_part2": "",
       "lead_ups": [
         "531",
@@ -16190,7 +16190,7 @@ const PLOTTO_DATA = {
     },
     "544": {
       "id": "544",
-      "text": "B labors under the mistaken belief that her husband, A, receives all the praise for her own kindly acts",
+      "text": "B wrongly believes her husband, A, gets all the credit for her kind acts.",
       "text_part2": "",
       "lead_ups": [
         "462",
@@ -16215,7 +16215,7 @@ const PLOTTO_DATA = {
     },
     "545": {
       "id": "545",
-      "text": "B's husband, A, fails to return home. A blizzard is raging, and B fears that A has suffered misfortune in the storm. B meets her death while searching vainly in a storm for her husband, A",
+      "text": "When her husband, A, fails to come home during a blizzard, B fears the worst, and she dies searching for him in vain.",
       "text_part2": "",
       "lead_ups": [
         "528",
@@ -16236,7 +16236,7 @@ const PLOTTO_DATA = {
     },
     "546a": {
       "id": "546a",
-      "text": "B, wife of A, during A's absence, sees destruction threatening A's life work. B, at the cost of her own life, heroically saves from destruction the life work of her husband, A",
+      "text": "While A is away, his wife, B, sees his life's work in danger and saves it at the cost of her own life.",
       "text_part2": "",
       "lead_ups": [
         "706a",
@@ -16256,7 +16256,7 @@ const PLOTTO_DATA = {
     },
     "546b": {
       "id": "546b",
-      "text": "B, homely, marries a blind man, A, who thinks her surpassingly beautiful. B hires a noted eye-specialist to perform an operation on the eyes of her blind husband, A, whereby A's sight is restored",
+      "text": "B, a plain woman, marries blind A, who thinks she is very beautiful. Even so, she hires a noted eye specialist to restore his sight.",
       "text_part2": "",
       "lead_ups": [
         "828",
