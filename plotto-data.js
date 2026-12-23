@@ -4216,7 +4216,11 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "14b",
-        "21",
+        "24a",
+        "24b",
+        "24c",
+        "24d",
+        "24e",
         "25"
       ],
       "group": "Love and Courtship",
