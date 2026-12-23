@@ -1424,6 +1424,8 @@
         /* Structure page: story text large and dark, explanations small and gray */
         #structure-beats-list, #tab-structure textarea, #tab-structure input { font-size: 1rem !important; line-height: 1.5; color: var(--text); }
         #structure-beats-list ol { padding-left: 1.5em; }
+        #structure-beats-list li[data-beat] { cursor: pointer; border-radius: 4px; }
+        #structure-beats-list li[data-beat]:hover { background: var(--bg-input); text-decoration: underline; }
         #tab-structure .text-xs, #structure-beats-list em { font-size: 13px; color: var(--text-muted); }
         #shape-picker { display: grid; grid-template-columns: repeat(auto-fit, minmax(105px, 1fr)); gap: 8px; margin-bottom: 8px; }
         .shape-btn { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 4px; border: 1px solid #999; border-radius: 6px; background: #fff; color: #222; font-family: var(--font); cursor: pointer; }
@@ -1874,7 +1876,7 @@
                     <button class="btn btn-sm" id="structure-push-doc">📄 Push to Document</button>
                 </div></div>
                 <div class="card card-compact mb-8">
-                    <p class="text-xs text-muted">Pick a story shape to see where your A-Plot beats fall on it. Up means things are going well for your hero; down means badly. Generate a plot in the Plot Builder first if this looks empty.</p>
+                    <p class="text-xs text-muted">Pick a story shape to see where your A-Plot beats fall on it. Up means things are going well for your hero; down means badly. Generate a plot on the Plot screen first if this looks empty.</p>
                 </div>
                 <div class="card card-compact mb-8">
                     <div class="card-title">Story Shape</div>
@@ -1889,6 +1891,7 @@
                 </div>
                 <div class="card card-compact" style="margin-top:12px;">
                     <div class="card-title">Beats</div>
+                    <p class="text-xs text-muted">Click any A-Plot beat, here or on the diagram, to make it the climax.</p>
                     <div id="structure-beats-list"><p class="text-xs text-muted">No plot generated yet.</p></div>
                 </div>
                 <div class="card card-compact" style="margin-top:12px;">
@@ -1964,7 +1967,7 @@
                 <div class="help-section"><h3>📝 Plot</h3><ul><li><strong>A-Plot:</strong> say what your hero wants and what is in the way, then build a chain or pick beats yourself. Lock the beats you want to keep.</li><li><strong>B-Plot:</strong> a second thread alongside the main one.</li><li><strong>Conflict Browser:</strong> search all the conflicts, filter by group, see what could come before or after, and add one to either plot.</li><li><strong>Outline:</strong> turn your beats into events and theme notes. Add rows with <strong>+</strong>, remove them with the red <strong>✕</strong>.</li><li><strong>Brainstorm:</strong> a random conflict, a free-write pad and a writing challenge.</li><li><strong>Plot Doctor:</strong> describe what is stuck, choose a goal and obstacle, and get conflicts that might move it.</li></ul></div>
                 <div class="help-section"><h3>🧑‍🤝‍🧑 Characters</h3><p>Change names, generate new ones, tick traits and add your own notes.</p></div>
                 <div class="help-section"><h3>💭 Theme</h3><p>Say what a character comes to learn, or borrow a theme from the list. Themes can be edited or removed.</p></div>
-                <div class="help-section"><h3>📈 Structure</h3><p>Choose a story shape and see where your plot beats fall on it.</p></div>
+                <div class="help-section"><h3>📈 Structure</h3><p>Choose a story shape and see where your plot beats fall on it. The next-to-last beat starts as the climax. Click any beat to choose a different one.</p></div>
                 <div class="help-section"><h3>💾 Saving your work</h3><ul><li>Your work is kept in this browser as you go. Clearing the browser’s data erases it.</li><li>When you come back, choose to continue, start a new story or open a story file.</li><li><strong>Save Story to File</strong> (on the Saved screen) keeps a copy of everything. <strong>Open Story File</strong> brings it back.</li><li><strong>New Story</strong> clears everything, and offers to save first.</li></ul></div>
                 <div class="help-section"><h3>⌨️ Keyboard Shortcuts</h3><ul><li><strong>Ctrl+S</strong> — Save your story to a file</li></ul></div>
             </div>
@@ -3977,23 +3980,30 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             return 40 + 600 * (i + 1) / (n + 1);
         }
 
-        // The climax is the A-Plot beat nearest the shape's turning point.
+        // The climax is the beat the writer picked, otherwise the next-to-last one.
         function climaxIndex(n) {
-            const turn = currentShape().turn;
-            let best = 0;
-            for (let i = 1; i < n; i++) {
-                if (Math.abs(beatX(i, n) - turn) < Math.abs(beatX(best, n) - turn)) best = i;
-            }
-            return best;
+            const picked = state.aChain.indexOf(state.climaxId);
+            return picked >= 0 && picked < n ? picked : Math.max(0, n - 2);
+        }
+
+        function setClimax(i) {
+            if (!state.aChain[i]) return;
+            state.climaxId = state.aChain[i];
+            (state.outline || []).filter(r => r.source === 'plotto').forEach((r, j) => { r.isClimax = j === i; });
+            saveState();
+            renderStructureDiagram();
+            renderStructureBeats();
+        }
+
+        function pickClimax(e) {
+            const beat = e.target.closest('[data-beat]');
+            if (!beat || (e.type === 'keydown' && e.key !== 'Enter' && e.key !== ' ')) return;
+            e.preventDefault();
+            setClimax(Number(beat.dataset.beat));
         }
 
         function chooseShape(id) {
             state.structureShape = id;
-            const rows = (state.outline || []).filter(r => r.source === 'plotto');
-            const climax = climaxIndex(state.aChain.length);
-            if (state.aChain.length > 0 && rows.length > climax) {
-                rows.forEach((r, i) => { r.isClimax = i === climax; });
-            }
             saveState();
             renderStructureDiagram();
             renderStructureBeats();
@@ -4054,8 +4064,9 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             for (let i = 0; i < n; i++) {
                 const x = beatX(i, n), y = shapeY(pts, x), top = i === climax;
                 const r = n > 14 ? 8 : 11;
-                out += `<circle cx="${x}" cy="${y}" r="${r}" fill="${top ? '#222' : '#fff'}" stroke="${top ? '#fff' : '#222'}" stroke-width="1.5"/>
-                    <text x="${x}" y="${y + 4}" text-anchor="middle" font-size="${n > 14 ? 10 : 12}" font-weight="600" fill="${top ? '#fff' : '#222'}">${i + 1}</text>`;
+                out += `<g data-beat="${i}" style="cursor:pointer;"><title>Make beat ${i + 1} the climax</title>
+                    <circle cx="${x}" cy="${y}" r="${r}" fill="${top ? '#222' : '#fff'}" stroke="${top ? '#fff' : '#222'}" stroke-width="1.5"/>
+                    <text x="${x}" y="${y + 4}" text-anchor="middle" font-size="${n > 14 ? 10 : 12}" font-weight="600" fill="${top ? '#fff' : '#222'}">${i + 1}</text></g>`;
             }
             if (!n) out += `<circle cx="${climaxX}" cy="${climaxY}" r="4" fill="var(--text)"/>`;
 
@@ -4085,7 +4096,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                 const climax = climaxIndex(state.aChain.length);
                 html += `<div style="margin-bottom:10px;"><strong>A-Plot</strong><ol>`;
                 state.aChain.forEach((id, i) => {
-                    html += `<li>${i === climax ? '<strong>Climax:</strong> ' : ''}${beat(id)}</li>`;
+                    html += `<li data-beat="${i}" tabindex="0" title="Make this the climax">${i === climax ? '<strong>Climax:</strong> ' : ''}${beat(id)}</li>`;
                 });
                 html += `</ol></div>`;
             }
@@ -4155,7 +4166,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                 showToast('Add some conflicts to your plot first.');
                 return;
             }
-            let html = document.getElementById('structure-beats-list').innerHTML;
+            let html = document.getElementById('structure-beats-list').innerHTML.replace(/ (data-beat|tabindex|title)="[^"]*"/g, '');
 
             html += '<h3>Denouement Notes</h3>';
             html += `<div><strong>Must be true</strong><p>${escapeHtmlAttr(state.denouement.must || '').replace(/\n/g, '<br>')}</p></div>`;
@@ -5745,6 +5756,10 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             document.getElementById('theme-add-btn').addEventListener('click', addTheme);
             document.getElementById('theme-push-doc').addEventListener('click', pushThemesToDocument);
             document.getElementById('structure-push-doc').addEventListener('click', pushStructureToDocument);
+            ['structure-svg', 'structure-beats-list'].forEach(id => {
+                document.getElementById(id).addEventListener('click', pickClimax);
+                document.getElementById(id).addEventListener('keydown', pickClimax);
+            });
             document.getElementById('doc-export-rtf-btn').addEventListener('click', exportDocumentToRTF);
             document.getElementById('doc-export-docx-btn').addEventListener('click', exportDocumentToDOCX);
             document.getElementById('doc-export-pdf-btn').addEventListener('click', exportDocumentToPDF);
