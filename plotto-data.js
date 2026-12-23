@@ -16276,7 +16276,7 @@ const PLOTTO_DATA = {
     },
     "547": {
       "id": "547",
-      "text": "A dearly loves his wife, B; and her love, which he does not possess, is necessary to his happiness",
+      "text": "A dearly loves his wife, B, and cannot be happy without her love, but she does not love him.",
       "text_part2": "",
       "lead_ups": [
         "369",
@@ -16338,7 +16338,7 @@ const PLOTTO_DATA = {
     },
     "549": {
       "id": "549",
-      "text": "A is married to B, and his ideal is faithfulness. A's wife, B, elopes with his friend, A-2, a man more successful in business than A",
+      "text": "A, who holds faithfulness above all, is betrayed when his wife, B, runs off with his friend, A-2, a man more successful in business than he is.",
       "text_part2": "",
       "lead_ups": [
         "492a",
@@ -16433,7 +16433,7 @@ const PLOTTO_DATA = {
     },
     "552b": {
       "id": "552b",
-      "text": "A finds a bundle of love letters in a locked drawer of his wife, B's, desk—letters written after B's marriage to him, but not by him. A, discovering that his wife, B, is unfaithful, strangles her while she sleeps",
+      "text": "In a locked drawer of his wife, B's, desk, A finds a bundle of love letters from another man, written since their marriage. Learning that she has been unfaithful, he strangles her while she sleeps.",
       "text_part2": "",
       "lead_ups": [
         "510",
@@ -16498,7 +16498,7 @@ const PLOTTO_DATA = {
     },
     "555a": {
       "id": "555a",
-      "text": "A abandons his loving, devoted wife, B, to elope with B-3, a younger and prettier woman. A, abandoning his wife, B, to elope with B-3, pays a penalty of remorse and unhappiness",
+      "text": "A abandons his loving, devoted wife, B, to run off with B-3, a younger and prettier woman, and pays for it with remorse and unhappiness.",
       "text_part2": "",
       "lead_ups": [
         "464",
@@ -16521,7 +16521,7 @@ const PLOTTO_DATA = {
     },
     "555b": {
       "id": "555b",
-      "text": "A, unhappily married to B, falls in love with B-3, a girl much younger than himself. A, married to B and in love with B-3, takes a long journey in an attempt to forget B-3",
+      "text": "A, unhappily married to B, falls in love with B-3, a woman much younger than he is, and takes a long journey to try to forget her.",
       "text_part2": "",
       "lead_ups": [
         "486a",
@@ -16542,7 +16542,7 @@ const PLOTTO_DATA = {
     },
     "556": {
       "id": "556",
-      "text": "A, married to B, pretends to be single in making love to B-3. A, husband of B, is killed in an accident while on the way to elope with B-3",
+      "text": "A, married to B, courts B-3 while pretending to be single, and is killed in an accident on his way to run off with her.",
       "text_part2": "",
       "lead_ups": [
         "485",
@@ -16560,7 +16560,7 @@ const PLOTTO_DATA = {
     },
     "557a": {
       "id": "557a",
-      "text": "B's husband, A, has a weak heart, and is lured into over-exertion by A-3, B permitting. A dies as the result of a conspiracy between B and A-3, and B suffers remorse",
+      "text": "B lets A-3 lure her husband, A, who has a weak heart, into overexerting himself. A dies as the two planned, and B is filled with remorse.",
       "text_part2": "",
       "lead_ups": [
         "398a",
@@ -16585,7 +16585,7 @@ const PLOTTO_DATA = {
     },
     "557b": {
       "id": "557b",
-      "text": "B, wife of A, elopes with A's friend, A-2. B, wife of A, and A-2 with whom B is eloping, meet death in an automobile accident",
+      "text": "B, wife of A, runs off with his friend, A-2, and the two are killed in a car accident as they flee.",
       "text_part2": "",
       "lead_ups": [
         "470",
@@ -16630,7 +16630,7 @@ const PLOTTO_DATA = {
     },
     "559": {
       "id": "559",
-      "text": "B's husband, A, is a tyrannical, churlish person whose dislike for his attractive wife inspires in his small mind a desire to persecute her. B, wife of brutal and tyrannical A, is loved by A-3. B, although she loves A-3, is too high-minded to consider an elopement, or to be a party to any sort of intrigue",
+      "text": "B's husband, A, is a brutal, small-minded tyrant who dislikes his attractive wife and sets out to persecute her. She and A-3 love each other, but she is too high-minded to run off with him or carry on a secret affair.",
       "text_part2": "",
       "lead_ups": [
         "376",
@@ -16651,7 +16651,7 @@ const PLOTTO_DATA = {
     },
     "560": {
       "id": "560",
-      "text": "A finds that a delusion regarding the apparition of his deceased wife, B, is entangled with truth. A hears the voice of his deceased wife, B, and there seems absolutely no doubt that it is her voice",
+      "text": "A thinks the ghost of his dead wife, B, is a delusion, until he hears a voice that is unmistakably hers.",
       "text_part2": "",
       "lead_ups": [
         "371",
@@ -16761,7 +16761,7 @@ const PLOTTO_DATA = {
     },
     "563c": {
       "id": "563c",
-      "text": "A and B, man and wife, deplore the insincerity and the mercenary spirit of modern city life. A and B, man and wife, leave the city and search in the country for their ideal of what life should be. A and B, man and wife, discover that they are searching for an ideal that does not exist",
+      "text": "A and B, husband and wife, sick of the insincerity and greed of city life, move to the country in search of the life they dream of, only to find that it does not exist.",
       "text_part2": "",
       "lead_ups": [
         "423b",
@@ -16782,7 +16782,7 @@ const PLOTTO_DATA = {
     },
     "564a": {
       "id": "564a",
-      "text": "B, young and attractive, has recently lost her husband, A. B, a young and attractive widow, resolves to remain faithful to the memory of her deceased husband, A, and never marry again",
+      "text": "B, young and attractive, has recently lost her husband, A, and resolves to stay faithful to his memory and never marry again.",
       "text_part2": "",
       "lead_ups": [
         "557a",
@@ -16825,7 +16825,7 @@ const PLOTTO_DATA = {
     },
     "565": {
       "id": "565",
-      "text": "B cherishes a dear desire that her husband, A, shall become religiously inclined",
+      "text": "B's dearest wish is for her husband, A, to turn to religion.",
       "text_part2": "",
       "lead_ups": [
         "975a",
@@ -16889,7 +16889,7 @@ const PLOTTO_DATA = {
     },
     "567": {
       "id": "567",
-      "text": "A's wife, B, is dishonored (and slain?) by A-3. A's wife, B, is dishonored and slain, during the war, by an enemy officer, A-3. A seeks to find A-3 and be revenged on him for a grievous wrong committed against A's wife, B",
+      "text": "A's wife, B, is assaulted and killed during the war by an enemy officer, A-3, and A sets out to find him and take revenge.",
       "text_part2": "",
       "lead_ups": [
         "483a",
@@ -16916,7 +16916,7 @@ const PLOTTO_DATA = {
     },
     "568a": {
       "id": "568a",
-      "text": "A, married to B, discovers the unfaithfulness of B. A, discovering that his wife, B, is unfaithful, kills her and himself",
+      "text": "A discovers that his wife, B, is unfaithful, and kills her and himself.",
       "text_part2": "",
       "lead_ups": [
         "397",
@@ -16982,7 +16982,7 @@ const PLOTTO_DATA = {
     },
     "568d": {
       "id": "568d",
-      "text": "A, husband of B, attempts to kill B's lover, A-3. A-3, murderously assaulted by A, husband of B, slays him in self-defense",
+      "text": "A tries to kill A-3, the lover of his wife, B, and A-3 kills him in self-defense.",
       "text_part2": "",
       "lead_ups": [
         "503a",
@@ -17007,7 +17007,7 @@ const PLOTTO_DATA = {
     },
     "569": {
       "id": "569",
-      "text": "B's husband, A, is killed by A-5. B's husband, A, is killed by A-5; and A-5, through the law's delay and technicalities, escapes with only a light sentence. B invokes the Mosaic law in seeking revenge upon A-5 for the murder of her husband, A",
+      "text": "B's husband, A, is murdered by A-5, who gets off with a light sentence through legal delays and technicalities. B sets out to take her own revenge, an eye for an eye.",
       "text_part2": "",
       "lead_ups": [
         "730",
@@ -17029,7 +17029,7 @@ const PLOTTO_DATA = {
     },
     "570": {
       "id": "570",
-      "text": "B is the daughter of A and step-daughter of A's wife, SM-B. B seeks revenge upon her step-mother, SM-B, because she thinks SM-B has stolen the affections of her father, A, away from her",
+      "text": "B believes that her stepmother, SM-B, has stolen the affection of her father, A, and sets out for revenge.",
       "text_part2": "",
       "lead_ups": [
         "992",
@@ -17097,7 +17097,7 @@ const PLOTTO_DATA = {
     },
     "573a": {
       "id": "573a",
-      "text": "A and B, for certain reasons, keep their marriage a close secret. B's father, F-B, insists that B, already united to A by a secret marriage, shall marry A's rival in love, A-3",
+      "text": "A and B have married in secret, but B's father, F-B, insists that she marry A's rival, A-3.",
       "text_part2": "",
       "lead_ups": [
         "70",
@@ -17120,7 +17120,7 @@ const PLOTTO_DATA = {
     },
     "573b": {
       "id": "573b",
-      "text": "A, missing and supposed to be dead, returns secretly and finds his wife, B, married to A-3. A, discovering that his wife, B, dearly loves A-3, whom she has married thinking A to be dead, secretly goes away and takes himself out of her life",
+      "text": "A, missing and believed dead, returns secretly to find that his wife, B, has married A-3. Seeing that she dearly loves her new husband, he slips away and out of her life.",
       "text_part2": "",
       "lead_ups": [
         "572",
@@ -17162,7 +17162,7 @@ const PLOTTO_DATA = {
     },
     "574b": {
       "id": "574b",
-      "text": "A, husband of B, is in dire financial straits. A, and his wife, B, are compelled to live with A's mother, M-A, and avail themselves of her slender resources",
+      "text": "A is so badly off that he and his wife, B, have to move in with his mother, M-A, and live on what little she has.",
       "text_part2": "",
       "lead_ups": [
         "522",
@@ -17204,7 +17204,7 @@ const PLOTTO_DATA = {
     },
     "576a": {
       "id": "576a",
-      "text": "A suffers overwhelming sorrow because of the death of his wife, B. A's sorrow over the death of his wife, B, culminates in hallucination",
+      "text": "A is so overwhelmed by grief at the death of his wife, B, that he begins to hallucinate.",
       "text_part2": "",
       "lead_ups": [
         "567",
@@ -17225,7 +17225,7 @@ const PLOTTO_DATA = {
     },
     "576b": {
       "id": "576b",
-      "text": "A, mistakenly supposing his beloved wife, B, is dead, kills himself. B, discovering that her husband, A, is dead, commits suicide",
+      "text": "A kills himself, wrongly believing that his beloved wife, B, is dead, and when she learns of it, she takes her own life.",
       "text_part2": "",
       "lead_ups": [
         "49",
@@ -17242,7 +17242,7 @@ const PLOTTO_DATA = {
     },
     "577": {
       "id": "577",
-      "text": "A suffers remorse and overwhelming sorrow—remorse for broken vows, and sorrow because of the death of his dearly beloved wife, B. A, goaded by sorrow for the death of his wife, B, goes into seclusion",
+      "text": "Grieving the death of his beloved wife, B, and remorseful for having broken his vows to her, A withdraws from the world.",
       "text_part2": "",
       "lead_ups": [
         "55",
@@ -17286,7 +17286,7 @@ const PLOTTO_DATA = {
     },
     "578b": {
       "id": "578b",
-      "text": "A's wife, B, dies. B, A's wife, on her death bed, has A promise that he will marry B-3, B's best friend. B-3 loved A before he married B",
+      "text": "On her deathbed, A's wife, B, makes him promise to marry her best friend, B-3, who loved him before he married B.",
       "text_part2": "",
       "lead_ups": [
         "382",
@@ -17352,7 +17352,7 @@ const PLOTTO_DATA = {
     },
     "580": {
       "id": "580",
-      "text": "B is the wife of A, a friend of A-2's. A's friend, A-2, discovers that A's wife, B is a 'vamp'",
+      "text": "A-2 discovers that B, the wife of his friend, A, is a heartless flirt who preys on men.",
       "text_part2": "",
       "lead_ups": [
         "421",
@@ -17435,7 +17435,7 @@ const PLOTTO_DATA = {
     },
     "583b": {
       "id": "583b",
-      "text": "B, wife of A, is desperately in need of money for a certain purpose. A-3, a rejected lover of B's, promises to help B, wife of A, if she will come to his apartment for an interview",
+      "text": "B, wife of A, desperately needs money, and A-3, a suitor she once rejected, promises to help if she will come to his apartment to discuss it.",
       "text_part2": "",
       "lead_ups": [
         "532a",
@@ -17457,7 +17457,7 @@ const PLOTTO_DATA = {
     },
     "583c": {
       "id": "583c",
-      "text": "B, wife of A, is desperately in need of money for a certain purpose. B, wife of A, happens to meet an old lover, A-3, and is forced to borrow a sum of money from him",
+      "text": "B, wife of A, desperately needs money, and when she happens to meet an old flame, A-3, she is forced to borrow from him.",
       "text_part2": "",
       "lead_ups": [
         "458a",
@@ -17478,7 +17478,7 @@ const PLOTTO_DATA = {
     },
     "584a": {
       "id": "584a",
-      "text": "B, just married to A, discovers in a secret place her obituary notice (written by A?) the date of demise alone left blank",
+      "text": "Newly married to A, B finds her own obituary hidden away, with only the date of her death left blank. Did A write it?",
       "text_part2": "",
       "lead_ups": [
         "395",
@@ -17541,7 +17541,7 @@ const PLOTTO_DATA = {
     },
     "585b": {
       "id": "585b",
-      "text": "B, wife of A, is a butterfly of fashion. B, wife of A, must have rich clothes and luxurious surroundings in order to be happy",
+      "text": "B, wife of A, is a fashionable socialite who cannot be happy without expensive clothes and luxurious surroundings.",
       "text_part2": "",
       "lead_ups": [
         "488b",
@@ -17561,7 +17561,7 @@ const PLOTTO_DATA = {
     },
     "586": {
       "id": "586",
-      "text": "B believes that her husband, A, loves her less than he does a certain small statue, X, that stands on his desk",
+      "text": "B believes that her husband, A, loves a small statue, X, on his desk more than he loves her.",
       "text_part2": "",
       "lead_ups": [
         "1377b",
@@ -17586,7 +17586,7 @@ const PLOTTO_DATA = {
     },
     "587": {
       "id": "587",
-      "text": "B, the deceased wife of A, appears to a relative of A's and describes her mortal reactions to A's lack of affection for her",
+      "text": "The ghost of B, A's dead wife, appears to one of his relatives and describes how his lack of affection made her feel while she lived.",
       "text_part2": "",
       "lead_ups": [
         "537",
@@ -17607,7 +17607,7 @@ const PLOTTO_DATA = {
     },
     "588": {
       "id": "588",
-      "text": "B, dying, reveals to her husband, A, a closely guarded secret which he finds greatly perturbing",
+      "text": "On her deathbed, B reveals to her husband, A, a closely guarded secret that deeply disturbs him.",
       "text_part2": "",
       "lead_ups": [
         "376",
@@ -17631,7 +17631,7 @@ const PLOTTO_DATA = {
     },
     "589": {
       "id": "589",
-      "text": "B is convinced that her husband, A, has eloped with B-3",
+      "text": "B is convinced that her husband, A, has run off with B-3.",
       "text_part2": "",
       "lead_ups": [
         "540",
@@ -17805,7 +17805,7 @@ const PLOTTO_DATA = {
     },
     "594d": {
       "id": "594d",
-      "text": "B, wife of A, innocently commits a transgression. A, in order to save his wife, B, declares that he is guilty of a transgression committed by B",
+      "text": "B, wife of A, does wrong without meaning to, and he saves her by declaring that he is the guilty one.",
       "text_part2": "",
       "lead_ups": [
         "410",
@@ -17870,7 +17870,7 @@ const PLOTTO_DATA = {
     },
     "594g": {
       "id": "594g",
-      "text": "B uses her weird powers of mental telepathy in reshaping the destiny of an unhappily married couple, A-2 and B-2. B, having succeeded in reconciling A-2 and B-2, married and estranged from each other, discovers herself to be in love with A-2",
+      "text": "B uses her strange telepathic powers to reshape the destiny of A-2 and B-2, an estranged married couple, and after reconciling them finds that she is in love with A-2.",
       "text_part2": "",
       "lead_ups": [
         "475",
