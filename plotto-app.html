@@ -981,6 +981,14 @@
             .landing-columns { flex-direction: column; gap: 32px; }
             .landing-or-badge { position: static; transform: none; margin: 0 auto; }
         }
+        .home-heading { font-size: 18px; margin: 18px 0 8px; flex-shrink: 0; }
+        .home-list { display: flex; flex-direction: column; gap: 8px; flex-shrink: 0; }
+        .home-row { display: flex; align-items: center; justify-content: space-between; gap: 16px; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 10px 14px; }
+        .home-row h3 { font-size: 16px; margin: 0 0 2px; }
+        .home-row p { font-size: 14px; line-height: 1.5; margin: 0; color: var(--text); }
+        .home-row .btn { flex: none; }
+        .home-advice { flex-shrink: 0; margin: 0 0 16px; padding: 12px 16px 12px 36px; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); font-size: 14px; line-height: 1.6; }
+        .home-advice li { margin-bottom: 8px; }
         .landing-welcome p {
             color: var(--text-muted);
             font-size: 14px;
@@ -1029,32 +1037,18 @@
                 transform: translateY(0);
             }
         }
-        .tour-overlay {
-            position: fixed;
-            inset: 0;
-            background: rgba(0, 0, 0, 0.5);
-            z-index: 999;
-            display: none;
-            align-items: center;
-            justify-content: center;
-            backdrop-filter: blur(3px);
-        }
-        .tour-overlay.active {
-            display: flex;
-        }
-        .tour-box {
-            background: var(--bg-card);
-            border-radius: var(--radius);
-            padding: 28px 32px;
-            max-width: 480px;
-            box-shadow: 0 16px 48px rgba(0, 0, 0, 0.3);
-        }
+        .tour-overlay { position: fixed; inset: 0; z-index: 999; display: none; }
+        .tour-overlay.active { display: block; }
+        #tour-spot { position: fixed; border: 3px solid #fff; border-radius: 10px; box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.55); pointer-events: none; }
+        .tour-box { position: fixed; width: min(380px, calc(100vw - 24px)); max-height: calc(100vh - 24px); overflow-y: auto; background: var(--bg-card); border-radius: var(--radius); padding: 20px 22px; box-shadow: 0 16px 48px rgba(0, 0, 0, 0.3); }
+        .tour-actions { display: flex; gap: 8px; justify-content: flex-end; }
+        #tour-skip { margin-right: auto; }
         .tour-box h2 {
             margin-bottom: 6px;
             font-size: 20px;
         }
         .tour-box p {
-            color: var(--text-muted);
+            color: var(--text);
             margin-bottom: 14px;
             line-height: 1.6;
             font-size: 14px;
@@ -1074,10 +1068,6 @@
         }
         .tour-box .step-dot.active {
             background: var(--accent);
-        }
-        .tour-box .btn {
-            width: 100%;
-            justify-content: center;
         }
         .help-section {
             margin-bottom: 10px;
@@ -1436,11 +1426,16 @@
     <div id="added-popup" class="added-popup" role="status" hidden><span></span><button type="button"></button></div>
 
     <div id="tour" class="tour-overlay">
-        <div class="tour-box">
-            <h2 id="tour-title">🎭 Welcome to Plotto Studio</h2>
-            <div id="tour-body"><p>The Master Book of All Plots — reimagined for modern writers.</p></div>
+        <div id="tour-spot"></div>
+        <div class="tour-box" role="dialog" aria-modal="true" aria-labelledby="tour-title">
+            <h2 id="tour-title"></h2>
+            <div id="tour-body" aria-live="polite"></div>
             <div class="steps" id="tour-dots"></div>
-            <button class="btn btn-primary" id="tour-next">Next →</button>
+            <div class="tour-actions">
+                <button type="button" class="btn" id="tour-skip">Close</button>
+                <button type="button" class="btn" id="tour-back">← Back</button>
+                <button type="button" class="btn btn-primary" id="tour-next">Next →</button>
+            </div>
         </div>
     </div>
 
@@ -1462,6 +1457,7 @@
             <div class="sidebar-footer">
                 <button class="btn" id="theme-toggle-sidebar" title="Display (light/dark)"><span class="icon">🌙</span>Display</button>
                 <button class="btn" data-tab="saved" title="Saved plots"><span class="icon">💾</span>Saved</button>
+                <button class="btn" id="tour-rail-btn" title="Take the tour"><span class="icon">🎓</span>Tour</button>
                 <button class="btn" data-tab="help" title="Help"><span class="icon">❓</span>Help</button>
             </div>
         </div>
@@ -1498,29 +1494,53 @@
                 </div>
 
                 <p class="landing-shared-note">
-                    However you begin, nothing here is permanent — everything below stays exactly as
-                    editable as if you'd written it yourself. Both paths lead to the same place: a real
-                    first draft of your story's foundation, ready to react to and build on.
+                    <strong>The pane to the right is your Document. →</strong> As you make decisions, press
+                    <strong>Push to Document</strong> and they show up there. You can edit the text freely, then
+                    save it as an RTF document, a Word document or a PDF. Nothing here is permanent.
+                    <button type="button" class="btn btn-sm" id="home-tour-btn" style="margin-left:6px;">🎓 Take the tour</button>
                 </p>
 
-                <div class="landing-columns">
-                    <div class="landing-column">
-                        <h3>Build it yourself</h3>
-                        <p>Work through World, Genre, Plot, Characters, and Theme one at a time, each one a decision you make on purpose.</p>
-                        <div class="landing-cta-wrap">
-                            <button class="btn btn-primary" id="landing-start-btn">Start with your world</button>
-                        </div>
+                <h2 class="home-heading">What you can do here</h2>
+                <div class="home-list">
+                    <div class="home-row">
+                        <div><h3>🌍 World</h3><p>Choose the kind of world your story happens in, and jot down your own notes about it: places, rules, history, anything you want to remember.</p></div>
+                        <button type="button" class="btn btn-sm" data-go="world" aria-label="Start with World">Start here →</button>
                     </div>
-                    <div class="landing-or-badge">OR</div>
-                    <div class="landing-column">
-                        <h3>Let the tool take a first pass</h3>
-                        <p>Press this, and Plotto Studio picks a genre and a plot chain that actually go together, a world for it to take place in, names for your characters, and a theme — five real pieces, already in your Document.</p>
-                        <p>What it won't do: write who your characters are. Names are as far as it goes there — their descriptions stay entirely yours.</p>
-                        <div class="landing-cta-wrap">
-                            <button class="btn btn-primary" id="landing-doitforme-btn">✨ Do it for me</button>
-                        </div>
+                    <div class="home-row">
+                        <div><h3>🎭 Genre</h3><p>Pick the kind of story you’re telling. You’ll get a description you can reshape, plus real examples to compare.</p></div>
+                        <button type="button" class="btn btn-sm" data-go="genre" aria-label="Start with Genre">Start here →</button>
+                    </div>
+                    <div class="home-row">
+                        <div><h3>📝 Plot</h3><p>Build a plot from Cook’s 1,462 conflicts, or browse them yourself. Each one points to what could come before it and what could happen next.</p></div>
+                        <button type="button" class="btn btn-sm" data-go="builder" aria-label="Start with Plot">Start here →</button>
+                    </div>
+                    <div class="home-row">
+                        <div><h3>🧑‍🤝‍🧑 Characters</h3><p>Name your people, tick their traits and add your own notes. Every character starts with a random description to react to.</p></div>
+                        <button type="button" class="btn btn-sm" data-go="names" aria-label="Start with Characters">Start here →</button>
+                    </div>
+                    <div class="home-row">
+                        <div><h3>💭 Theme</h3><p>Say what a character believes at the start, what happens, and what they come to realize.</p></div>
+                        <button type="button" class="btn btn-sm" data-go="theme" aria-label="Start with Theme">Start here →</button>
+                    </div>
+                    <div class="home-row">
+                        <div><h3>📈 Structure</h3><p>See where your plot beats fall on one of six story shapes, then think through your ending.</p></div>
+                        <button type="button" class="btn btn-sm" data-go="structure" aria-label="Start with Structure">Start here →</button>
+                    </div>
+                    <div class="home-row">
+                        <div><h3>✨ Do it for me</h3><p>Stuck, or just curious? Get a whole first pass, then change whatever you like.</p></div>
+                        <button type="button" class="btn btn-sm" data-go="doitforme" aria-label="Start with Do it for me">Start here →</button>
                     </div>
                 </div>
+
+                <h2 class="home-heading">Writing advice from Cook</h2>
+                <ol class="home-advice">
+                    <li><strong>Start with the story.</strong> Open where something is already happening, and catch your reader in the first sentence if you can. Skip the long run-up; a short story has no words to waste.</li>
+                    <li><strong>Give your hero a want and an obstacle.</strong> A wish alone isn’t a story, and neither is a problem alone. Conflict starts when the two collide, and suspense lasts as long as the outcome is in doubt.</li>
+                    <li><strong>Treat each conflict as a suggestion.</strong> If a conflict mentions a telegram, your story doesn’t need one. Keep the idea underneath and swap in details from your own experience.</li>
+                    <li><strong>Let actions show character.</strong> Decide what happens, then let your people reveal themselves in how they handle it. One act often says more than a paragraph of description.</li>
+                    <li><strong>Keep your style simple.</strong> Choose plain words over fancy ones. What’s clear to you may not be clear to your reader, so check.</li>
+                    <li><strong>Be yourself.</strong> Don’t copy another writer’s style. Your own comes with practice.</li>
+                </ol>
             </div>
 
             <!-- DO IT FOR ME -->
@@ -1702,6 +1722,11 @@
                 <div class="card" style="margin-top:12px;">
                     <div class="card-title" id="world-selected-title">No world type selected yet</div>
                     <textarea id="world-description" rows="8" style="width:100%;margin-top:8px;font-family:var(--font);font-size:14px;line-height:1.6;padding:10px 12px;" placeholder="Select a world type above, or choose &quot;A World of My Own Making&quot; to start blank." oninput="saveWorldState()"></textarea>
+                </div>
+                <div class="card" style="margin-top:12px;flex-shrink:0;">
+                    <div class="flex-between"><span class="card-title">Your World Notes</span><button class="btn btn-sm" id="world-notes-push">📄 Push Notes to Document</button></div>
+                    <p class="text-xs text-muted">Anything beyond the description: places, rules, history, stray ideas. You don’t have to pick a world type, and your notes are saved as you type.</p>
+                    <textarea id="world-notes" rows="6" style="width:100%;margin-top:8px;font-family:var(--font);font-size:14px;line-height:1.6;padding:10px 12px;" oninput="saveWorldNotes(this.value)"></textarea>
                 </div>
             </div>
 
@@ -1905,7 +1930,7 @@
 
             <!-- HELP -->
             <div class="tab-content" id="tab-help">
-                <div class="main-header"><h2>❓ Help & Overview</h2><div class="actions"><button class="btn btn-sm" id="tour-toggle-sidebar">🎓 Restart Tour</button></div></div>
+                <div class="main-header"><h2>❓ Help & Overview</h2><div class="actions"><button class="btn btn-sm" id="tour-toggle-sidebar">🎓 Take the Tour</button></div></div>
                 <div class="help-section"><h3>🎯 What is Plotto Studio?</h3><p>A digital reimagining of William Wallace Cook's <em>Plotto</em> (1928). All 1,462 original conflicts, reorganized into a friendly, modern tool.</p></div>
                 <div class="help-section"><h3>📝 Plot Builder</h3><p>Select A, B, and C clauses to create a Masterplot. Browse conflicts and build a plot chain. All conflicts use your character names.</p></div>
                 <div class="help-section"><h3>🩺 Plot Doctor</h3><p>Describe your problem. The Doctor searches the conflict database for solutions tailored to your situation.</p></div>
@@ -2251,7 +2276,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             loadDocumentState();
             setupEventListeners();
             applyTheme();
-            if (state.aChain.length === 0 && state.masterplot.a === null) {
+            if (!state.tourSeen && state.aChain.length === 0 && state.masterplot.a === null) {
                 setTimeout(() => showTour(), 500);
             }
         }
@@ -3067,6 +3092,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             `).join('');
             document.getElementById('world-selected-title').textContent = state.world.type ? state.world.type : 'No world type selected yet';
             document.getElementById('world-description').value = state.world.description || '';
+            document.getElementById('world-notes').value = state.world.notes || '';
         }
 
         function selectWorldType(name) {
@@ -3088,8 +3114,40 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                 showToast('Choose a world type first.');
                 return;
             }
-            const html = `<h3>${state.world.type}</h3><p>${escapeHtmlAttr(state.world.description || '').replace(/\n/g, '<br>')}</p>`;
-            pushToDocumentSection('World', html);
+            pushWorldPart('description', `<h3>${state.world.type}</h3><p>${escapeHtmlAttr(state.world.description || '').replace(/\n/g, '<br>')}</p>`);
+        }
+
+        function saveWorldNotes(value) {
+            state.world.notes = value;
+            saveState();
+        }
+
+        function pushWorldNotes() {
+            const notes = (state.world.notes || '').trim();
+            if (!notes) {
+                showToast('Type some notes first.');
+                return;
+            }
+            pushWorldPart('notes', `<h3>World Notes</h3><p>${escapeHtmlAttr(notes).replace(/\n/g, '<br>')}</p>`);
+        }
+
+        // The World section holds the description and the notes; pushing one keeps the other.
+        function pushWorldPart(part, html) {
+            loadDocumentState();
+            let node = document.querySelector('#doc-editor h2[data-doc-section="World"]');
+            const current = document.createElement('div');
+            while (node && (node = node.nextSibling) && !(node.nodeType === 1 && node.hasAttribute('data-doc-section'))) {
+                current.appendChild(node.cloneNode(true));
+            }
+            if (/Not yet added\. Push from the World tab/.test(current.textContent)) current.innerHTML = '';
+            const oldNotes = current.querySelector('[data-world-notes]');
+            const notes = oldNotes ? oldNotes.outerHTML : '';
+            if (oldNotes) oldNotes.remove();
+            const description = current.innerHTML.trim();
+            const replacing = part === 'notes' ? notes : description;
+            if (replacing && !skipDocConfirm && !confirm(`This will replace the world ${part} already in your Document. Continue?`)) return;
+            const ok = replaceDocSection('World', part === 'notes' ? description + `<div data-world-notes>${html}</div>` : html + notes);
+            showToast(ok ? `Pushed your world ${part} to the Document.` : 'Could not find that section in the Document.');
         }
 
         // ------------------------------------------------------------
@@ -5412,36 +5470,62 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         }
 
         let tourStep = 0;
+        const rail = tab => `[data-tab="${tab}"]`;
         const tourSteps = [
-            { title: '🎭 Welcome to Plotto Studio', content: 'The Master Book of All Plots — reimagined for modern writers.' },
-            { title: '🏠 Getting Started', content: 'Choose your path. Whether you\'re starting fresh, stuck, or just need inspiration, there\'s a button for you.' },
-            { title: '📝 Plot Builder', content: 'Build A-Plot and B-Plot. Select Masterplot clauses, browse conflicts, and build your story.' },
-            { title: '📛 Name Generator & 💡 Brainstorm', content: 'Generate names from various origins. Use Brainstorm for random conflicts and free writing.' },
-            { title: '💾 Saved Plots', content: 'Save your plots, character maps, and notes. All data is stored locally in your browser.' }
+            { tab: 'landing', title: 'Welcome to Plotto Studio', content: 'A quick walk through the app. You can close it at any time and come back with the Tour button.' },
+            { tab: 'doitforme', at: rail('doitforme'), title: '✨ Do it for me', content: 'One click gives you a whole first draft to react to. You are asked once before anything is replaced.' },
+            { tab: 'world', at: rail('world'), title: '🌍 World', content: 'Pick the kind of world your story happens in, and keep your own notes about it.' },
+            { tab: 'genre', at: rail('genre'), title: '🎭 Genre', content: 'Pick the kind of story, then reshape the description to fit yours.' },
+            { tab: 'builder', at: rail('builder'), title: '📝 Plot', content: 'Build your plot from Cook’s conflicts, or browse them and add the ones you like.' },
+            { tab: 'names', at: rail('names'), title: '🧑‍🤝‍🧑 Characters', content: 'Change names, tick traits and add notes.' },
+            { tab: 'theme', at: rail('theme'), title: '💭 Theme', content: 'Say what a character comes to learn. You can edit or remove themes at any time.' },
+            { tab: 'structure', at: rail('structure'), title: '📈 Structure', content: 'Choose a story shape and see where your plot beats fall on it.' },
+            { tab: 'landing', at: '.document-panel', title: '📄 Your Document', content: 'When you push your decisions, they show up in this pane. Edit them here, then export to an RTF document, a Word document or PDF.' },
+            { tab: 'landing', at: rail('saved'), title: '💾 Saved', content: 'Save your plots and come back to them. They are stored in this browser.' },
+            { tab: 'landing', at: rail('help'), title: '❓ Help', content: 'A short explanation of the tools, if you get stuck.' }
         ];
 
         function showTour() {
-            const overlay = document.getElementById('tour');
-            overlay.classList.add('active');
+            document.getElementById('split-container').classList.remove('doc-collapsed');
+            document.getElementById('tour').classList.add('active');
             tourStep = 0;
             updateTour();
         }
 
         function updateTour() {
             const step = tourSteps[tourStep];
+            switchTab(step.tab);
             document.getElementById('tour-title').textContent = step.title;
             document.getElementById('tour-body').innerHTML = `<p>${step.content}</p>`;
+            document.getElementById('tour-dots').innerHTML = tourSteps
+                .map((_, i) => `<span class="step-dot${i === tourStep ? ' active' : ''}"></span>`).join('');
+            document.getElementById('tour-back').style.visibility = tourStep ? '' : 'hidden';
+            document.getElementById('tour-next').textContent = tourStep === tourSteps.length - 1 ? 'Finish' : 'Next →';
+            placeTour();
+            document.getElementById('tour-next').focus();
+        }
 
-            const dots = document.getElementById('tour-dots');
-            dots.innerHTML = '';
-            for (let i = 0; i < tourSteps.length; i++) {
-                const dot = document.createElement('span');
-                dot.className = 'step-dot' + (i === tourStep ? ' active' : '');
-                dots.appendChild(dot);
+        // Ring the part being described and set the box beside it
+        function placeTour() {
+            if (!document.getElementById('tour').classList.contains('active')) return;
+            const step = tourSteps[tourStep];
+            const spot = document.getElementById('tour-spot');
+            const box = document.querySelector('.tour-box');
+            const target = step.at && document.querySelector(step.at);
+            const r = target && target.getBoundingClientRect();
+            const w = box.offsetWidth, h = box.offsetHeight, W = window.innerWidth, H = window.innerHeight;
+            const clamp = (v, max) => Math.max(12, Math.min(v, max - 12));
+            let left = (W - w) / 2, top = (H - h) / 2;
+            if (r && r.width) {
+                Object.assign(spot.style, { left: r.left - 4 + 'px', top: r.top - 4 + 'px', width: r.width + 2 + 'px', height: r.height + 2 + 'px', borderWidth: '3px' });
+                if (r.right + 16 + w < W) { left = r.right + 16; top = r.top; }
+                else if (r.left - 16 - w > 0) { left = r.left - 16 - w; top = r.top + 40; }
+                else { top = r.top > H / 2 ? r.top - h - 16 : r.bottom + 16; }
+            } else {
+                Object.assign(spot.style, { left: '50%', top: '50%', width: '0px', height: '0px', borderWidth: '0px' });
             }
-
-            const btn = document.getElementById('tour-next');
-            btn.textContent = tourStep === tourSteps.length - 1 ? '✨ Get Started' : 'Next →';
+            box.style.left = clamp(left, W - w) + 'px';
+            box.style.top = clamp(top, H - h) + 'px';
         }
 
         function nextTour() {
@@ -5449,8 +5533,22 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                 tourStep++;
                 updateTour();
             } else {
-                document.getElementById('tour').classList.remove('active');
+                endTour();
             }
+        }
+
+        function prevTour() {
+            if (tourStep > 0) {
+                tourStep--;
+                updateTour();
+            }
+        }
+
+        function endTour() {
+            document.getElementById('tour').classList.remove('active');
+            state.tourSeen = true;
+            saveState();
+            switchTab('landing');
         }
 
         // Maps a tab id to the CSS variable pair that colors its main panel
@@ -5566,8 +5664,16 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             document.getElementById('output-push-doc').addEventListener('click', pushPlotToDocument);
             document.getElementById('world-push-doc').addEventListener('click', pushWorldToDocument);
             document.getElementById('genre-push-doc').addEventListener('click', pushGenreToDocument);
-            document.getElementById('landing-start-btn').addEventListener('click', function() { switchTab('world'); });
-            document.getElementById('landing-doitforme-btn').addEventListener('click', doItForMe);
+            document.querySelectorAll('[data-go]').forEach(b => b.addEventListener('click', () => switchTab(b.dataset.go)));
+            document.getElementById('home-tour-btn').addEventListener('click', showTour);
+            document.getElementById('tour-rail-btn').addEventListener('click', showTour);
+            document.getElementById('tour-back').addEventListener('click', prevTour);
+            document.getElementById('tour-skip').addEventListener('click', endTour);
+            document.getElementById('world-notes-push').addEventListener('click', pushWorldNotes);
+            window.addEventListener('resize', placeTour);
+            document.addEventListener('keydown', e => {
+                if (e.key === 'Escape' && document.getElementById('tour').classList.contains('active')) endTour();
+            });
             document.getElementById('doitforme-run-btn').addEventListener('click', doItForMe);
             document.querySelectorAll('.plot-subnav-link').forEach(el => {
                 el.addEventListener('click', function(e) {
