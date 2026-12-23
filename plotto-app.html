@@ -1415,6 +1415,13 @@
         #structure-beats-list, #tab-structure textarea, #tab-structure input { font-size: 1rem !important; line-height: 1.5; color: var(--text); }
         #structure-beats-list ol { padding-left: 1.5em; }
         #tab-structure .text-xs, #structure-beats-list em { font-size: 13px; color: var(--text-muted); }
+        #shape-picker { display: grid; grid-template-columns: repeat(auto-fit, minmax(105px, 1fr)); gap: 8px; margin-bottom: 8px; }
+        .shape-btn { display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 8px 4px; border: 1px solid #999; border-radius: 6px; background: #fff; color: #222; font-family: var(--font); cursor: pointer; }
+        .shape-btn[aria-pressed="true"] { border: 3px solid #222; padding: 6px 2px; }
+        .shape-btn svg { width: 80px; height: 24px; }
+        .shape-name { font-size: 14px; font-weight: 600; }
+        .shape-move, .shape-star { font-size: 12px; }
+        .shape-star { font-weight: 600; }
         .browser-heading { font-size: 15px; margin: 8px 10px 4px; }
     </style>
 </head>
@@ -1766,10 +1773,18 @@
                     <button class="btn btn-sm" id="structure-push-doc">📄 Push to Document</button>
                 </div></div>
                 <div class="card card-compact mb-8">
-                    <p class="text-xs text-muted">Maps your current A-Plot and B-Plot chain onto the classic dramatic arc. Generate a plot in the Plot Builder first if this looks empty.</p>
+                    <p class="text-xs text-muted">Pick a story shape to see where your A-Plot beats fall on it. Up means things are going well for your hero; down means badly. Generate a plot in the Plot Builder first if this looks empty.</p>
+                </div>
+                <div class="card card-compact mb-8">
+                    <div class="card-title">Story Shape</div>
+                    <div id="shape-picker"></div>
+                    <p class="text-xs text-muted" id="shape-fit"></p>
                 </div>
                 <div class="card">
-                    <svg id="structure-svg" viewBox="0 0 680 200" style="width:100%;height:auto;display:block;"></svg>
+                    <svg id="structure-svg" viewBox="0 0 680 210" style="width:100%;height:auto;display:block;"></svg>
+                    <p class="text-xs text-muted">Suspense grows with the conflict and ends once the climax settles whether your hero wins or loses.</p>
+                    <p class="text-xs text-muted">Writing a short story? Cook suggests a main conflict, one leading up to it and one carrying it to the end: try <strong>What came before</strong> and <strong>What could happen next</strong> in the Conflict Browser. In a novel, let the smaller situations build toward one crisis.</p>
+                    <p class="text-xs text-muted">The six shapes come from a University of Vermont study led by Andrew Reagan.</p>
                 </div>
                 <div class="card card-compact" style="margin-top:12px;">
                     <div class="card-title">Beats</div>
@@ -2146,6 +2161,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             aChainCandidate: null, // manual mode: the current shuffled beat awaiting a save/skip decision
             characterDescriptions: {},
             themes: [],
+            structureShape: null,
             denouement: { must: '', cannot: '', characterEndings: {}, wishlist: '' }
         };
 
@@ -2803,7 +2819,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                     id: outlineRowId(),
                     source: 'plotto',
                     text: replaceSymbols(c.text),
-                    isClimax: i === state.aChain.length - 1,
+                    isClimax: i === climaxIndex(state.aChain.length),
                     eventIdea: '',
                     themeNotes: ''
                 });
@@ -3704,19 +3720,134 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         // capturing the diagram itself as an image is a separate,
         // deferred task, not part of this pass.
 
+        // Points are [x, y] in the 680x210 viewBox; a smaller y means better fortune.
+        const STORY_SHAPES = [
+            { id: 'rags', name: 'Rags to Riches', move: 'rise', ends: 'up', turn: 520, pts: [[40,165],[640,42]] },
+            { id: 'riches', name: 'Riches to Rags', move: 'fall', ends: 'down', turn: 520, pts: [[40,42],[640,165]] },
+            { id: 'hole', name: 'Man in a Hole', move: 'fall, then rise', ends: 'up', turn: 340, pts: [[40,60],[340,165],[640,42]] },
+            { id: 'icarus', name: 'Icarus', move: 'rise, then fall', ends: 'down', turn: 340, pts: [[40,165],[340,42],[640,165]] },
+            { id: 'cinderella', name: 'Cinderella', move: 'rise, fall, rise', ends: 'up', turn: 420, pts: [[40,165],[230,60],[420,150],[640,42]] },
+            { id: 'oedipus', name: 'Oedipus', move: 'fall, rise, fall', ends: 'down', turn: 440, pts: [[40,70],[230,160],[440,45],[640,165]] }
+        ];
+        const C_ENDS_DOWN = ['1', '4', '6'];
+        const C_ENDS_OPEN = ['13', '15'];
+
+        function currentShape() {
+            return STORY_SHAPES.find(s => s.id === state.structureShape) || STORY_SHAPES.find(s => s.id === 'icarus');
+        }
+
+        function shapePath(pts) {
+            return pts.slice(1).reduce((d, p, i) => {
+                const q = pts[i], m = (q[0] + p[0]) / 2;
+                return `${d} C ${m} ${q[1]}, ${m} ${p[1]}, ${p[0]} ${p[1]}`;
+            }, `M${pts[0][0]} ${pts[0][1]}`);
+        }
+
+        function shapeY(pts, x) {
+            let i = 1;
+            while (i < pts.length - 1 && x > pts[i][0]) i++;
+            const [x0, y0] = pts[i - 1], [x1, y1] = pts[i], m = (x0 + x1) / 2;
+            let lo = 0, hi = 1, t = 0.5;
+            for (let k = 0; k < 30; k++) {
+                t = (lo + hi) / 2;
+                const u = 1 - t;
+                const bx = u*u*u*x0 + 3*u*u*t*m + 3*u*t*t*m + t*t*t*x1;
+                if (bx < x) lo = t; else hi = t;
+            }
+            const u = 1 - t;
+            return (u*u*u + 3*u*u*t) * y0 + (3*u*t*t + t*t*t) * y1;
+        }
+
+        function beatX(i, n) {
+            return 40 + 600 * (i + 1) / (n + 1);
+        }
+
+        // The climax is the A-Plot beat nearest the shape's turning point.
+        function climaxIndex(n) {
+            const turn = currentShape().turn;
+            let best = 0;
+            for (let i = 1; i < n; i++) {
+                if (Math.abs(beatX(i, n) - turn) < Math.abs(beatX(best, n) - turn)) best = i;
+            }
+            return best;
+        }
+
+        function chooseShape(id) {
+            state.structureShape = id;
+            const rows = (state.outline || []).filter(r => r.source === 'plotto');
+            const climax = climaxIndex(state.aChain.length);
+            if (state.aChain.length > 0 && rows.length > climax) {
+                rows.forEach((r, i) => { r.isClimax = i === climax; });
+            }
+            saveState();
+            renderStructureDiagram();
+            renderStructureBeats();
+            const btn = document.querySelector(`.shape-btn[data-shape="${id}"]`);
+            if (btn) btn.focus();
+        }
+
+        function renderShapePicker() {
+            const c = state.masterplot.c ? String(state.masterplot.c) : null;
+            const ends = !c || C_ENDS_OPEN.includes(c) ? null : (C_ENDS_DOWN.includes(c) ? 'down' : 'up');
+            document.getElementById('shape-picker').innerHTML = STORY_SHAPES.map(s => {
+                const on = s.id === currentShape().id;
+                return `<button type="button" class="shape-btn" data-shape="${s.id}" aria-pressed="${on}" onclick="chooseShape('${s.id}')">
+                    <svg viewBox="20 25 640 160" aria-hidden="true"><path d="${shapePath(s.pts)}" fill="none" stroke="currentColor" stroke-width="14" stroke-linecap="round"/></svg>
+                    <span class="shape-name">${s.name}</span>
+                    <span class="shape-move">${s.move}</span>
+                    ${s.ends === ends ? '<span class="shape-star">★ fits your ending</span>' : ''}
+                </button>`;
+            }).join('');
+            document.getElementById('shape-fit').textContent = !c
+                ? 'Pick a C clause in the Plot Builder to see which shapes fit your ending.'
+                : (ends ? '★ marks the shapes that end the way your C clause does. You can pick any of the six.' : 'Your C clause leaves the ending open, so any shape can fit.');
+        }
+
+        // A label or number on a white background, so the curve never runs through it.
+        function svgTag(x, y, text) {
+            const w = text.length * 6.8 + 12;
+            x = Math.max(w / 2 + 2, Math.min(678 - w / 2, x));
+            return `<rect x="${x - w / 2}" y="${y - 10}" width="${w}" height="20" rx="4" fill="#fff" stroke="#777"/>
+                <text x="${x}" y="${y + 4}" text-anchor="middle" font-size="12" fill="#222">${text}</text>`;
+        }
+
         function renderStructureDiagram() {
+            renderShapePicker();
+            const shape = currentShape();
+            const pts = shape.pts;
+            const n = state.aChain.length;
+            const climax = n ? climaxIndex(n) : -1;
+            const climaxX = n ? beatX(climax, n) : shape.turn;
+            const climaxY = shapeY(pts, climaxX);
+            const climaxTagY = climaxY > 130 ? climaxY + 26 : climaxY - 24;
+
+            let out = `<path d="${shapePath(pts)}" fill="none" stroke="var(--text)" stroke-width="2"/>`;
+            const first = pts[0], last = pts[pts.length - 1];
+            [first, last].forEach(p => { out += `<circle cx="${p[0]}" cy="${p[1]}" r="4" fill="var(--text)"/>`; });
+
+            pts.slice(1).forEach((p, i) => {
+                const q = pts[i];
+                const rising = p[1] < q[1];
+                const x = (q[0] + p[0]) / 2 + (rising ? -60 : 60);
+                const y = (q[1] + p[1]) / 2 - 18;
+                out += svgTag(x, y, rising ? 'Rising Action' : 'Falling Action');
+            });
+            out += svgTag(first[0], first[1] > 100 ? first[1] + 24 : first[1] - 24, 'Exposition');
+            out += svgTag(last[0], last[1] > 100 ? last[1] + 24 : last[1] - 24, 'Resolution');
+            out += svgTag(climaxX, climaxTagY, 'Climax');
+
+            for (let i = 0; i < n; i++) {
+                const x = beatX(i, n), y = shapeY(pts, x), top = i === climax;
+                const r = n > 14 ? 8 : 11;
+                out += `<circle cx="${x}" cy="${y}" r="${r}" fill="${top ? '#222' : '#fff'}" stroke="${top ? '#fff' : '#222'}" stroke-width="1.5"/>
+                    <text x="${x}" y="${y + 4}" text-anchor="middle" font-size="${n > 14 ? 10 : 12}" font-weight="600" fill="${top ? '#fff' : '#222'}">${i + 1}</text>`;
+            }
+            if (!n) out += `<circle cx="${climaxX}" cy="${climaxY}" r="4" fill="var(--text)"/>`;
+
             const svg = document.getElementById('structure-svg');
-            svg.innerHTML = `
-                <path d="M40 160 C 160 160, 220 30, 340 30 C 460 30, 520 160, 640 160" fill="none" stroke="var(--text)" stroke-width="2"/>
-                <circle cx="40" cy="160" r="4" fill="var(--text)"/>
-                <circle cx="340" cy="30" r="4" fill="var(--text)"/>
-                <circle cx="640" cy="160" r="4" fill="var(--text)"/>
-                <text x="40" y="180" text-anchor="middle" font-size="12" fill="var(--text-muted)">Exposition</text>
-                <text x="165" y="80" text-anchor="end" font-size="12" fill="var(--text-muted)">Rising Action</text>
-                <text x="340" y="18" text-anchor="middle" font-size="13" font-weight="600" fill="var(--text)">Climax</text>
-                <text x="515" y="80" text-anchor="start" font-size="12" fill="var(--text-muted)">Falling Action</text>
-                <text x="640" y="180" text-anchor="middle" font-size="12" fill="var(--text-muted)">Resolution</text>
-            `;
+            svg.setAttribute('role', 'img');
+            svg.setAttribute('aria-label', `${shape.name} story shape: ${shape.move}`);
+            svg.innerHTML = out;
         }
 
         function renderStructureBeats() {
@@ -3731,27 +3862,22 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
 
             html += `<div style="margin-bottom:10px;"><strong>Central Conflict</strong><div>${escapeHtmlAttr(bClauseText) || '<em class="text-muted">Not set — pick a B clause in the Plot Builder.</em>'}</div></div>`;
 
+            const shape = currentShape();
+            html += `<div style="margin-bottom:10px;"><strong>Story Shape</strong><div>${shape.name}: ${shape.move}</div></div>`;
+
+            const beat = id => CONFLICT_MAP[id] ? escapeHtmlAttr(replaceSymbols(CONFLICT_MAP[id].text)) : '';
             if (state.aChain.length > 0) {
-                const rising = state.aChain.slice(0, -1);
-                const climax = state.aChain[state.aChain.length - 1];
-                if (rising.length > 0) {
-                    html += `<div style="margin-bottom:10px;"><strong>Rising Action</strong><ol>`;
-                    rising.forEach(id => {
-                        const c = CONFLICT_MAP[id];
-                        if (c) html += `<li>${escapeHtmlAttr(replaceSymbols(c.text))}</li>`;
-                    });
-                    html += `</ol></div>`;
-                }
-                const climaxConflict = CONFLICT_MAP[climax];
-                html += `<div style="margin-bottom:10px;"><strong>Climax</strong><div>${climaxConflict ? escapeHtmlAttr(replaceSymbols(climaxConflict.text)) : ''}</div></div>`;
+                const climax = climaxIndex(state.aChain.length);
+                html += `<div style="margin-bottom:10px;"><strong>A-Plot</strong><ol>`;
+                state.aChain.forEach((id, i) => {
+                    html += `<li>${i === climax ? '<strong>Climax:</strong> ' : ''}${beat(id)}</li>`;
+                });
+                html += `</ol></div>`;
             }
 
             if (state.bChain.length > 0) {
-                html += `<div style="margin-bottom:10px;"><strong>Falling Action</strong><ol>`;
-                state.bChain.forEach(id => {
-                    const c = CONFLICT_MAP[id];
-                    if (c) html += `<li>${escapeHtmlAttr(replaceSymbols(c.text))}</li>`;
-                });
+                html += `<div style="margin-bottom:10px;"><strong>B-Plot</strong><ol>`;
+                state.bChain.forEach(id => { html += `<li>${beat(id)}</li>`; });
                 html += `</ol></div>`;
             }
 
@@ -4975,6 +5101,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                 characters: { ...state.characters },
                 aChain: [...state.aChain],
                 bChain: [...state.bChain],
+                structureShape: state.structureShape,
                 notes: document.getElementById('brainstorm-freewrite')?.value || '',
                 created: new Date().toISOString(),
                 updated: new Date().toISOString()
@@ -5024,6 +5151,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             }
             state.aChain = plot.aChain ? [...plot.aChain] : [];
             state.bChain = plot.bChain ? [...plot.bChain] : [];
+            state.structureShape = plot.structureShape || null;
             if (plot.masterplot) {
                 state.masterplot = { ...plot.masterplot };
                 if (plot.masterplot.a) document.getElementById('builder-a').value = plot.masterplot.a;
