@@ -715,7 +715,7 @@ const PLOTTO_DATA = {
     "1f": {
       "id": "1f",
       "text": "A is in love with B, who's devoted to her scientific work.",
-      "text_part2": "A, who knows nothing about science, pretends to be doing research of his own.",
+      "text_part2": "A, who knows nothing about science, pretends to be doing scientific research.",
       "lead_ups": [
         "230",
         "1060",
@@ -806,7 +806,7 @@ const PLOTTO_DATA = {
     "2b": {
       "id": "2b",
       "text": "A, a fugitive from the law living under a false name, falls in love with B.",
-      "text_part2": "A, secretly involved in a scheme of his own, falls for B, who turns out to be running a scheme of her own as well.",
+      "text_part2": "A, secretly involved in a scheme of his own, falls for B, who turns out to be running a scheme of her own.",
       "lead_ups": [
         "1146",
         "1175a",
@@ -1701,7 +1701,7 @@ const PLOTTO_DATA = {
     },
     "20b": {
       "id": "20b",
-      "text": "A meets B while pursuing a scheme of his own, and the sharp-eyed B spots a flaw in his story. It turns out B is caught up in a scheme of her own too, which raises A's suspicions.",
+      "text": "A meets B while pursuing a secret scheme, and the sharp-eyed B spots a flaw in his story. It turns out B is caught up in a scheme too, which raises A's suspicions.",
       "text_part2": "Though each is tangled up in their own deception, A and B are drawn to each other and fall in love.",
       "lead_ups": [
         "1148a",
@@ -7378,7 +7378,7 @@ const PLOTTO_DATA = {
     },
     "221a": {
       "id": "221a",
-      "text": "A, in love with B, is persuaded by his friend, A-2, that it's unwise, and he gives her up.",
+      "text": "A, in love with B, is persuaded by his friend, A-2, that loving her is unwise, and he gives her up.",
       "text_part2": "",
       "lead_ups": [
         "24a",
@@ -10736,7 +10736,7 @@ const PLOTTO_DATA = {
     },
     "346": {
       "id": "346",
-      "text": "B, an outsider to A's community, rescues him and falls in love with him. But A is engaged to B-3, one of his own. He tells B he'll return but never does, and marries B-3.",
+      "text": "B, an outsider to A's community, rescues him and falls in love with him. But A is engaged to B-3, a woman from his community. He tells B he'll return but never does, and marries B-3.",
       "text_part2": "",
       "lead_ups": [
         "23a",
@@ -11201,7 +11201,7 @@ const PLOTTO_DATA = {
     },
     "362": {
       "id": "362",
-      "text": "A and B are in love, but their families are bitter enemies. They elope, pursued by both families, and are plunged into danger. A heroically rescues B in front of their horrified relatives, and the act reconciles the families, letting them marry.",
+      "text": "A and B are in love, but their families are bitter enemies. They run away together, pursued by both families, and are plunged into danger. A heroically rescues B in front of their horrified relatives, and the act reconciles the families, letting them marry.",
       "text_part2": "",
       "lead_ups": [
         "70",
@@ -18524,7 +18524,7 @@ const PLOTTO_DATA = {
     },
     "620": {
       "id": "620",
-      "text": "A loses his job because he neglects his duties to chase an ambition of his own.",
+      "text": "A neglects his work to chase a personal ambition, and loses his job.",
       "text_part2": "",
       "lead_ups": [
         "113",
@@ -23081,7 +23081,7 @@ const PLOTTO_DATA = {
     },
     "809": {
       "id": "809",
-      "text": "A helps A-5 with a certain venture, not knowing that A-5 is a crook.",
+      "text": "A helps A-5 with a business scheme, not knowing that A-5 is a crook.",
       "text_part2": "",
       "lead_ups": [
         "599",
@@ -23452,7 +23452,7 @@ const PLOTTO_DATA = {
     },
     "821": {
       "id": "821",
-      "text": "A's son, SN, is arrested for a crime. In trying to save him, A gets caught up in an ugly complication of his own.",
+      "text": "A's son, SN, is arrested for a crime. In trying to save him, A lands in serious trouble himself.",
       "text_part2": "",
       "lead_ups": [
         "623",
@@ -25620,7 +25620,7 @@ const PLOTTO_DATA = {
     },
     "909": {
       "id": "909",
-      "text": "B opposes a dishonorable scheme of her brother, BR-B, and unwittingly brings about his death. She dies heartbroken, a victim of her own high ideals.",
+      "text": "B opposes a dishonorable scheme of her brother, BR-B, and unwittingly brings about his death. She dies heartbroken, a victim of her high principles.",
       "text_part2": "",
       "lead_ups": [
         "649",
@@ -25995,7 +25995,7 @@ const PLOTTO_DATA = {
     },
     "922b": {
       "id": "922b",
-      "text": "A, once idealistic, loses his ideals in the face of misfortune and becomes an outcast and a wanderer.",
+      "text": "Misfortune destroys A's principles, and the once idealistic man becomes an outcast and a wanderer.",
       "text_part2": "",
       "lead_ups": [
         "158",
@@ -26050,7 +26050,7 @@ const PLOTTO_DATA = {
     },
     "924b": {
       "id": "924b",
-      "text": "A, wealthy and devoted to a life of luxurious leisure, meets with an experience that challenges his ideal.",
+      "text": "A, wealthy and devoted to a life of luxurious leisure, meets with an experience that makes him question what really matters.",
       "text_part2": "",
       "lead_ups": [
         "898",
@@ -26323,7 +26323,7 @@ const PLOTTO_DATA = {
     },
     "937": {
       "id": "937",
-      "text": "A believes he is morally superior until he is stranded in a brutal, isolated place, where weakness creeps in and every day tests his ideals.",
+      "text": "A believes he is morally superior until he is stranded in a brutal, isolated place, where weakness creeps in and every day tests his principles.",
       "text_part2": "",
       "lead_ups": [
         "687",
@@ -26440,7 +26440,7 @@ const PLOTTO_DATA = {
     },
     "943a": {
       "id": "943a",
-      "text": "A would rather starve than give up his ideals to get rich.",
+      "text": "A would rather starve than give up his principles to get rich.",
       "text_part2": "",
       "lead_ups": [
         "700",
@@ -28288,7 +28288,7 @@ const PLOTTO_DATA = {
     },
     "1021a": {
       "id": "1021a",
-      "text": "A promises his friend A-2 that he'll undertake a certain venture, but forgets his promise.",
+      "text": "A promises his friend A-2 that he'll take on an important task, then forgets all about it.",
       "text_part2": "",
       "lead_ups": [
         "769",
@@ -28309,7 +28309,7 @@ const PLOTTO_DATA = {
     },
     "1021b": {
       "id": "1021b",
-      "text": "A and A-2 are closer than brothers. An unusual experience puts their ideal of friendship to the test.",
+      "text": "A and A-2 are closer than brothers. An unusual experience puts their friendship to the test.",
       "text_part2": "",
       "lead_ups": [
         "716",
@@ -28787,7 +28787,7 @@ const PLOTTO_DATA = {
     },
     "1044a": {
       "id": "1044a",
-      "text": "A unwittingly swaps suitcases with a stranger, A-4, on a train. When the train wrecks and A-4 is killed, A is reported dead on the evidence of his own suitcase.",
+      "text": "A unwittingly swaps suitcases with a stranger, A-4, on a train. When the train wrecks and A-4 is killed, A's suitcase leads to his being reported dead.",
       "text_part2": "",
       "lead_ups": [
         "513",
@@ -31254,7 +31254,7 @@ const PLOTTO_DATA = {
     },
     "1146": {
       "id": "1146",
-      "text": "A disguises himself as a person of wealth and social standing in order to carry out a scheme of his own.",
+      "text": "A poses as a wealthy man of high social standing to carry out a secret scheme.",
       "text_part2": "",
       "lead_ups": [
         "2b",
@@ -31316,7 +31316,7 @@ const PLOTTO_DATA = {
     },
     "1148b": {
       "id": "1148b",
-      "text": "A, a fugitive from the law for a transgression he committed innocently, must pay off a large debt. He takes an alias and a false persona and wins the money in a certain venture.",
+      "text": "A, wanted for a crime he committed unknowingly, must pay off a large debt. He takes a false identity and sets out to earn the money.",
       "text_part2": "",
       "lead_ups": [
         "979",
@@ -31502,7 +31502,7 @@ const PLOTTO_DATA = {
     },
     "1156": {
       "id": "1156",
-      "text": "B commits a transgression without meaning to, and fear of the law keeps her silent about it.",
+      "text": "B breaks the law without meaning to, and fear keeps her silent about it.",
       "text_part2": "",
       "lead_ups": [
         "645",
@@ -31629,7 +31629,7 @@ const PLOTTO_DATA = {
     },
     "1162": {
       "id": "1162",
-      "text": "A talks his friend, A-2, into playing the role of A-5, since A-5's presence is needed for a certain venture.",
+      "text": "A needs A-5 to be present for his plan to work, so he talks his friend, A-2, into posing as him.",
       "text_part2": "",
       "lead_ups": [
         "793a",
@@ -32089,7 +32089,7 @@ const PLOTTO_DATA = {
     },
     "1180": {
       "id": "1180",
-      "text": "A, a crook, poses as a celebrated novelist, A-4, as cover for a scheme of his own. In a small town, he becomes the toast of the local book club.",
+      "text": "A, a crook, poses as a celebrated novelist, A-4, to cover a scheme. In a small town, he becomes the toast of the local book club.",
       "text_part2": "",
       "lead_ups": [
         "1146",
@@ -32191,7 +32191,7 @@ const PLOTTO_DATA = {
     },
     "1185": {
       "id": "1185",
-      "text": "A, to the public, is highly placed, honest and successful. This reputation is necessary as a 'cover' for his private transgressions.",
+      "text": "To the public, A is honest, successful and highly placed. He needs that reputation as cover for his private wrongdoing.",
       "text_part2": "",
       "lead_ups": [
         "249",
@@ -32784,7 +32784,7 @@ const PLOTTO_DATA = {
     },
     "1212a": {
       "id": "1212a",
-      "text": "A helps his friend A-2, who is in trouble, but for selfish reasons of his own.",
+      "text": "For selfish reasons, A helps his friend A-2 out of trouble.",
       "text_part2": "",
       "lead_ups": [
         "723",
@@ -32901,7 +32901,7 @@ const PLOTTO_DATA = {
     },
     "1216": {
       "id": "1216",
-      "text": "A pretends to be AX, a person his friend A-2 invented, for reasons of his own.",
+      "text": "A pretends to be AX, a person his friend A-2 made up, for a hidden purpose.",
       "text_part2": "",
       "lead_ups": [
         "86",
@@ -33888,7 +33888,7 @@ const PLOTTO_DATA = {
     },
     "1253": {
       "id": "1253",
-      "text": "A-3 lures A into a trap, but A has already set a counter-trap of his own.",
+      "text": "A-3 lures A into a trap, but A has already set a counter-trap for him.",
       "text_part2": "",
       "lead_ups": [
         "1255a",
@@ -34998,7 +34998,7 @@ const PLOTTO_DATA = {
     },
     "1291a": {
       "id": "1291a",
-      "text": "A commits a transgression and escapes unsuspected — but is so tortured by conscience that he gives himself up and confesses.",
+      "text": "A commits a crime and no one suspects him, but his conscience torments him until he gives himself up and confesses.",
       "text_part2": "",
       "lead_ups": [
         "1236",
@@ -35397,7 +35397,7 @@ const PLOTTO_DATA = {
     },
     "1306": {
       "id": "1306",
-      "text": "A, a religious leader, secretly commits a moral transgression through weakness. To protect his good reputation, he does everything he can to keep it secret.",
+      "text": "A, a religious leader, secretly commits an immoral act in a weak moment, and does everything he can to hide it and protect his good name.",
       "text_part2": "",
       "lead_ups": [
         "68",
@@ -39294,7 +39294,7 @@ const PLOTTO_DATA = {
     },
     "1451a": {
       "id": "1451a",
-      "text": "A for a long time seeks in vain to solve a puzzling mystery. A, trying to solve a puzzling mystery, discovers a clue in a little box concealed in an old phonograph bought at auction.",
+      "text": "A, long baffled by a mystery, at last finds a clue hidden in something he bought at auction (such as a little box inside an old phonograph).",
       "text_part2": "",
       "lead_ups": [
         "1408",
