@@ -36028,7 +36028,7 @@ const PLOTTO_DATA = {
     },
     "1330": {
       "id": "1330",
-      "text": "A, dabbling in things he does not understand, seeks to accomplish wonderful results. A, involving himself recklessly in matters he does not understand, succeeds only in making himself ridiculous",
+      "text": "A meddles in things he doesn't understand, hoping to achieve something wonderful, and only makes himself look ridiculous.",
       "text_part2": "",
       "lead_ups": [
         "853",
@@ -36049,7 +36049,7 @@ const PLOTTO_DATA = {
     },
     "1331": {
       "id": "1331",
-      "text": "A, with a fearful oath declares 'I will see home to-night in spite of the storm, or I will never see home!' A, homeward bound, drives and drives; and he is still driving, no nearer his home than he was when he first started",
+      "text": "A swears he will get home tonight despite the storm, or never get home at all. He drives on and on, and he is still driving, no closer than when he started.",
       "text_part2": "",
       "lead_ups": [
         "98",
@@ -36091,7 +36091,7 @@ const PLOTTO_DATA = {
     },
     "1333a": {
       "id": "1333a",
-      "text": "A, a chemist, with the use of subtle poisons, develops a flower of unusual color and beauty. A gives B, who loves flowers, some of his rare blooms—with unhappy results",
+      "text": "A, a chemist, uses subtle poisons to create a flower of rare color and beauty. He gives some of the blooms to B, who loves flowers, and trouble follows.",
       "text_part2": "",
       "lead_ups": [
         "96",
@@ -36112,7 +36112,7 @@ const PLOTTO_DATA = {
     },
     "1333b": {
       "id": "1333b",
-      "text": "A, with a hobby for collecting curios, presents B with an old, hand painted miniature. The miniature of a beautiful woman, framed in gold, containing a mechanism by which a needle, steeped in poison, is thrown out of the painted face. The miniature to be worn 'next the heart'",
+      "text": "A gives B an antique miniature portrait that hides a deadly danger.",
       "text_part2": "",
       "lead_ups": [
         "1410",
@@ -36194,7 +36194,7 @@ const PLOTTO_DATA = {
     },
     "1335": {
       "id": "1335",
-      "text": "A, seeking to carry out a certain venture, climbs into a building and suddenly discovers that the room he has entered is a trap; all windows bar themselves, and the stout door locks against him",
+      "text": "A climbs into a building and finds himself trapped, with no way out.",
       "text_part2": "",
       "lead_ups": [
         "74a",
@@ -36233,7 +36233,7 @@ const PLOTTO_DATA = {
     },
     "1337": {
       "id": "1337",
-      "text": "A stumbles over the body of a murdered man, A-8. A, stealthily entering the house of his friend, A-2, finds the body of a murdered man, A-8",
+      "text": "A slips into the house of his friend, A-2, and finds the body of a murdered man, A-8.",
       "text_part2": "",
       "lead_ups": [
         "750",
@@ -36255,7 +36255,7 @@ const PLOTTO_DATA = {
     },
     "1338": {
       "id": "1338",
-      "text": "A, a pugilist, believes that A-2, a friend whom he killed by a chance blow in a practice bout, is present in the ring every time he has a battle",
+      "text": "A, a boxer who killed his friend, A-2, with a chance blow while sparring, believes A-2 is in the ring every time he fights.",
       "text_part2": "",
       "lead_ups": [
         "1215",
@@ -36274,7 +36274,7 @@ const PLOTTO_DATA = {
     },
     "1339": {
       "id": "1339",
-      "text": "A is a transgressor posing as an honest man. A is hired by A-4 to recover stolen property which, unknown to A-4, was stolen by A himself",
+      "text": "A, a thief posing as an honest man, is hired by A-4 to recover stolen property. A-4 has no idea that A is the one who stole it.",
       "text_part2": "",
       "lead_ups": [
         "1129b",
@@ -36293,7 +36293,7 @@ const PLOTTO_DATA = {
     },
     "1340": {
       "id": "1340",
-      "text": "A, a reporter, writing up an imaginary interview as fact, quotes A-4 as being in town on a certain day. A-4, accused of a crime, establishes an alibi through an interview innocently faked by a reporter, A",
+      "text": "A, a reporter, fakes an interview that places A-4 in town on a certain day. When A-4 is accused of a crime, the made-up story gives him an alibi.",
       "text_part2": "",
       "lead_ups": [
         "623",
@@ -36314,7 +36314,7 @@ const PLOTTO_DATA = {
     },
     "1341": {
       "id": "1341",
-      "text": "A murders a stranger, A-4, in a lonely wood where the soil is different from his own area. He sneaks back home with the mud still on his shoes",
+      "text": "A murders a stranger, A-4, in a lonely wood and sneaks home with telltale evidence of his crime (such as mud on his shoes).",
       "text_part2": "",
       "lead_ups": [
         "1027",
@@ -36333,7 +36333,7 @@ const PLOTTO_DATA = {
     },
     "1342a": {
       "id": "1342a",
-      "text": "A, staring at a certain object, X, falls under a spell which leads him to believe certain events are transpiring—events that are partly true but mostly grotesquely false. Note: [1] X is a small image, a peculiar idol, that has such a strange fascination for A that he keeps it always before him on his writing desk; or [2] X is a mirror. A little cloud appears on the face of an old mirror, then disappears, leaving mysterious persons and scenes on the glass; or [3] X is a green stone, a beautiful piece of jade, on which are engraved characters signifying 'Bakht,' Persian for 'good luck'",
+      "text": "A stares at a strange object, X (such as an idol, an old mirror or a piece of carved jade), and falls under a spell that makes him see events that are partly true but mostly wildly false.",
       "text_part2": "",
       "lead_ups": [
         "1357",
@@ -36424,7 +36424,7 @@ const PLOTTO_DATA = {
     },
     "1345": {
       "id": "1345",
-      "text": "A is under the delusion that he lives in a chaotic world, such a world as is pictured by pessimists",
+      "text": "A comes to believe, falsely, that the world is nothing but chaos.",
       "text_part2": "",
       "lead_ups": [
         "53",
@@ -36446,7 +36446,7 @@ const PLOTTO_DATA = {
     },
     "1346": {
       "id": "1346",
-      "text": "A, in early life, killed A-3 in the heat of passion by striking him with the weighted handle of a riding crop. A, unsuspected, escapes from the scene of the tragedy. A, a man of wealth and influence, holds his place in society by closely guarding a tragic secret",
+      "text": "As a young man, A killed A-3 in a fit of anger and was never suspected. Now wealthy and influential, he keeps his place in society by closely guarding the secret.",
       "text_part2": "",
       "lead_ups": [
         "723",
@@ -36509,7 +36509,7 @@ const PLOTTO_DATA = {
     },
     "1348b": {
       "id": "1348b",
-      "text": "A invents a mechanical giant, AX, and endows it with life. A, inventing a mechanical giant, AX, and endowing it with life, is pursued by AX and brought to his death",
+      "text": "A builds a mechanical giant, AX, and brings it to life. It turns on him and hunts him to his death.",
       "text_part2": "",
       "lead_ups": [
         "1387",
@@ -36527,7 +36527,7 @@ const PLOTTO_DATA = {
     },
     "1349": {
       "id": "1349",
-      "text": "A, guilty but posing as innocent, is nudged by his valet, A-7, through a piece of suggestion designed to spark his curiosity, into visiting a place where, unknown to him, a deadly trap awaits",
+      "text": "A, guilty but posing as innocent, is lured by a carefully planted hint into a deadly trap.",
       "text_part2": "",
       "lead_ups": [
         "98",
@@ -36608,7 +36608,7 @@ const PLOTTO_DATA = {
     },
     "1353": {
       "id": "1353",
-      "text": "A, during a storm/accident, has a narrow escape from death, but is severely injured. During his recovery, he changes his views on certain important questions",
+      "text": "A narrowly escapes death but is badly injured. While recovering, he changes his mind about something important.",
       "text_part2": "",
       "lead_ups": [
         "579a",
@@ -36649,7 +36649,7 @@ const PLOTTO_DATA = {
     },
     "1354b": {
       "id": "1354b",
-      "text": "A, spurred into putting forth an unusual effort by B, succeeds in winning a fortune [1] in an oil well or [2] in a gold mine",
+      "text": "Spurred on by B to try harder than ever, A strikes it rich (in oil or gold, for example).",
       "text_part2": "",
       "lead_ups": [
         "1444",
@@ -36692,7 +36692,7 @@ const PLOTTO_DATA = {
     },
     "1356": {
       "id": "1356",
-      "text": "A's will is waging a psychic battle against fear. A is a performer whose specialty is a dare-devil act of great danger; but in A there is growing the feeling that he will fail, although he knows that death is sure if he even contemplates failure. A is [1] a high-diver; [2] a 'trick' bicycle rider with a 'loop the loop' specialty; [3] an aviator whose specialty is airplane stunts; or [4] a 'human fly' who climbs the walls of tall buildings",
+      "text": "A, a daredevil performer (such as a high diver, stunt pilot or human fly), starts to feel he will fail, knowing that even thinking about failure could kill him. He fights to master his fear.",
       "text_part2": "",
       "lead_ups": [
         "234a",
@@ -36753,7 +36753,7 @@ const PLOTTO_DATA = {
     },
     "1359": {
       "id": "1359",
-      "text": "A has a delusion in which a certain odor, manifesting itself during a tragic experience, fills him with superstitious dread. A, unreasoningly fearful regarding a certain odor, succumbs and dies, a victim of his own delusion",
+      "text": "A comes to dread an odor he smelled during a tragic experience. His superstitious fear is so great that it kills him.",
       "text_part2": "",
       "lead_ups": [
         "1325",
@@ -36791,7 +36791,7 @@ const PLOTTO_DATA = {
     },
     "1361a": {
       "id": "1361a",
-      "text": "A, in a dream, sees a person he hates, A-3, in his room. A has an evil dream which haunts his waking moments, works on his mind and has its effect on his behavior",
+      "text": "A dreams that A-3, a man he hates, is in his room. The evil dream haunts him while he is awake and changes how he behaves.",
       "text_part2": "",
       "lead_ups": [
         "171",
@@ -36811,7 +36811,7 @@ const PLOTTO_DATA = {
     },
     "1361b": {
       "id": "1361b",
-      "text": "A is sure that an occult experience he has had portends success in a certain venture. A is so sure of success in a venture that he puts forth no effort to win; and the venture fails",
+      "text": "A is so sure a supernatural experience means he will succeed that he makes no effort, and he fails.",
       "text_part2": "",
       "lead_ups": [
         "1142b",
@@ -36953,7 +36953,7 @@ const PLOTTO_DATA = {
     },
     "1367a": {
       "id": "1367a",
-      "text": "A, annoyed by a certain object, X, destroys it. A destroys a certain object, X, but mysteriously it reappears; again and again A destroys X, but always it reappears",
+      "text": "A is annoyed by an object, X, and destroys it, but no matter how many times he does, it mysteriously reappears.",
       "text_part2": "",
       "lead_ups": [
         "1380",
@@ -36992,7 +36992,7 @@ const PLOTTO_DATA = {
     },
     "1368": {
       "id": "1368",
-      "text": "A undergoes a memory lapse and forgets everything about himself. A, victim of lost identity, assumes a fictitious name and character",
+      "text": "A loses his memory, forgets who he is and takes on a new name and identity.",
       "text_part2": "",
       "lead_ups": [
         "231",
@@ -37035,7 +37035,7 @@ const PLOTTO_DATA = {
     },
     "1370a": {
       "id": "1370a",
-      "text": "A's friend, A-2, is in the dark regarding an important secret that surrounds X, an object of mystery that has been stolen from him. A knows the secret of X, an object of mystery stolen from A-2, and seeks to use his knowledge in recovering X",
+      "text": "A mysterious object, X, is stolen from A's friend, A-2, who doesn't know its secret. A does, and uses what he knows to get it back.",
       "text_part2": "",
       "lead_ups": [
         "793a",
@@ -37060,7 +37060,8 @@ const PLOTTO_DATA = {
     },
     "1370b": {
       "id": "1370b",
-      "text": "A, a Fortyniner, returning with a wagon train from California, has with him a fortune in gold dust. A and his companions are ambushed, A's companions are killed and A is mortally wounded. A, alone and near death, buries his store of gold dust and draws a map of the cache on a water canteen, X",
+      "text": "A, a Forty-niner heading home from California with a fortune in gold dust, is mortally wounded in an ambush that kills his companions. Before he dies, he buries the gold and draws a map to it on an object, X (such as his canteen).",
+      "modern_equivalent": "A, fatally wounded in an ambush while carrying a fortune in cash or gems, hides it and scratches its location on an object, X (such as his watch).",
       "text_part2": "",
       "lead_ups": [
         "1354b-2",
