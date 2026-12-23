@@ -2423,7 +2423,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             const symbols = Object.keys(state.characters).sort((a, b) => b.length - a.length);
             for (const sym of symbols) {
                 const name = state.characters[sym] || sym;
-                const notArticle = sym === 'A' ? '(?! (?:wealthy|mysterious) )' : '';
+                const notArticle = sym === 'A' ? '(?! (?:wealthy|mysterious|real|foolish|head|cipher|message|blow|robbery|violent|fire|crook|terrible)\\b)' : '';
                 const regex = new RegExp('\\b' + sym.replace('-', '\\-') + '\\b' + notArticle, 'g');
                 result = result.replace(regex, name);
             }
