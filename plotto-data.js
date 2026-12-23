@@ -624,7 +624,8 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "171",
         "734",
-        "1106"
+        "1106",
+        "1146"
       ],
       "carry_ons": [
         "139",
@@ -977,7 +978,8 @@ const PLOTTO_DATA = {
       "carry_ons": [
         "53",
         "359",
-        "986"
+        "986",
+        "106"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Beginnings",
@@ -1019,10 +1021,8 @@ const PLOTTO_DATA = {
         "1170"
       ],
       "carry_ons": [
-        "168",
-        "603b",
-        "603c",
-        "603d"
+        "21",
+        "792a"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Beginnings",
@@ -1038,11 +1038,16 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "70",
         "26a",
-        "26b"
+        "26b",
+        "168",
+        "603b",
+        "603c",
+        "603d"
       ],
       "carry_ons": [
         "1385",
-        "1461a"
+        "1461a",
+        "73"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Beginnings",
@@ -1122,7 +1127,8 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "249",
-        "1433b"
+        "1433b",
+        "1363"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Beginnings",
@@ -1245,8 +1251,7 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "3b",
-        "230",
-        "986"
+        "230"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Beginnings",
@@ -1324,7 +1329,8 @@ const PLOTTO_DATA = {
         "168"
       ],
       "carry_ons": [
-        "93a"
+        "93a",
+        "11a"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Beginnings",
@@ -1361,12 +1367,15 @@ const PLOTTO_DATA = {
       "text_part2": "A and B, each thinking themselves fugitives, meet in a foreign country and fall in love.",
       "lead_ups": [
         "2b",
-        "1173"
+        "1173",
+        "750",
+        "784"
       ],
       "carry_ons": [
         "11c",
         "624",
-        "1050"
+        "1050",
+        "784"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Beginnings",
@@ -1382,7 +1391,9 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "688",
         "918a",
-        "921"
+        "921",
+        "750",
+        "784"
       ],
       "carry_ons": [
         "307",
@@ -2028,7 +2039,8 @@ const PLOTTO_DATA = {
         "1183"
       ],
       "carry_ons": [
-        "1461c"
+        "1461c",
+        "31"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Beginnings",
@@ -2503,7 +2515,8 @@ const PLOTTO_DATA = {
       "carry_ons": [
         "208",
         "292",
-        "317"
+        "317",
+        "260a"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Misadventures",
@@ -2988,11 +3001,11 @@ const PLOTTO_DATA = {
         "90b",
         "676",
         "916",
-        "58c",
         "148",
         "217",
         "237",
-        "247"
+        "247",
+        "55"
       ],
       "carry_ons": [
         "665",
@@ -3105,12 +3118,13 @@ const PLOTTO_DATA = {
       "text": "B, a beautiful woman, assumes every man she meets is in love with her. A, whom she likes but who doesn't love her back, bluntly tells her she's fooling herself.",
       "text_part2": "",
       "lead_ups": [
-        "2108",
-        "22b"
+        "1105",
+        "1121"
       ],
       "carry_ons": [
         "1067",
-        "679"
+        "679",
+        "88"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Misadventures",
@@ -3128,7 +3142,7 @@ const PLOTTO_DATA = {
         "226",
         "262a",
         "262b",
-        "2108"
+        "1105"
       ],
       "carry_ons": [
         "173",
@@ -3146,12 +3160,12 @@ const PLOTTO_DATA = {
       "text": "Rejected by B, A takes it out on women in general, breaking hearts and betraying their trust.",
       "text_part2": "",
       "lead_ups": [
-        "696",
-        "65b"
+        "335",
+        "334a"
       ],
       "carry_ons": [
         "96",
-        "58c"
+        "98"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Misadventures",
@@ -3165,12 +3179,12 @@ const PLOTTO_DATA = {
       "text": "Rejected by B, A takes revenge by courting wealthy women and swindling them.",
       "text_part2": "",
       "lead_ups": [
-        "684",
-        "268"
+        "284",
+        "263"
       ],
       "carry_ons": [
-        "587",
-        "422b"
+        "422b",
+        "387"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Misadventures",
@@ -3185,11 +3199,11 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "220",
-        "30a"
+        "330a"
       ],
       "carry_ons": [
-        "932",
-        "2a"
+        "93a",
+        "82a"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Misadventures",
@@ -3203,20 +3217,14 @@ const PLOTTO_DATA = {
       "text": "A secretly wrongs B, the woman he loves. He protects his reputation by leaving her to face the shame and heartbreak alone.",
       "text_part2": "",
       "lead_ups": [
-        "28a",
-        "28b",
         "658",
         "1306",
-        "8a",
-        "8b"
+        "98",
+        "96"
       ],
       "carry_ons": [
-        "50",
-        "147",
-        "61",
-        "69",
-        "80a",
-        "1315"
+        "951",
+        "1461a"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Misadventures",
@@ -3230,20 +3238,24 @@ const PLOTTO_DATA = {
       "text": "A is in love with B. Believing she has committed a crime, he tells the police that he did it.",
       "text_part2": "",
       "lead_ups": [
-        "2b",
         "1173",
         "1175a",
-        "1178",
         "1206",
-        "1282",
         "1293a",
         "1293b",
-        "1293c"
+        "1293c",
+        "27",
+        "1146",
+        "1175b",
+        "10c",
+        "14b",
+        "147",
+        "61"
       ],
       "carry_ons": [
         "828",
-        "838",
-        "57"
+        "833",
+        "787"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Misadventures",
@@ -3258,16 +3270,15 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "100",
-        "222a",
-        "222b",
         "132",
-        "240"
+        "240",
+        "129"
       ],
       "carry_ons": [
-        "53",
         "73",
         "352a",
-        "352b"
+        "352b",
+        "5"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Misadventures",
@@ -3551,7 +3562,8 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "97",
-        "122"
+        "122",
+        "906"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Misadventures",
@@ -3702,7 +3714,8 @@ const PLOTTO_DATA = {
         "1095"
       ],
       "carry_ons": [
-        "1f"
+        "1f",
+        "71a"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Misadventures",
@@ -4052,7 +4065,8 @@ const PLOTTO_DATA = {
         "125a",
         "1201",
         "1267a",
-        "1278a"
+        "1278a",
+        "50"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Misadventures",
@@ -4309,7 +4323,9 @@ const PLOTTO_DATA = {
         "41a",
         "41b",
         "41c",
-        "1315"
+        "131",
+        "115",
+        "359"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Misadventures",
@@ -5005,14 +5021,13 @@ const PLOTTO_DATA = {
       "text": "A is in love with B. They're trapped in a derelict old house with no way out, and as night falls, B accuses him of setting it up to force her into marriage.",
       "text_part2": "",
       "lead_ups": [
-        "70",
-        "73"
+        "290",
+        "299",
+        "300"
       ],
       "carry_ons": [
-        "147",
-        "360a",
-        "360b",
-        "876b"
+        "351b",
+        "870a"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Misadventures",
@@ -5158,7 +5173,8 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "885a",
-        "997a"
+        "997a",
+        "997b"
       ],
       "carry_ons": [
         "157",
@@ -5209,9 +5225,9 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "145",
         "992",
-        "85a",
         "111",
-        "113"
+        "113",
+        "55"
       ],
       "carry_ons": [
         "129",
@@ -5643,8 +5659,8 @@ const PLOTTO_DATA = {
       "text": "A's rival, A-3, has more drive than A and seems to be ahead in winning B's love.",
       "text_part2": "",
       "lead_ups": [
-        "135",
-        "67"
+        "159",
+        "171"
       ],
       "carry_ons": [
         "85a",
@@ -5765,7 +5781,8 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "96",
-        "98"
+        "98",
+        "39"
       ],
       "carry_ons": [
         "188b",
@@ -6113,7 +6130,7 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "175",
-        "89"
+        "59"
       ],
       "carry_ons": [
         "851",
@@ -6380,7 +6397,8 @@ const PLOTTO_DATA = {
       "carry_ons": [
         "261",
         "284",
-        "340"
+        "340",
+        "137b"
       ],
       "group": "Love and Courtship",
       "subgroup": "Marriage Proposals",
@@ -6439,7 +6457,6 @@ const PLOTTO_DATA = {
       "text": "A is determined to propose to B, but she's so closely guarded that he can never get her alone. He has to find a clever way to create the opportunity.",
       "text_part2": "",
       "lead_ups": [
-        "31",
         "312",
         "299"
       ],
@@ -15633,7 +15650,7 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "523",
-        "32a",
+        "532a",
         "532b",
         "579a",
         "583b",
