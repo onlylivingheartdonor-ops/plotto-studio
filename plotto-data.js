@@ -37703,7 +37703,7 @@ const PLOTTO_DATA = {
     },
     "1394": {
       "id": "1394",
-      "text": "A, seeking treasure, finds a mysterious old map  describing where it's buried",
+      "text": "A, seeking treasure, finds a mysterious old map describing where it's buried.",
       "text_part2": "",
       "lead_ups": [
         "47a",
@@ -37868,7 +37868,7 @@ const PLOTTO_DATA = {
     },
     "1402": {
       "id": "1402",
-      "text": "A, his curiosity aroused by the mysterious actions of his friend, A-2, decides to investigate the cause",
+      "text": "A, his curiosity aroused by the mysterious actions of his friend, A-2, decides to investigate the cause.",
       "text_part2": "",
       "lead_ups": [
         "701",
@@ -37890,7 +37890,7 @@ const PLOTTO_DATA = {
     },
     "1403": {
       "id": "1403",
-      "text": "A secures knowledge of an important secret, and his curiosity involves him in a queer venture",
+      "text": "A learns an important secret, and his curiosity about it draws him into a strange adventure.",
       "text_part2": "",
       "lead_ups": [
         "109",
@@ -37908,7 +37908,7 @@ const PLOTTO_DATA = {
     },
     "1404a": {
       "id": "1404a",
-      "text": "A's curiosity is aroused by the queer actions of A-4, a stranger. A, discovering that a stranger, A-4, is trying to commit suicide, investigates the cause",
+      "text": "Curious about the odd behavior of a stranger, A-4, A discovers that he is trying to take his own life, and sets out to learn why.",
       "text_part2": "",
       "lead_ups": [
         "619",
@@ -37927,7 +37927,7 @@ const PLOTTO_DATA = {
     },
     "1404b": {
       "id": "1404b",
-      "text": "A endeavors to find A-4, who has mysteriously disappeared. A's only clue in his search for A-4 is the picture of a beautiful woman, X, left at the place where A disappeared, and a legend connected with the picture",
+      "text": "A searches for A-4, who has mysteriously vanished. His only clues are a picture of a beautiful woman, X, left where A-4 disappeared, and a legend connected with it.",
       "text_part2": "",
       "lead_ups": [
         "1111b",
@@ -37949,7 +37949,7 @@ const PLOTTO_DATA = {
     },
     "1405": {
       "id": "1405",
-      "text": "A's curiosity is aroused by the strange actions of A-4, a stranger. A, his curiosity aroused, investigates a suspicious person, A-4. A robbery has just occurred and A-4 seems to have a guilty knowledge of it",
+      "text": "A robbery has just occurred, and a stranger, A-4, acts as if he knows something about it, so A investigates him.",
       "text_part2": "",
       "lead_ups": [
         "1175a",
@@ -37971,7 +37971,7 @@ const PLOTTO_DATA = {
     },
     "1406": {
       "id": "1406",
-      "text": "A sees a stranger, A-5, stealthily remove papers, X, from the pocket of another stranger, A-8, who is asleep. A follows A-5",
+      "text": "A sees a stranger, A-5, stealthily remove papers, X, from the pocket of another stranger, A-8, who is asleep. A follows A-5.",
       "text_part2": "",
       "lead_ups": [
         "1372a",
@@ -37992,7 +37992,7 @@ const PLOTTO_DATA = {
     },
     "1407": {
       "id": "1407",
-      "text": "A is a reporter assigned to 'cover' a story which involves a closely-guarded secret",
+      "text": "A is a reporter assigned to 'cover' a story which involves a closely-guarded secret.",
       "text_part2": "",
       "lead_ups": [
         "675",
@@ -38012,7 +38012,7 @@ const PLOTTO_DATA = {
     },
     "1408": {
       "id": "1408",
-      "text": "A obtains knowledge of a closely guarded secret. A, obtaining knowledge of a closely guarded secret, goes on a hunt for buried treasure",
+      "text": "A learns a closely guarded secret that sends him hunting for buried treasure.",
       "text_part2": "",
       "lead_ups": [
         "109",
@@ -38031,7 +38031,7 @@ const PLOTTO_DATA = {
     },
     "1409": {
       "id": "1409",
-      "text": "A seeks to discover what is in a mysterious room behind a locked door",
+      "text": "A seeks to discover what is in a mysterious room behind a locked door.",
       "text_part2": "",
       "lead_ups": [
         "147",
@@ -38051,7 +38051,7 @@ const PLOTTO_DATA = {
     },
     "1410": {
       "id": "1410",
-      "text": "A, endeavoring to solve a mystery, has for his only clue, X, the portrait of a beautiful woman, painted on ivory",
+      "text": "A tries to solve a mystery with only one clue: a portrait, X, of a beautiful woman, painted on ivory.",
       "text_part2": "",
       "lead_ups": [
         "1403",
@@ -38071,7 +38071,7 @@ const PLOTTO_DATA = {
     },
     "1411": {
       "id": "1411",
-      "text": "A skeptically investigates a psychic message, and finds plenty to confirm parts of it, but never finds the one crucial thing, X, the message claims to reveal. When the medium, B, who delivered the message, dies, the investigation ends, and A is left running into a dead end",
+      "text": "A skeptically investigates a psychic message, and finds plenty to confirm parts of it, but never finds the one crucial thing, X, the message claims to reveal. When the medium, B, who delivered the message, dies, the investigation ends, and A is left running into a dead end.",
       "text_part2": "",
       "lead_ups": [
         "1398",
@@ -38092,7 +38092,7 @@ const PLOTTO_DATA = {
     },
     "1412a": {
       "id": "1412a",
-      "text": "A, in a city street, has a glimpse of BX, a strange woman who has caused him to become involved in a puzzling mystery. A, trying to overtake BX and secure information from her regarding a certain mystery, sees BX, under his very eyes, suddenly killed in a street accident",
+      "text": "On a city street, A glimpses BX, a strange woman who has drawn him into a mystery. As he tries to catch up with her for answers, she is killed in an accident before his eyes.",
       "text_part2": "",
       "lead_ups": [
         "1383",
@@ -38111,7 +38111,7 @@ const PLOTTO_DATA = {
     },
     "1412b": {
       "id": "1412b",
-      "text": "A, friend of B, meets B in a foreign country, and invites her to dine with him at an appointed time and place. B meets A in a foreign country; and then, returning to her own country, B meets A and receives the astounding information that he has not been away from his native land for years",
+      "text": "While abroad, B meets her friend A, who invites her to dinner. Back home, she sees him again and is astonished to learn that he hasn't left the country in years.",
       "text_part2": "",
       "lead_ups": [
         "816b",
@@ -38132,7 +38132,7 @@ const PLOTTO_DATA = {
     },
     "1413a": {
       "id": "1413a",
-      "text": "A, by mind-reading, secures a confession from a transgressor, A-5",
+      "text": "A uses mind-reading to get a confession out of a criminal, A-5.",
       "text_part2": "",
       "lead_ups": [
         "1302",
@@ -38152,7 +38152,7 @@ const PLOTTO_DATA = {
     },
     "1413b": {
       "id": "1413b",
-      "text": "A, a detective, exposes A-5 as the leader of a criminal gang, but can't get him arrested since the police won't act. He discovers that A-5 is actually a government agent, only posing as a criminal to gain an edge in his work for law and order",
+      "text": "A, a detective, exposes A-5 as the leader of a criminal gang, but can't get him arrested since the police won't act. He discovers that A-5 is actually a government agent, only posing as a criminal to gain an edge in his work for law and order.",
       "text_part2": "",
       "lead_ups": [
         "1097b",
@@ -38171,7 +38171,7 @@ const PLOTTO_DATA = {
     },
     "1414a": {
       "id": "1414a",
-      "text": "A, while carrying out a venture of small importance, vanishes completely and mysteriously, baffling every attempt of the police and of his friends to find him",
+      "text": "A, while carrying out a venture of small importance, vanishes completely and mysteriously, baffling every attempt of the police and of his friends to find him.",
       "text_part2": "",
       "lead_ups": [
         "770a",
@@ -38190,7 +38190,7 @@ const PLOTTO_DATA = {
     },
     "1414b": {
       "id": "1414b",
-      "text": "A is carrying out an unusual venture. A vanishes mysteriously from a ship in mid-ocean",
+      "text": "A is carrying out an unusual venture. A vanishes mysteriously from a ship in mid-ocean.",
       "text_part2": "",
       "lead_ups": [
         "1347",
@@ -38209,7 +38209,7 @@ const PLOTTO_DATA = {
     },
     "1415": {
       "id": "1415",
-      "text": "A, an honest bank messenger, disappears mysteriously with a satchelful of money. A, with a large amount of money in his possession, disappears; he is later found in jail, his reason obscured, his money gone",
+      "text": "A, an honest bank messenger, vanishes with a satchel full of money. He is later found in jail, confused, and the money is gone.",
       "text_part2": "",
       "lead_ups": [
         "837",
@@ -38229,7 +38229,7 @@ const PLOTTO_DATA = {
     },
     "1416": {
       "id": "1416",
-      "text": "B, waiting in the lobby of a crowded hotel until her father, F-B, can secure rooms, vanishes completely",
+      "text": "B, waiting in the lobby of a crowded hotel until her father, F-B, can secure rooms, vanishes completely.",
       "text_part2": "",
       "lead_ups": [
         "540",
@@ -38251,7 +38251,7 @@ const PLOTTO_DATA = {
     },
     "1417": {
       "id": "1417",
-      "text": "B mysteriously disappears, believed the victim of suicide. In terrible danger, she requests aid, but is denied.",
+      "text": "B vanishes and is believed to have taken her own life, but she is in terrible danger, and her plea for help is refused.",
       "text_part2": "",
       "lead_ups": [
         "470",
@@ -38270,7 +38270,7 @@ const PLOTTO_DATA = {
     },
     "1418a": {
       "id": "1418a",
-      "text": "A, while engaged in an important venture, drinks of an enchanted water and falls asleep",
+      "text": "A, while engaged in an important venture, drinks of an enchanted water and falls asleep.",
       "text_part2": "",
       "lead_ups": [
         "922b",
@@ -38291,7 +38291,7 @@ const PLOTTO_DATA = {
     },
     "1418b": {
       "id": "1418b",
-      "text": "A, an inefficient, futile sort of person, comes to believe that he is the reincarnation of AX, a powerful personage of antiquity. A, because of a strange delusion, proves himself a person to be reckoned with",
+      "text": "A, an ineffectual man, becomes convinced that he is the reincarnation of AX, a powerful figure of the ancient world, and the delusion turns him into someone to be reckoned with.",
       "text_part2": "",
       "lead_ups": [
         "853",
@@ -38311,7 +38311,7 @@ const PLOTTO_DATA = {
     },
     "1419a": {
       "id": "1419a",
-      "text": "A, caught in a trap and held powerless under a huge burning glass, is saved by an eclipse of the sun",
+      "text": "A, caught in a trap and held powerless under a huge burning glass, is saved by an eclipse of the sun.",
       "text_part2": "",
       "lead_ups": [
         "693",
@@ -38331,7 +38331,7 @@ const PLOTTO_DATA = {
     },
     "1419b": {
       "id": "1419b",
-      "text": "A, appearing suddenly among a remote and unfamiliar people, is encased in a diver's suit he can't free himself from unaided, and, mistaken for a god, can't very well ask his captors to help him out of it",
+      "text": "A, appearing suddenly among a remote and unfamiliar people, is encased in a diver's suit he can't free himself from unaided, and, mistaken for a god, can't very well ask his captors to help him out of it.",
       "text_part2": "",
       "lead_ups": [
         "1367b",
@@ -38349,7 +38349,7 @@ const PLOTTO_DATA = {
     },
     "1420": {
       "id": "1420",
-      "text": "A, while trying to discover perpetual motion, dreams that he has invented a machine, X, that defies the power of gravitation",
+      "text": "A, while trying to discover perpetual motion, dreams that he has invented a machine, X, that defies the power of gravitation.",
       "text_part2": "",
       "lead_ups": [
         "1330",
@@ -38370,7 +38370,7 @@ const PLOTTO_DATA = {
     },
     "1421": {
       "id": "1421",
-      "text": "A, under the heel of adversity and almost at the starvation point, secures an object of mystery, X, which grants his every wish—but at the expense of years of his life for every wish granted",
+      "text": "Down on his luck and nearly starving, A gets hold of a mysterious object, X, that grants his every wish, but each wish costs him years of his life.",
       "text_part2": "",
       "lead_ups": [
         "619",
@@ -38389,7 +38389,7 @@ const PLOTTO_DATA = {
     },
     "1422a": {
       "id": "1422a",
-      "text": "A, while seeking to carry out a venture, is brought gradually under the power of a dreadful force, intangible, invisible and evil, until at last his body seems to become the abode of the accursed Thing",
+      "text": "While pursuing a goal, A slowly falls under the power of an evil, invisible force, until it seems to have taken over his body.",
       "text_part2": "",
       "lead_ups": [
         "1421",
@@ -38411,7 +38411,7 @@ const PLOTTO_DATA = {
     },
     "1422b": {
       "id": "1422b",
-      "text": "A, seeking to express musically the odor of tube roses, is almost killed by a bolt of lightning. A, following a tragic experience, has a superstitious fear of a certain odor",
+      "text": "While trying to turn a flower's scent into music, A has a brush with death (such as a lightning strike) that leaves him with a superstitious fear of that smell.",
       "text_part2": "",
       "lead_ups": [
         "1113",
@@ -38430,7 +38430,7 @@ const PLOTTO_DATA = {
     },
     "1423": {
       "id": "1423",
-      "text": "A, late at night, enters a room of his house and sees another man, AX, sitting in a chair before the fireplace. A, thinking AX is a friend, steps toward him; whereupon, AX vanishes into thin air",
+      "text": "A, late at night, enters a room of his house and sees another man, AX, sitting in a chair before the fireplace. A, thinking AX is a friend, steps toward him; whereupon, AX vanishes into thin air.",
       "text_part2": "",
       "lead_ups": [
         "1389b",
@@ -38451,7 +38451,7 @@ const PLOTTO_DATA = {
     },
     "1424a": {
       "id": "1424a",
-      "text": "A, in a mysterious manner, receives a warning of danger. A, at a loss to account for a mysterious stranger, AX, who appears to him, warns him and then disappears, comes to believe that the messenger was sent by Divine Providence",
+      "text": "A mysterious stranger, AX, appears, warns A of danger and vanishes. Unable to explain it, A comes to believe the messenger was sent from heaven.",
       "text_part2": "",
       "lead_ups": [
         "1334a",
@@ -38470,7 +38470,7 @@ const PLOTTO_DATA = {
     },
     "1424b": {
       "id": "1424b",
-      "text": "A, friend of B, is reported to B, on unquestionable authority, to have been seen in two places, widely distant from each other, at the same identical moment",
+      "text": "B learns from a source she can't doubt that her friend A was seen in two faraway places at the very same moment.",
       "text_part2": "",
       "lead_ups": [
         "540",
@@ -38489,7 +38489,7 @@ const PLOTTO_DATA = {
     },
     "1425": {
       "id": "1425",
-      "text": "Puzzled by a mysterious object, X, A goes to sleep with it on his bedroom table. He wakes to find it disintegrated into fine powder \u2014 any hope of solving its mystery gone",
+      "text": "Puzzled by a mysterious object, X, A goes to sleep with it on his bedroom table. He wakes to find it disintegrated into fine powder — any hope of solving its mystery gone.",
       "text_part2": "",
       "lead_ups": [
         "541",
@@ -38508,7 +38508,7 @@ const PLOTTO_DATA = {
     },
     "1426a": {
       "id": "1426a",
-      "text": "A seeks to unravel the mystery of a strange house. A, seeking to unravel the mystery of a strange house in the hills, is caught in an electrical storm. During the storm the house vanishes, and the site on which it stood becomes a lake",
+      "text": "While trying to solve the mystery of a strange house in the hills, A is caught in a thunderstorm, during which the house vanishes and a lake appears where it stood.",
       "text_part2": "",
       "lead_ups": [
         "74a",
@@ -38528,7 +38528,7 @@ const PLOTTO_DATA = {
     },
     "1426b": {
       "id": "1426b",
-      "text": "A, engaged in a hazardous search for A-4, finds himself in a strange lost community that has no direct communication with the outside world. A is made a prisoner in a strange lost community; and he finds A-4, for whom he is searching, also a prisoner",
+      "text": "On a dangerous search for A-4, A comes upon a lost community cut off from the outside world, where he is taken prisoner and finds A-4 held captive too.",
       "text_part2": "",
       "lead_ups": [
         "691",
@@ -38548,7 +38548,7 @@ const PLOTTO_DATA = {
     },
     "1427a": {
       "id": "1427a",
-      "text": "A encounters a weird experience when he finds himself in a mysterious place, surrounded by people who are the victims of a hypnotic delusion inspired by an idol",
+      "text": "A encounters a weird experience when he finds himself in a mysterious place, surrounded by people who are the victims of a hypnotic delusion inspired by an idol.",
       "text_part2": "",
       "lead_ups": [
         "1061",
@@ -38567,7 +38567,7 @@ const PLOTTO_DATA = {
     },
     "1427b": {
       "id": "1427b",
-      "text": "A is a skeptic in all matters that have to do with the supernatural. A, a skeptic, encounters an experience which he finds disturbing",
+      "text": "A, who scoffs at anything supernatural, has an experience that shakes him.",
       "text_part2": "",
       "lead_ups": [
         "898",
@@ -38585,7 +38585,7 @@ const PLOTTO_DATA = {
     },
     "1428": {
       "id": "1428",
-      "text": "A dreams that he falls from a great height. A dies of psychic shock",
+      "text": "A dreams that he falls from a great height, and the shock kills him.",
       "text_part2": "",
       "lead_ups": [
         "852",
@@ -38603,7 +38603,7 @@ const PLOTTO_DATA = {
     },
     "1429": {
       "id": "1429",
-      "text": "A, a thief, breaking into a building at night to commit a robbery, finds a man, A-8, dead on the floor, a revolver clutched in his tense fingers",
+      "text": "A, a thief, breaking into a building at night to commit a robbery, finds a man, A-8, dead on the floor, a revolver clutched in his tense fingers.",
       "text_part2": "",
       "lead_ups": [
         "730",
@@ -38622,7 +38622,7 @@ const PLOTTO_DATA = {
     },
     "1430a": {
       "id": "1430a",
-      "text": "A, who evidently is a person of quality, cannot prove his station in life as he knows nothing of his birth and parentage",
+      "text": "A, who is clearly well-born, can't prove his place in society because he knows nothing about his birth or parents.",
       "text_part2": "",
       "lead_ups": [
         "245",
@@ -38641,7 +38641,7 @@ const PLOTTO_DATA = {
     },
     "1430b": {
       "id": "1430b",
-      "text": "A sees a stranger, A-4, leave a baby, CH, on a doorstep. A appropriates CH",
+      "text": "A sees a stranger, A-4, leave a baby, CH, on a doorstep, and takes the child for himself.",
       "text_part2": "",
       "lead_ups": [
         "898",
@@ -38662,8 +38662,9 @@ const PLOTTO_DATA = {
     },
     "1431": {
       "id": "1431",
-      "text": "A is held up and robbed by a masked woman road agent, BX. A struggles with a masked woman road agent, BX, and twists from her wrist a peculiar bracelet, X",
+      "text": "A is held up by a masked woman highway robber, BX, and in the struggle he twists a strange bracelet, X, from her wrist.",
       "text_part2": "",
+      "modern_equivalent": "A is mugged by a masked woman, BX, and in the struggle pulls an unusual bracelet, X, from her wrist.",
       "lead_ups": [
         "1180",
         "1199"
@@ -38684,7 +38685,7 @@ const PLOTTO_DATA = {
     },
     "1432": {
       "id": "1432",
-      "text": "A dies and leaves his fortune to a nephew, NW, who has been mysteriously missing for years",
+      "text": "A dies and leaves his fortune to a nephew, NW, who has been mysteriously missing for years.",
       "text_part2": "",
       "lead_ups": [
         "1127",
@@ -38703,7 +38704,7 @@ const PLOTTO_DATA = {
     },
     "1433a": {
       "id": "1433a",
-      "text": "A, in a waking vision, sees a grave being dug for himself",
+      "text": "A, in a waking vision, sees a grave being dug for himself.",
       "text_part2": "",
       "lead_ups": [
         "51a",
@@ -38721,7 +38722,7 @@ const PLOTTO_DATA = {
     },
     "1433b": {
       "id": "1433b",
-      "text": "A has a dream so vivid it feels like a real, waking experience",
+      "text": "A has a dream so vivid it feels like a real, waking experience.",
       "text_part2": "",
       "lead_ups": [
         "991",
@@ -38740,7 +38741,7 @@ const PLOTTO_DATA = {
     },
     "1433c": {
       "id": "1433c",
-      "text": "A, in a waking vision, becomes clairvoyantly aware of grave danger that is threatening B",
+      "text": "A, in a waking vision, becomes clairvoyantly aware of grave danger that is threatening B.",
       "text_part2": "",
       "lead_ups": [
         "1389b",
@@ -38760,7 +38761,7 @@ const PLOTTO_DATA = {
     },
     "1434": {
       "id": "1434",
-      "text": "A, if he carries out a professional obligation to call at a certain house in a certain street, is daily warned by anonymous letters that it will be at the peril of his life",
+      "text": "Anonymous messages arrive daily, warning A that if he makes a professional call at a certain house, it will cost him his life.",
       "text_part2": "",
       "lead_ups": [
         "756",
@@ -38778,7 +38779,7 @@ const PLOTTO_DATA = {
     },
     "1435": {
       "id": "1435",
-      "text": "A investigates a mysterious package, X, that's fallen into his hands, and discovers it contains stolen property \u2014 a clue that lets him catch the thief, A-5",
+      "text": "A investigates a mysterious package, X, that's fallen into his hands, and discovers it contains stolen property — a clue that lets him catch the thief, A-5.",
       "text_part2": "",
       "lead_ups": [
         "985",
@@ -38802,7 +38803,7 @@ const PLOTTO_DATA = {
     },
     "1436": {
       "id": "1436",
-      "text": "A, investigating the mysterious actions of his friend, A-2, discovers that A-2 has a strange venture on hand. A discovers that his friend, A-2, is seeking the recovery of a buried chest containing long-lost gold",
+      "text": "Looking into the odd behavior of his friend, A-2, A discovers that he is trying to recover a long-lost treasure.",
       "text_part2": "",
       "lead_ups": [
         "1399",
@@ -38821,7 +38822,7 @@ const PLOTTO_DATA = {
     },
     "1437": {
       "id": "1437",
-      "text": "A's fortune and happiness hang upon a technicality of the law: Both A-4 and his wife, B-4, are killed in an accident; if B-4 died first, A inherits, while if A-4 died first, others inherit",
+      "text": "A's fortune and happiness hang upon a technicality of the law: Both A-4 and his wife, B-4, are killed in an accident; if B-4 died first, A inherits, while if A-4 died first, others inherit.",
       "text_part2": "",
       "lead_ups": [
         "455b",
@@ -38843,7 +38844,7 @@ const PLOTTO_DATA = {
     },
     "1438a": {
       "id": "1438a",
-      "text": "A, while in an abnormal mental condition, receipts for a valuable registered letter, X. Afterward, A has no recollection of receipting for X",
+      "text": "While in an abnormal state of mind, A signs for something valuable, X (such as a registered letter), and later has no memory of doing so.",
       "text_part2": "",
       "lead_ups": [
         "677",
@@ -38862,7 +38863,7 @@ const PLOTTO_DATA = {
     },
     "1438b": {
       "id": "1438b",
-      "text": "[1] A, unknown to himself, has in his possession an object, X, which, at any moment, may bring disaster or death to him. [2] A, unaware of his danger, is associating with people, or is ignorantly dealing with deadly circumstances, which may bring upon him a catastrophe at any time",
+      "text": "A is in deadly danger without knowing it, whether from an object, X, in his possession or from the people and circumstances around him.",
       "text_part2": "",
       "lead_ups": [
         "63",
@@ -38884,7 +38885,7 @@ const PLOTTO_DATA = {
     },
     "1438c": {
       "id": "1438c",
-      "text": "A is a member of a strange secret society in which all the members are bound by oath to avenge the wrongs, real or imagined, of each individual member. A is a member of a strange secret society in which all members have red hair. The watchword of the society: 'One Bricktop for all, all Bricktops for one'",
+      "text": "A belongs to a strange secret society (such as one made up entirely of redheads) whose members are sworn to avenge one another's wrongs, real or imagined.",
       "text_part2": "",
       "lead_ups": [
         "339",
@@ -38903,7 +38904,7 @@ const PLOTTO_DATA = {
     },
     "1439a": {
       "id": "1439a",
-      "text": "A is informed regarding an important secret which, if revealed, will wreck all A-2's hope of acquiring gain",
+      "text": "A learns a secret that, if revealed, will destroy all of A-2's hopes of making money.",
       "text_part2": "",
       "lead_ups": [
         "1402",
@@ -38925,7 +38926,7 @@ const PLOTTO_DATA = {
     },
     "1439b": {
       "id": "1439b",
-      "text": "A is evilly dealt with by A-8 and brought to the brink of ruin. A, evilly dealt with by A-8, puts a curse on A-8 and all of his name",
+      "text": "Brought to the brink of ruin by A-8, A puts a curse on him and everyone who bears his name.",
       "text_part2": "",
       "lead_ups": [
         "1147",
@@ -38945,7 +38946,7 @@ const PLOTTO_DATA = {
     },
     "1439c": {
       "id": "1439c",
-      "text": "A always encounters a person with a sinister, menacing face, AX, just before some great misfortune strikes",
+      "text": "A always encounters a person with a sinister, menacing face, AX, just before some great misfortune strikes.",
       "text_part2": "",
       "lead_ups": [
         "1423",
@@ -38968,7 +38969,7 @@ const PLOTTO_DATA = {
     },
     "1440": {
       "id": "1440",
-      "text": "A, in great financial distress, pawns a valuable and mysterious object. [1] An ivory box with a false bottom. [2] A silver candelabrum with a cunningly concealed opening in which something of value is hidden. [3] A large brooch with a false back in which smuggled gems are concealed. [4] A jade box, a 'trick' box which can only be opened by one acquainted with the secret method. A dies before he can redeem the object, X, which he has pawned",
+      "text": "A, badly in need of money, pawns a mysterious and valuable object, X, with a secret hiding place (such as a box with a false bottom), and dies before he can redeem it.",
       "text_part2": "",
       "lead_ups": [
         "1283",
@@ -38987,7 +38988,7 @@ const PLOTTO_DATA = {
     },
     "1441a": {
       "id": "1441a",
-      "text": "A seeks to discover the secret of Life. A, seeking to discover a great secret, uncovers an unhappy complication",
+      "text": "A sets out to discover a great secret (such as the secret of life) and instead uncovers an unhappy complication.",
       "text_part2": "",
       "lead_ups": [
         "1354a",
@@ -39005,7 +39006,7 @@ const PLOTTO_DATA = {
     },
     "1441b": {
       "id": "1441b",
-      "text": "A has a wound, an invisible, psychic wound, which causes terrible pain in flesh and tissue which, otherwise, are perfectly healthy and normal. A has an invisible wound, caused by a tragic act of injustice he has committed, and no physician or surgeon can heal him",
+      "text": "A terrible injustice that A committed leaves him with an invisible wound, causing great pain in an otherwise healthy body, and no doctor can heal it.",
       "text_part2": "",
       "lead_ups": [
         "552b",
@@ -39023,7 +39024,7 @@ const PLOTTO_DATA = {
     },
     "1442": {
       "id": "1442",
-      "text": "A fears that A-2, who is plowing a field, will unearth evidence of a crime which, A knows, has been buried there",
+      "text": "A fears that A-2, who is plowing a field, will unearth evidence of a crime which, A knows, has been buried there.",
       "text_part2": "",
       "lead_ups": [
         "1249",
@@ -39045,7 +39046,7 @@ const PLOTTO_DATA = {
     },
     "1443a": {
       "id": "1443a",
-      "text": "A, a captured criminal, has a particularly vivid dream in which he is making a successful escape",
+      "text": "A, a captured criminal, has a particularly vivid dream in which he is making a successful escape.",
       "text_part2": "",
       "lead_ups": [
         "731",
@@ -39064,7 +39065,7 @@ const PLOTTO_DATA = {
     },
     "1443b": {
       "id": "1443b",
-      "text": "A is trapped in the woods by a falling tree. A, trapped by a falling tree in an isolated place, is unable to extricate himself, and dies",
+      "text": "A is trapped by a falling tree in a remote place, cannot free himself and dies.",
       "text_part2": "",
       "lead_ups": [
         "438",
@@ -39082,7 +39083,7 @@ const PLOTTO_DATA = {
     },
     "1443c": {
       "id": "1443c",
-      "text": "A falls into an old well that has been covered with boards and earth. A, falling into an old well, is unable to extricate himself and dies of his injuries",
+      "text": "A falls into an old, covered-over well, cannot get out and dies of his injuries.",
       "text_part2": "",
       "lead_ups": [
         "438",
@@ -39100,7 +39101,7 @@ const PLOTTO_DATA = {
     },
     "1444": {
       "id": "1444",
-      "text": "B induces A to attempt the solution of a mystery",
+      "text": "B persuades A to try to solve a mystery.",
       "text_part2": "",
       "lead_ups": [
         "586",
@@ -39140,7 +39141,7 @@ const PLOTTO_DATA = {
     },
     "1446a": {
       "id": "1446a",
-      "text": "B loses her handbag, X, which contains the key to her jewel box. B finds her lost handbag, X, and the key to her jewel box is in the bag—but the jewels in the jewel box are missing",
+      "text": "B loses the key to her jewel box (along with her handbag, X, for example). The key turns up, but the jewels are gone.",
       "text_part2": "",
       "lead_ups": [
         "850b",
@@ -39160,7 +39161,7 @@ const PLOTTO_DATA = {
     },
     "1446b": {
       "id": "1446b",
-      "text": "B seeks to escape from mysterious dangers. B falls asleep and, while she sleeps, terrible danger threatens her",
+      "text": "While trying to escape from mysterious dangers, B falls asleep, and terrible peril threatens her as she sleeps.",
       "text_part2": "",
       "lead_ups": [
         "645",
@@ -39181,7 +39182,7 @@ const PLOTTO_DATA = {
     },
     "1446c": {
       "id": "1446c",
-      "text": "B is a hypnotist who, in carrying out a venture, hypnotizes A",
+      "text": "B, a hypnotist, hypnotizes A as part of a plan.",
       "text_part2": "",
       "lead_ups": [
         "383",
