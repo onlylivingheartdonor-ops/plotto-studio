@@ -18160,7 +18160,7 @@ const PLOTTO_DATA = {
     },
     "604": {
       "id": "604",
-      "text": "A trusts his employer, A-8, completely. One morning A arrives at work to find federal agents, A-6 and A-6, raiding the office. A-8 has been running a massive fraud.",
+      "text": "A trusts his employer, A-8, completely. One morning A arrives at work to find a team of federal agents raiding the office. A-8 has been running a massive fraud.",
       "text_part2": "",
       "lead_ups": [
         "299",
@@ -18285,7 +18285,7 @@ const PLOTTO_DATA = {
     },
     "610": {
       "id": "610",
-      "text": "A, a fugitive, is trapped in a town. There are only two ways out, and detectives, A-6 and A-6, are watching both.",
+      "text": "A, a fugitive, is trapped in a town. There are only two ways out, and detectives are watching both.",
       "text_part2": "",
       "lead_ups": [
         "654",
@@ -19196,7 +19196,7 @@ const PLOTTO_DATA = {
     },
     "651": {
       "id": "651",
-      "text": "A, a fugitive, finds himself cornered, with police, A-6, A-6 and A-6, seemingly closing in from every direction. He takes refuge in a house that turns out to hold a mystery.",
+      "text": "A, a fugitive, finds himself cornered, with police seemingly closing in from every direction. He takes refuge in a house that turns out to hold a mystery.",
       "text_part2": "",
       "lead_ups": [
         "1193",
@@ -19423,7 +19423,7 @@ const PLOTTO_DATA = {
     },
     "660a": {
       "id": "660a",
-      "text": "A, a professional, is seized in his office at night by mysterious strangers, A-4, A-4 and A-4. They blindfold him, take him to a secret place and force him to use his professional skills.",
+      "text": "A, a professional, is seized in his office at night by three mysterious strangers. They blindfold him, take him to a secret place and force him to use his professional skills.",
       "text_part2": "",
       "lead_ups": [
         "1248",
@@ -20348,7 +20348,7 @@ const PLOTTO_DATA = {
     },
     "699b": {
       "id": "699b",
-      "text": "A, cornered by pursuers, hides in an old house. A violent storm destroys it, and the officers, A-6 and A-6, think he's dead.",
+      "text": "A, cornered by pursuers, hides in an old house. A violent storm destroys it, and the pursuing officers think he's dead.",
       "text_part2": "",
       "lead_ups": [
         "651",
@@ -20932,7 +20932,7 @@ const PLOTTO_DATA = {
     },
     "719b": {
       "id": "719b",
-      "text": "Mutineers, A-5, A-5 and A-5, seize the ship A is traveling on and set him adrift at sea in a small boat.",
+      "text": "Mutineers seize the ship A is traveling on and set him adrift at sea in a small boat.",
       "text_part2": "",
       "lead_ups": [
         "690",
@@ -30900,7 +30900,7 @@ const PLOTTO_DATA = {
     },
     "1135a": {
       "id": "1135a",
-      "text": "Crooks, A-5, A-5 and A-5, force B to do their will by threatening A, the man she loves. One of them claims to be taking aim at A from behind a window curtain, but A is actually elsewhere and in no danger.",
+      "text": "A gang of crooks forces B to do their will by threatening A, the man she loves. One of them claims to be taking aim at A from behind a window curtain, but A is actually elsewhere and in no danger.",
       "text_part2": "",
       "lead_ups": [
         "737a",
@@ -31954,7 +31954,7 @@ const PLOTTO_DATA = {
     },
     "1176": {
       "id": "1176",
-      "text": "A, a crook, is trapped by the police, A-6, A-6, and A-6, and slips away by passing himself off as another officer, A-6.",
+      "text": "A, a crook, is trapped by the police and slips away by passing himself off as one of their officers.",
       "text_part2": "",
       "lead_ups": [
         "610",
@@ -32990,7 +32990,7 @@ const PLOTTO_DATA = {
     },
     "1221": {
       "id": "1221",
-      "text": "A's enemies, A-5, A-5 and A-5, secretly drug him, but he's an addict and the drug has no effect. Realizing what they've tried, he pretends to pass out to find out why.",
+      "text": "A's enemies secretly drug him, but he's an addict and the drug has no effect. Realizing what they've tried, he pretends to pass out to find out why.",
       "text_part2": "",
       "lead_ups": [
         "600",
@@ -34778,7 +34778,7 @@ const PLOTTO_DATA = {
     },
     "1289a": {
       "id": "1289a",
-      "text": "A, a wealthy man, is targeted by A-5 and A-5, who are trying to convince him to disinherit his son, SN-A.",
+      "text": "A, a wealthy man, is targeted by two schemers, who are trying to convince him to disinherit his son, SN-A.",
       "text_part2": "",
       "lead_ups": [
         "830",
@@ -35321,7 +35321,7 @@ const PLOTTO_DATA = {
     },
     "1307": {
       "id": "1307",
-      "text": "A keeps a fortune in valuables in his safe. During his absence, thieves, A-5, A-5, A-5, attempt to open the safe, but fail. Desperate, they take B, A's secretary, hostage.",
+      "text": "A keeps a fortune in valuables in his safe. During his absence, three thieves attempt to open the safe, but fail. Desperate, they take B, A's secretary, hostage.",
       "text_part2": "",
       "lead_ups": [
         "616",
@@ -39447,7 +39447,7 @@ const PLOTTO_DATA = {
     },
     "1460": {
       "id": "1460",
-      "text": "A, a writer, is in doubt as to whether a story he has in mind will interest the general public. He tells the story to a group of strangers, A-4, A-4, A-4, as a test of its worth.",
+      "text": "A, a writer, is in doubt as to whether a story he has in mind will interest the general public. He tells the story to three strangers as a test of its worth.",
       "text_part2": "",
       "lead_ups": [
         "932",

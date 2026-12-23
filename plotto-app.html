@@ -1454,7 +1454,7 @@
     <div id="new-story-ask" class="ask-overlay" hidden>
         <div class="ask-box" role="dialog" aria-modal="true" aria-labelledby="ask-title">
             <h2 id="ask-title">Start a new story?</h2>
-            <p>This clears everything in the story you have now. Your quick saves stay.</p>
+            <p>This clears everything in the story you have now.</p>
             <div class="ask-actions">
                 <button type="button" class="btn btn-primary" data-ask="save">Save first, then start</button>
                 <button type="button" class="btn" data-ask="discard">Start without saving</button>
@@ -1605,7 +1605,7 @@
             <!-- PLOT BUILDER -->
             <div class="tab-content" id="tab-builder">
                 <div class="main-header">
-                    <h2>📝 Plot Builder</h2>
+                    <h2>📝 Plot</h2>
                 </div>
 
                 <!-- Names -->
@@ -1664,6 +1664,7 @@
                                 <div><label class="text-xs">B Clause</label><select id="builder-b"></select></div>
                                 <div><label class="text-xs">C Clause</label><select id="builder-c"></select></div>
                             </div>
+                            <button type="button" class="btn btn-sm" id="builder-random-mp" style="margin-top:8px;">🎲 Random A, B and C</button>
                             <div id="builder-mp-display" class="masterplot-display text-muted" style="font-size:11.5px;margin-top:6px;">Select A, B, and C clauses above.</div>
                             <div class="landing-cta-wrap">
                                 <button class="btn btn-primary btn-sm" id="aplot-manual-btn">🔀 Shuffle a Beat</button>
@@ -1775,15 +1776,7 @@
                             </div>
 
                 <!-- More tools (relocated to the bottom, pending a permanent home) -->
-                <div class="card card-compact" id="plot-more" style="margin-top:12px;">
-                    <div class="card-title text-xs text-muted">More tools</div>
-                    <div class="flex" style="gap:8px;flex-wrap:wrap;margin-top:6px;">
-                        <button class="btn btn-sm" id="builder-go-names">📛 Manage Names</button>
-                        <button class="btn btn-sm" id="builder-random-mp">🎲 Random Masterplot</button>
-                        <button class="btn btn-sm" id="builder-save-plot">💾 Save Plot</button>
-                        <button class="btn btn-sm btn-primary" id="builder-export">📤 Export</button>
-                    </div>
-                </div>
+
 
             </div>
 
@@ -1946,7 +1939,7 @@
 
             <!-- SAVED PLOTS -->
             <div class="tab-content" id="tab-saved">
-                <div class="main-header"><h2>💾 Saved Plots</h2><div class="actions"><button class="btn btn-sm btn-primary" id="saved-save-btn">💾 Save</button><button class="btn btn-sm" id="saved-export-btn">📤 Export All</button><button class="btn btn-sm" id="saved-clear-btn">🗑️ Clear</button></div></div>
+                <div class="main-header"><h2>💾 Saved</h2></div>
                 <div class="card card-compact" style="flex-shrink:0;">
                     <div class="card-title">Your whole story</div>
                     <p class="text-xs text-muted mb-8">Everything you have made: plot, outline, characters, themes, world, genre, structure and Document. Save it to a file to keep it, back it up or move it to another computer.</p>
@@ -1957,7 +1950,7 @@
                     </div>
                     <input type="file" id="story-file" accept=".json,application/json" hidden>
                 </div>
-                <p class="text-xs text-muted">Below: quick saves of your plot chains and names, kept in this browser.</p>
+                <p class="text-xs text-muted" id="old-saves-note" hidden>Below: plots you quick-saved earlier. You can still load or delete them.</p>
                 <div id="saved-list" class="saved-grid" style="flex:1;align-content:start;"></div>
             </div>
 
@@ -1972,8 +1965,8 @@
                 <div class="help-section"><h3>🧑‍🤝‍🧑 Characters</h3><p>Change names, generate new ones, tick traits and add your own notes.</p></div>
                 <div class="help-section"><h3>💭 Theme</h3><p>Say what a character comes to learn, or borrow a theme from the list. Themes can be edited or removed.</p></div>
                 <div class="help-section"><h3>📈 Structure</h3><p>Choose a story shape and see where your plot beats fall on it.</p></div>
-                <div class="help-section"><h3>💾 Saving your work</h3><ul><li>Your work is kept in this browser as you go. Clearing the browser’s data erases it.</li><li>When you come back, choose to continue, start a new story or open a story file.</li><li><strong>Save Story to File</strong> (on the Saved screen) keeps a copy of everything. <strong>Open Story File</strong> brings it back.</li><li><strong>New Story</strong> clears everything, and offers to save first.</li><li>Quick saves hold only plot chains and names.</li></ul></div>
-                <div class="help-section"><h3>⌨️ Keyboard Shortcuts</h3><ul><li><strong>Ctrl+S</strong> — Quick save the current plot</li><li><strong>Ctrl+Shift+E</strong> — Export plot</li></ul></div>
+                <div class="help-section"><h3>💾 Saving your work</h3><ul><li>Your work is kept in this browser as you go. Clearing the browser’s data erases it.</li><li>When you come back, choose to continue, start a new story or open a story file.</li><li><strong>Save Story to File</strong> (on the Saved screen) keeps a copy of everything. <strong>Open Story File</strong> brings it back.</li><li><strong>New Story</strong> clears everything, and offers to save first.</li></ul></div>
+                <div class="help-section"><h3>⌨️ Keyboard Shortcuts</h3><ul><li><strong>Ctrl+S</strong> — Save your story to a file</li></ul></div>
             </div>
 
         </div>
@@ -2009,8 +2002,8 @@
     </div>
 
     <!-- Embedded libraries for Document export (PDF via jsPDF, Word via docx) -->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/4.2.1/jspdf.umd.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/docx@9.7.1/build/index.umd.js"></script>
+        <script src="lib/jspdf.umd.min.js"></script>
+    <script src="lib/docx.umd.js"></script>
     <script src="plotto-data.js"></script>
     <script>
 
@@ -2352,9 +2345,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         }
 
         function getRandomName(symbol) {
-            const isMale = ['A', 'A-2', 'A-3', 'F-A', 'A-4', 'A-5', 'A-6', 'BR-A', 'SN-A', 'U-A', 'CN-A', 'NW-A', 'GF-A',
-                    'SF-A', 'AX'
-                ].includes(symbol);
+            const isMale = !isFemale(symbol);
             const pool = NAME_DATABASE.english;
             const names = isMale ? pool.male : pool.female;
             return names[Math.floor(Math.random() * names.length)] || (isMale ? 'James' : 'Emma');
@@ -2480,7 +2471,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                 if (nameLocks[sym]) continue;
                 const origin = origins[Math.floor(Math.random() * origins.length)];
                 const pool = NAME_DATABASE[origin];
-                const isMale = ['A', 'A-2', 'A-3', 'F-A'].includes(sym);
+                const isMale = !isFemale(sym);
                 const names = isMale ? pool.male : pool.female;
                 const name = names[Math.floor(Math.random() * names.length)];
                 if (name) {
@@ -4023,7 +4014,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                 </button>`;
             }).join('');
             document.getElementById('shape-fit').textContent = !c
-                ? 'Pick a C clause in the Plot Builder to see which shapes fit your ending.'
+                ? 'Pick a C clause on the Plot screen to see which shapes fit your ending.'
                 : (ends ? '★ marks the shapes that end the way your C clause does. You can pick any of the six.' : 'Your C clause leaves the ending open, so any shape can fit.');
         }
 
@@ -4084,7 +4075,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             const bClauseText = state.masterplot.b ? getClauseText('b', state.masterplot.b) : '';
             const cClauseText = state.masterplot.c ? getClauseText('c', state.masterplot.c) : '';
 
-            html += `<div style="margin-bottom:10px;"><strong>Central Conflict</strong><div>${escapeHtmlAttr(bClauseText) || '<em class="text-muted">Not set — pick a B clause in the Plot Builder.</em>'}</div></div>`;
+            html += `<div style="margin-bottom:10px;"><strong>Central Conflict</strong><div>${escapeHtmlAttr(bClauseText) || '<em class="text-muted">Not set — pick a B clause on the Plot screen.</em>'}</div></div>`;
 
             const shape = currentShape();
             html += `<div style="margin-bottom:10px;"><strong>Story Shape</strong><div>${shape.name}: ${shape.move}</div></div>`;
@@ -4105,7 +4096,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                 html += `</ol></div>`;
             }
 
-            html += `<div><strong>Resolution</strong><div>${escapeHtmlAttr(cClauseText) || '<em class="text-muted">Not set — pick a C clause in the Plot Builder.</em>'}<br><em class="text-muted">This names the type of ending, not a specific event — that's yours to write.</em></div></div>`;
+            html += `<div><strong>Resolution</strong><div>${escapeHtmlAttr(cClauseText) || '<em class="text-muted">Not set — pick a C clause on the Plot screen.</em>'}<br><em class="text-muted">This names the type of ending, not a specific event — that's yours to write.</em></div></div>`;
 
             container.innerHTML = html;
         }
@@ -4739,7 +4730,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             updateMasterplotDisplay();
             updateOutput();
 
-            showToast('✨ Inspiration generated! Check the Plot Builder.');
+            showToast('✨ Inspiration generated! Check the Plot screen.');
             switchTab('builder');
 
             showPlotTab('output');
@@ -4765,7 +4756,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                 }
             }
             text += '\n' + '='.repeat(50) + '\n';
-            text += '💡 Use this plot as-is, or refine it in the Plot Builder.\n';
+            text += '💡 Use this plot as-is, or refine it on the Plot screen.\n';
             text += 'Click "Regenerate A-Plot" for a different chain, or "Generate B-Plot" to add a secondary story.';
             output.value = text;
 
@@ -4967,7 +4958,6 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             document.querySelectorAll('.plot-panel').forEach(p => p.classList.toggle('active', p.id === 'panel-' + name));
             const building = !['outline', 'brainstorm', 'doctor'].includes(name);
             document.getElementById('plot-actions').style.display = building ? '' : 'none';
-            document.getElementById('plot-more').style.display = building ? '' : 'none';
             if (name === 'outline') renderOutline();
         }
 
@@ -5104,7 +5094,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             state.masterplot = { a: a.id, b: b.id, c: c.id };
             saveState();
             updateMasterplotDisplay();
-            showToast('Random Masterplot generated!');
+            showToast('Random clauses picked.');
         }
 
         // ============================================================
@@ -5315,37 +5305,11 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         // SAVED PLOTS
         // ============================================================
 
-        function saveCurrentPlot() {
-            if (state.aChain.length === 0 && state.bChain.length === 0) {
-                showToast('Add some conflicts to your A-Plot or B-Plot first.');
-                return;
-            }
-            const name = prompt('Name your plot:', 'My Plot ' + (state.savedPlots.length + 1));
-            if (!name) return;
-
-            const plot = {
-                id: Date.now().toString(),
-                name: name,
-                masterplot: state.masterplot,
-                characters: { ...state.characters },
-                aChain: [...state.aChain],
-                bChain: [...state.bChain],
-                structureShape: state.structureShape,
-                notes: document.getElementById('brainstorm-freewrite')?.value || '',
-                created: new Date().toISOString(),
-                updated: new Date().toISOString()
-            };
-            state.savedPlots.push(plot);
-            saveState();
-            renderSavedPlots();
-            showToast('Plot saved: ' + name);
-        }
-
         function renderSavedPlots() {
             const container = document.getElementById('saved-list');
+            document.getElementById('old-saves-note').hidden = state.savedPlots.length === 0;
             if (state.savedPlots.length === 0) {
-                container.innerHTML =
-                    `<div class="empty-state" style="grid-column:1/-1;"><span class="icon">💾</span><h3>No saved plots</h3><p>Build a plot and save it here.</p></div>`;
+                container.innerHTML = '';
                 return;
             }
             let html = '';
@@ -5409,12 +5373,6 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             showToast('Plot deleted.');
         }
 
-        function exportAllPlots() {
-            if (state.savedPlots.length === 0) { showToast('No saved plots to export.'); return; }
-            downloadFile(JSON.stringify(state.savedPlots, null, 2), 'plotto_plots.json', 'application/json');
-            showToast('Exported ' + state.savedPlots.length + ' plots.');
-        }
-
         function downloadFile(content, filename, mime) {
             const blob = new Blob([content], { type: mime });
             const url = URL.createObjectURL(blob);
@@ -5430,58 +5388,6 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         // ============================================================
         // EXPORT PLOT
         // ============================================================
-
-        function exportPlot() {
-            if (state.aChain.length === 0 && state.bChain.length === 0) {
-                showToast('Add some conflicts to your A-Plot or B-Plot first.');
-                return;
-            }
-
-            let output = 'PLOTTO STUDIO — PLOT EXPORT\n' + '='.repeat(50) + '\n\n';
-
-            const a = state.masterplot.a ? getClauseText('a', state.masterplot.a) : '—';
-            const b = state.masterplot.b ? getClauseText('b', state.masterplot.b) : '—';
-            const c = state.masterplot.c ? getClauseText('c', state.masterplot.c) : '—';
-            output += 'MASTERPLOT:\n' + a + ', ' + lowerFirst(b) + ', ' + lowerFirst(c) + '\n\n';
-
-            output += 'CHARACTERS:\n';
-            for (const [key, val] of Object.entries(state.characters)) {
-                if (val && val !== key && val !== '') {
-                    const label = CHARACTER_SYMBOLS.find(s => s.symbol === key)?.label || key;
-                    output += '  ' + key + ' (' + label + ') → ' + val + '\n';
-                }
-            }
-
-            output += '\nA-PLOT:\n';
-            if (state.aChain.length === 0) output += '  (none)\n';
-            else {
-                let idx = 1;
-                for (const id of state.aChain) {
-                    const cObj = CONFLICT_MAP[id];
-                    if (cObj) {
-                        const text = replaceSymbols(cObj.text);
-                        output += '  ' + idx + '. [' + cObj.id + '] ' + text + '\n';
-                        idx++;
-                    }
-                }
-            }
-
-            output += '\nB-PLOT:\n';
-            if (state.bChain.length === 0) output += '  (none)\n';
-            else {
-                let idx = 1;
-                for (const id of state.bChain) {
-                    const cObj = CONFLICT_MAP[id];
-                    if (cObj) {
-                        const text = replaceSymbols(cObj.text);
-                        output += '  ' + idx + '. [' + cObj.id + '] ' + text + '\n';
-                        idx++;
-                    }
-                }
-            }
-            downloadFile(output, 'plot.txt', 'text/plain');
-            showToast('Plot exported!');
-        }
 
         // ============================================================
         // STORY FILE (the whole story: save, open, start new)
@@ -5803,8 +5709,6 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
 
             // Builder
             document.getElementById('builder-random-mp').addEventListener('click', randomMasterplot);
-            document.getElementById('builder-export').addEventListener('click', exportPlot);
-            document.getElementById('builder-save-plot').addEventListener('click', saveCurrentPlot);
             document.getElementById('builder-browse-btn').addEventListener('click', browseConflicts);
             document.getElementById('builder-conflict-list').addEventListener('click', browserClick);
             document.getElementById('builder-conflict-list').addEventListener('change', browserPick);
@@ -5852,9 +5756,6 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                 if (e.key === 'Enter') browseConflicts();
             });
             document.getElementById('builder-refresh-names').addEventListener('click', refreshNames);
-            document.getElementById('builder-go-names').addEventListener('click', function() {
-                switchTab('names');
-            });
             document.getElementById('builder-clear-chain').addEventListener('click', function() {
                 if (confirm('Clear both A-Plot and B-Plot?')) {
                     state.aChain = [];
@@ -5923,18 +5824,6 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             });
             document.getElementById('brainstorm-freewrite').value = state.notes || '';
 
-            // Saved Plots
-            document.getElementById('saved-save-btn').addEventListener('click', saveCurrentPlot);
-            document.getElementById('saved-export-btn').addEventListener('click', exportAllPlots);
-            document.getElementById('saved-clear-btn').addEventListener('click', function() {
-                if (confirm('Delete all saved plots?')) {
-                    state.savedPlots = [];
-                    saveState();
-                    renderSavedPlots();
-                    showToast('All plots cleared.');
-                }
-            });
-
             // Auto-save free write
             document.getElementById('brainstorm-freewrite').addEventListener('input', function() {
                 state.notes = this.value;
@@ -5945,11 +5834,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             document.addEventListener('keydown', function(e) {
                 if (e.ctrlKey && e.key === 's') {
                     e.preventDefault();
-                    saveCurrentPlot();
-                }
-                if (e.ctrlKey && e.shiftKey && e.key === 'E') {
-                    e.preventDefault();
-                    exportPlot();
+                    saveStoryFile();
                 }
             });
         }
