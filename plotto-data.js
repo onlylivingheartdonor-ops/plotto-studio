@@ -10184,7 +10184,7 @@ const PLOTTO_DATA = {
         "24a",
         "22a"
       ],
-      "carry_ons": ["37", "124", "142", "162a", "958", "136b", "268", "993", "995"],
+      "carry_ons": ["37", "124", "142", "162a", "958", "268", "993", "995"],
       "group": "Love and Courtship",
       "subgroup": "Love's Rejection",
       "characters": [
