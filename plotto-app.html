@@ -2483,7 +2483,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             if (state.aChainLockedCount > 0) {
                 const lastLocked = state.aChain[state.aChainLockedCount - 1];
                 const lastConflict = CONFLICT_MAP[lastLocked];
-                const candidates = (lastConflict.carry_ons || []).filter(id => CONFLICT_MAP[id]);
+                const candidates = followableIds(lastConflict.carry_ons);
                 if (candidates.length === 0) {
                     showToast('No further connections from your locked beats — try locking fewer, or a different chain.');
                     return;
@@ -2534,7 +2534,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                 candidates = getBClauseStartingConflicts(bId);
             } else {
                 const last = CONFLICT_MAP[state.aChainSaved[state.aChainSaved.length - 1]];
-                candidates = (last.carry_ons || []).filter(id => CONFLICT_MAP[id] && !state.aChainSaved.includes(id));
+                candidates = followableIds(last.carry_ons).filter(id => !state.aChainSaved.includes(id));
             }
             if (candidates.length === 0) {
                 showToast('No further options from here — this thread has run its course.');
@@ -4138,6 +4138,19 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         // each conflict's carry_ons to build a causally-linked chain,
         // instead of picking unrelated conflicts at random.
         // ------------------------------------------------------------
+        // A link like "259-3" points at clause [3] inside entry 259, so
+        // follow it to the base entry. Links that match nothing are dropped.
+        function followableIds(ids) {
+            const out = (ids || []).map(id => {
+                if (CONFLICT_MAP[id]) return id;
+                const m = /^(\w+?)((?:-\d)+)$/.exec(id);
+                const base = m && CONFLICT_MAP[m[1]];
+                const hasClauses = base && m[2].slice(1).split('-').every(n => base.text.includes(`[${n}]`));
+                return hasClauses ? m[1] : null;
+            });
+            return [...new Set(out.filter(Boolean))];
+        }
+
         function getBClauseStartingConflicts(bClauseId) {
             const entry = B_CLAUSE_INDEX[String(bClauseId)];
             if (!entry) return [];
@@ -4160,7 +4173,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             while (chain.length < targetLength) {
                 const conf = CONFLICT_MAP[current];
                 if (!conf || !conf.carry_ons || conf.carry_ons.length === 0) break;
-                const candidates = conf.carry_ons.filter(cid => CONFLICT_MAP[cid] && !used.has(cid));
+                const candidates = followableIds(conf.carry_ons).filter(cid => !used.has(cid));
                 if (candidates.length === 0) break;
                 const next = candidates[Math.floor(Math.random() * candidates.length)];
                 chain.push(next);

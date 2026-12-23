@@ -2940,7 +2940,7 @@ const PLOTTO_DATA = {
     },
     "58c": {
       "id": "58c",
-      "text": "B, who is single, pretends to be married and goes by \"Mrs. AX.\"",
+      "text": "B, who is single, pretends to be married and takes a made-up husband's name.",
       "text_part2": "",
       "lead_ups": [
         "62",
@@ -2954,8 +2954,7 @@ const PLOTTO_DATA = {
       "group": "Love and Courtship",
       "subgroup": "Love's Misadventures",
       "characters": [
-        "B",
-        "AX"
+        "B"
       ]
     },
     "59": {
