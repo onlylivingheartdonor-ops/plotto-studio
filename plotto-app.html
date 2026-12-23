@@ -1974,7 +1974,7 @@
                 <div class="help-section"><h3>💭 Theme</h3><p>Say what a character comes to learn, or borrow a theme from the list. Themes can be edited or removed.</p></div>
                 <div class="help-section"><h3>📈 Structure</h3><p>Choose a story shape and see where your plot beats fall on it. The next-to-last beat starts as the climax. Click any beat to choose a different one.</p></div>
                 <div class="help-section"><h3>💾 Saving your work</h3><ul><li>Your work is kept in this browser as you go. Clearing the browser’s data erases it.</li><li>When you come back, choose to continue, start a new story or open a story file.</li><li><strong>Save Story to File</strong> (on the Saved screen) keeps a copy of everything. <strong>Open Story File</strong> brings it back.</li><li><strong>New Story</strong> clears everything, and offers to save first.</li></ul></div>
-                <div class="help-section"><h3>⌨️ Keyboard Shortcuts</h3><ul><li><strong>Ctrl+S</strong> — Save your story to a file</li></ul></div>
+                <div class="help-section"><h3>⌨️ Keyboard Shortcuts</h3><ul><li><strong>Ctrl+S</strong> (Cmd+S on a Mac) — Save your story to a file</li></ul></div>
             </div>
 
         </div>
@@ -5947,7 +5947,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
 
             // Keyboard shortcuts
             document.addEventListener('keydown', function(e) {
-                if (e.ctrlKey && e.key === 's') {
+                if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') {
                     e.preventDefault();
                     saveStoryFile();
                 }
