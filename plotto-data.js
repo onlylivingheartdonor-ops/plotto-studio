@@ -15002,7 +15002,7 @@ const PLOTTO_DATA = {
     },
     "499b": {
       "id": "499b",
-      "text": "A dearly loves his wife, B, but B does not love him. A wins the love of his wife, B, by patience, forbearance, kindliness and devotion",
+      "text": "A loves his wife, B, dearly, but she doesn't love him. Through patience, kindness and devotion, he wins her love.",
       "text_part2": "",
       "lead_ups": [
         "406",
@@ -15044,7 +15044,7 @@ const PLOTTO_DATA = {
     },
     "500b": {
       "id": "500b",
-      "text": "A, failing in business and almost a bankrupt, nevertheless marries B, a shrewd and thrifty woman. B so reorganizes and manages A's affairs that he becomes prosperous",
+      "text": "Though failing in business and nearly bankrupt, A marries B. She is shrewd and thrifty, and she reorganizes his affairs until he prospers.",
       "text_part2": "",
       "lead_ups": [
         "606",
@@ -15085,7 +15085,7 @@ const PLOTTO_DATA = {
     },
     "502": {
       "id": "502",
-      "text": "B supposes that her husband, A, is dead. B reads in a newspaper that her husband, A, whom she had supposed dead, is alive",
+      "text": "B believes her husband, A, is dead until she reads in a newspaper that he's alive.",
       "text_part2": "",
       "lead_ups": [
         "572",
@@ -15105,7 +15105,7 @@ const PLOTTO_DATA = {
     },
     "503a": {
       "id": "503a",
-      "text": "B's husband, A, is brutal and tyrannical. B, married to brutal and tyrannical A, loves and is beloved by, A-3",
+      "text": "B's husband, A, is brutal and tyrannical, and she and A-3 are in love.",
       "text_part2": "",
       "lead_ups": [
         "582",
@@ -15125,7 +15125,7 @@ const PLOTTO_DATA = {
     },
     "503b": {
       "id": "503b",
-      "text": "B discovers that her husband, A, is seeking the life of her lover, A-3. B seeks desperately to save her lover, A-3, from the vengeance of her husband, A",
+      "text": "B discovers that her husband, A, means to kill her lover, A-3, and she desperately tries to save him.",
       "text_part2": "",
       "lead_ups": [
         "503a",
@@ -15147,7 +15147,7 @@ const PLOTTO_DATA = {
     },
     "504a": {
       "id": "504a",
-      "text": "B seeks to win her husband, A, to a certain venture. B, with the help of the elements during a devastating storm, succeeds in winning her husband, A, to a venture long cherished by B",
+      "text": "B longs to win her husband, A, over to a dream she has held for years, and a devastating storm helps her do it.",
       "text_part2": "",
       "lead_ups": [
         "405",
@@ -15193,7 +15193,7 @@ const PLOTTO_DATA = {
     },
     "505": {
       "id": "505",
-      "text": "B, wife of A, suffers a critical illness at childbirth and her character is completely transformed. B lives for her children, gives all to them, and loses her moody despondency. B loyally helps her husband, A, recoup his financial losses",
+      "text": "A's wife, B, nearly dies in childbirth and comes through a changed woman. Her gloom gone, she lives for her children and helps A recover his financial losses.",
       "text_part2": "",
       "lead_ups": [
         "544",
@@ -15216,7 +15216,7 @@ const PLOTTO_DATA = {
     },
     "506a": {
       "id": "506a",
-      "text": "B thinks her husband, A, has committed a moral transgression. B discovers through a friend, B-2, that the moral transgression of which she has accused her husband, A, was never committed",
+      "text": "B believes her husband, A, has done something immoral until her friend, B-2, shows her it's untrue.",
       "text_part2": "",
       "lead_ups": [
         "540",
@@ -15262,7 +15262,7 @@ const PLOTTO_DATA = {
     },
     "507a": {
       "id": "507a",
-      "text": "B is eloping with A-3, the man who destroyed her faith in her husband, A. B, wife of A, eloping with A-3, meets A-2, A's friend, and is rescued by A-2 from an act of folly",
+      "text": "B's faith in her husband, A, has been ruined by A-3, with whom she plans to run away. A's friend, A-2, meets them and saves her from her folly.",
       "text_part2": "",
       "lead_ups": [
         "398a",
@@ -15286,7 +15286,7 @@ const PLOTTO_DATA = {
     },
     "507b": {
       "id": "507b",
-      "text": "B, married to A, elopes with A-3. B's love for her child, CH, left with her husband, A, when she deserted him, draws her back to CH and A",
+      "text": "B runs off with A-3, leaving her husband, A, and their child, CH, but her love for CH draws her back to them.",
       "text_part2": "",
       "lead_ups": [
         "466a",
@@ -15307,7 +15307,7 @@ const PLOTTO_DATA = {
     },
     "508": {
       "id": "508",
-      "text": "A finds his marriage to B a bar to his contentment",
+      "text": "A finds that being married to B stands in the way of his happiness.",
       "text_part2": "",
       "lead_ups": [
         "512",
@@ -15330,7 +15330,7 @@ const PLOTTO_DATA = {
     },
     "509": {
       "id": "509",
-      "text": "A finds his marriage to B a hindrance in his love affair with B-3",
+      "text": "A's marriage to B gets in the way of his affair with B-3.",
       "text_part2": "",
       "lead_ups": [
         "382",
@@ -15355,7 +15355,7 @@ const PLOTTO_DATA = {
     },
     "510": {
       "id": "510",
-      "text": "A is unhappy in his married life with B. A, unhappily married to B, proves true to his obligation to run a charted course as a family man, even though he must sacrifice cherished ambitions",
+      "text": "A doesn't let his unhappiness with his wife, B, prevent him from doing his duty as a family man, even when it costs him his ambitions.",
       "text_part2": "",
       "lead_ups": [
         "372",
@@ -15377,7 +15377,7 @@ const PLOTTO_DATA = {
     },
     "511": {
       "id": "511",
-      "text": "A, married to B, finds the necessity of supporting his wife and family a bar to cherished ambitions",
+      "text": "Having to support his wife, B, and their family keeps A from pursuing his dearest ambitions.",
       "text_part2": "",
       "lead_ups": [
         "513",
@@ -15395,7 +15395,7 @@ const PLOTTO_DATA = {
     },
     "512": {
       "id": "512",
-      "text": "A is prevented by family and business obligations from embarking upon a cherished venture",
+      "text": "Family and business duties keep A from setting out on a venture he has long dreamed of.",
       "text_part2": "",
       "lead_ups": [
         "513",
@@ -15416,7 +15416,7 @@ const PLOTTO_DATA = {
     },
     "513": {
       "id": "513",
-      "text": "A, married to B, is compelled to lead a prosy, middle-class life, drab and monotonous. A, married to prosy B, treasures in his heart of hearts dreams of knightly exploits and chivalrous adventures, himself the star of each performance",
+      "text": "Married to a dull wife, B, A leads a drab middle-class life and secretly dreams of knightly deeds and adventures in which he is the hero.",
       "text_part2": "",
       "lead_ups": [
         "511",
@@ -15439,7 +15439,7 @@ const PLOTTO_DATA = {
     },
     "514": {
       "id": "514",
-      "text": "B, married to A, her second husband, finds her domestic happiness imperiled by the obligation to care for CH, a child by her first husband",
+      "text": "B finds that having to care for CH, her child by her first husband, puts her happiness with her second husband, A, at risk.",
       "text_part2": "",
       "lead_ups": [
         "581",
@@ -15482,7 +15482,7 @@ const PLOTTO_DATA = {
     },
     "516": {
       "id": "516",
-      "text": "B deliberately sacrifices her life at the hands of her husband, A, in order to save their son, CH, who is falsely accused of transgression by A, the real transgressor",
+      "text": "A falsely accuses their son, CH, of a crime that A himself committed, and B deliberately gives her life at A's hands to save the boy.",
       "text_part2": "",
       "lead_ups": [
         "514",
@@ -15523,7 +15523,7 @@ const PLOTTO_DATA = {
     },
     "518": {
       "id": "518",
-      "text": "A and B are married, and A's mother, M-A, lives with them. A and B quarrel regarding M-A, and A is forced to choose between M-A and B",
+      "text": "A's mother, M-A, lives with him and his wife, B. They quarrel over her until A is forced to choose between his mother and his wife.",
       "text_part2": "",
       "lead_ups": [
         "384",
@@ -15545,7 +15545,7 @@ const PLOTTO_DATA = {
     },
     "519a": {
       "id": "519a",
-      "text": "A learns that his wife, B, is in terrible danger. A, if he leaves his post of duty to save his wife, B, who is in terrible danger, will sacrifice lives and property he is in duty bound to safeguard",
+      "text": "A learns that his wife, B, is in terrible danger, but leaving his post to save her would sacrifice the lives and property he's duty-bound to protect.",
       "text_part2": "",
       "lead_ups": [
         "483a",
@@ -15565,7 +15565,7 @@ const PLOTTO_DATA = {
     },
     "519b": {
       "id": "519b",
-      "text": "A, over the phone, receives an agonized call from his wife, B, for help. B is in terrible danger. A rescues B",
+      "text": "B phones A in terror, begging for help, and he rescues her.",
       "text_part2": "",
       "lead_ups": [
         "519a",
@@ -15581,7 +15581,7 @@ const PLOTTO_DATA = {
     },
     "520": {
       "id": "520",
-      "text": "A, innocent, is arrested on a murder charge. A could prove an alibi and win freedom of a murder charge, but only by involving B-3, another man's wife. A's obligation to save himself, is opposed by an obligation to protect B-3, another man's wife",
+      "text": "A is arrested for a murder he didn't commit. His alibi would clear him, but it would expose B-3, another man's wife, so he must choose between saving himself and protecting her.",
       "text_part2": "",
       "lead_ups": [
         "371",
@@ -15603,7 +15603,7 @@ const PLOTTO_DATA = {
     },
     "521": {
       "id": "521",
-      "text": "A, B's husband, pretends to be innocent of a transgression, but B knows he is guilty",
+      "text": "A's wife, B, knows he's guilty, though he pretends to be innocent.",
       "text_part2": "",
       "lead_ups": [
         "382",
@@ -15624,7 +15624,7 @@ const PLOTTO_DATA = {
     },
     "522": {
       "id": "522",
-      "text": "A is unable to find a job and support his wife, B. A and his wife, B, find themselves face to face with starvation",
+      "text": "A can't find work to support his wife, B, and they face starvation.",
       "text_part2": "",
       "lead_ups": [
         "574a",
@@ -15649,7 +15649,7 @@ const PLOTTO_DATA = {
     },
     "523": {
       "id": "523",
-      "text": "A, because of extreme poverty, finds it impossible to remember his wife, B, with a Christmas present (or a gift on her birthday, or on their wedding anniversary)",
+      "text": "A is so poor that he can't give his wife, B, a Christmas, birthday or anniversary present.",
       "text_part2": "",
       "lead_ups": [
         "585b",
@@ -15694,7 +15694,7 @@ const PLOTTO_DATA = {
     },
     "524b": {
       "id": "524b",
-      "text": "A, elderly husband of youthful B, will die if a limb is not amputated. A refuses to have a limb amputated, preferring 'to die in one piece.' B, his wife, upholds him in his determination",
+      "text": "A, elderly husband of young B, will die unless a limb is amputated, but he'd rather 'die in one piece,' and she stands by his decision.",
       "text_part2": "",
       "lead_ups": [
         "408",
@@ -15713,7 +15713,7 @@ const PLOTTO_DATA = {
     },
     "525": {
       "id": "525",
-      "text": "A, married to B, attempts to carry out an infamous project in spite of family obligations",
+      "text": "A sets out on a disgraceful scheme despite his duty to his wife, B, and their family.",
       "text_part2": "",
       "lead_ups": [
         "420",
@@ -15739,7 +15739,7 @@ const PLOTTO_DATA = {
     },
     "526": {
       "id": "526",
-      "text": "A struggles to carry out an obligation to his deceased wife, B, which he considers sacred",
+      "text": "A struggles to fulfill what he considers a sacred duty to his late wife, B.",
       "text_part2": "",
       "lead_ups": [
         "474",
@@ -15779,7 +15779,7 @@ const PLOTTO_DATA = {
     },
     "528": {
       "id": "528",
-      "text": "A is the husband of worthy B, whom he does not love. A, married to B, whom he does not love, is haunted by memories of a former sweetheart, B-3, whom he still loves",
+      "text": "A doesn't love his good wife, B, and is haunted by memories of B-3, an old flame he still loves.",
       "text_part2": "",
       "lead_ups": [
         "365a",
@@ -15802,7 +15802,7 @@ const PLOTTO_DATA = {
     },
     "529a": {
       "id": "529a",
-      "text": "A, deeply in love with his wife, B, is made defendant in divorce proceedings started by B",
+      "text": "A loves his wife, B, deeply, but she sues him for divorce.",
       "text_part2": "",
       "lead_ups": [
         "530",
