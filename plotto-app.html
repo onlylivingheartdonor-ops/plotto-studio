@@ -1405,6 +1405,16 @@
         .added-popup { position: fixed; z-index: 1000; display: flex; gap: 10px; align-items: center; padding: 10px 14px; background: var(--text); color: var(--bg-input); border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.3); font-size: .9rem; }
         .added-popup[hidden] { display: none; }
         .added-popup button { background: none; border: 0; padding: 0; color: inherit; font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
+        .char-card { border: 1px solid var(--border); border-radius: 6px; padding: 8px 10px; margin-bottom: 8px; }
+        .char-desc { margin: 6px 0; font-size: 14px; line-height: 1.5; color: var(--text); }
+        .trait-panel fieldset { border: 0; padding: 0; margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 4px 12px; }
+        .trait-panel legend { font-weight: 600; font-size: 13px; margin-bottom: 4px; }
+        .trait-panel label { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; cursor: pointer; }
+        .trait-panel input { width: auto; margin: 0; accent-color: var(--accent); }
+        /* Structure page: story text large and dark, explanations small and gray */
+        #structure-beats-list, #tab-structure textarea, #tab-structure input { font-size: 1rem !important; line-height: 1.5; color: var(--text); }
+        #structure-beats-list ol { padding-left: 1.5em; }
+        #tab-structure .text-xs, #structure-beats-list em { font-size: 13px; color: var(--text-muted); }
         .browser-heading { font-size: 15px; margin: 8px 10px 4px; }
     </style>
 </head>
@@ -1826,7 +1836,7 @@
 
                 <div class="card card-compact" style="margin-top:12px;">
                     <div class="card-title">Character Descriptions</div>
-                    <p class="text-xs text-muted mb-8">Names are editable right here — change one and push again to update it everywhere. Descriptions are free-text, entirely up to you: appearance, personality, backstory, whatever helps you write them. Plotto Studio won't generate these for you.</p>
+                    <p class="text-xs text-muted mb-8">Names are editable right here — change one and push again to update it everywhere. Each character starts with a random description. Change it under Traits, add your own notes, or press 🎲 for another.</p>
                     <div id="character-descriptions-list"></div>
                 </div>
             </div>
@@ -3222,21 +3232,213 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             return Array.from(symbols);
         }
 
+        // ------------------------------------------------------------
+        // Character traits: tick boxes build the description, "Your
+        // notes" is the writer's own. Items in a group that share a
+        // key ([2]) can't both be ticked.
+        // ------------------------------------------------------------
+        const TRAIT_GROUPS = [
+            ['physical', 'Physical traits', [
+                ['short', 'short', 'height'], ['medium-height', 'medium-height', 'height'], ['tall', 'tall', 'height'],
+                ['extremely thin', 'extremely thin', 'build'], ['slim', 'slim', 'build'], ['sturdy', 'sturdy', 'build'],
+                ['broad-shouldered', 'broad-shouldered', 'build'], ['overweight', 'overweight', 'build'],
+                ['red hair', 'red hair', 'hair'], ['dark hair', 'dark hair', 'hair'], ['black hair', 'black hair', 'hair'],
+                ['blonde hair', 'blonde hair', 'hair'], ['sandy hair', 'sandy hair', 'hair'], ['curly brown hair', 'curly brown hair', 'hair'],
+                ['gray hair', 'gray hair', 'hair'], ['white hair', 'white hair', 'hair'], ['bald', 'a bald head', 'hair'],
+                ['snappy dresser', 'A snappy dresser', 'dress'], ['slovenly', 'Slovenly', 'dress'],
+                ['slow-moving', 'Slow-moving', 'move'], ['brisk', 'Brisk', 'move'], ['graceful', 'Graceful', 'grace'], ['clumsy', 'Clumsy', 'grace'],
+                ['scarred', 'Scarred'], ['wears glasses', 'Wears glasses']]],
+            ['intellectual', 'Intellectual traits', [
+                ['quick-witted', 'quick-witted', 'wit'], ['slow to catch on', 'slow to catch on', 'wit'], ['book-smart', 'book-smart'],
+                ['street-smart', 'street-smart'], ['curious', 'curious'], ['forgetful', 'forgetful', 'memory'],
+                ['good memory', 'blessed with a good memory', 'memory'], ['shrewd', 'shrewd', 'sense'], ['gullible', 'gullible', 'sense'],
+                ['imaginative', 'imaginative']]],
+            ['emotional', 'Emotional traits', [
+                ['short-tempered', 'short-tempered', 'temper'], ['patient', 'patient', 'temper'], ['nervous', 'nervous', 'nerves'],
+                ['calm', 'calm', 'nerves'], ['restless', 'restless', 'nerves'], ['shy', 'shy', 'social'], ['outgoing', 'outgoing', 'social'],
+                ['cheerful', 'cheerful', 'mood'], ['gloomy', 'gloomy', 'mood'], ['jealous', 'jealous'], ['generous', 'generous'],
+                ['stubborn', 'stubborn'], ['sentimental', 'sentimental', 'heart'], ['cold', 'cold', 'heart']]],
+            ['habits', 'Habits', [
+                ["finishes others' sentences", "Finishes other people's sentences"], ['remembers every slight', 'Remembers every slight'],
+                ['laughs at wrong moments', 'Laughs at the wrong moments'], ['hates asking for help', 'Hates to ask for help'],
+                ['argues about anything', 'Will argue about anything'], ['trusts too easily', 'Trusts too easily', 'trust'],
+                ['trusts almost no one', 'Trusts almost no one', 'trust'], ['hopeless with money', 'Hopeless with money'],
+                ['keeps careful lists', 'Keeps careful lists'], ['always running late', 'Always running late'],
+                ['notices everything', 'Says little and notices everything'], ["can't keep a secret", "Loves a secret and can't keep one"]]],
+            ['circumstances', 'Circumstances', [
+                ['wealthy', 'wealthy', 'money'], ['struggling for money', 'struggling for money', 'money'], ['deep in debt', 'deep in debt', 'money'],
+                ['recently widowed', 'recently widowed'], ['new in town', 'new in town'], ['well-connected', 'well-connected'],
+                ['out of work', 'out of work'], ['respected', 'respected'], ['under suspicion', 'under suspicion'], ['hiding a past', 'hiding a past']]]
+        ];
+        const ROLE_HABITS = {
+            '5': [['uses quiet threats', 'Never raises a voice when a quiet threat will do'], ['lies easily', 'Lies easily and smiles while doing it'], ['charming until crossed', 'Charming until crossed']],
+            '6': [['writes everything down', 'Writes everything down'], ["doesn't believe in coincidence", "Doesn't believe in coincidences"], ['bends rules', 'Bends rules when it suits']]
+        };
+        const OBJECT_LOOK = ['Small enough to hide in a coat pocket', 'Heavier than it looks', 'Old and badly scratched', 'Plain at first glance', 'Beautifully made', 'Wrapped in faded cloth'];
+        const OBJECT_HINT = ['People who see it want to touch it.', 'No one can say where it came from.', 'It carries a mark nobody recognizes.', 'Its owners have not been lucky.', 'It is worth far more than it appears.'];
+        const openTraits = new Set();
+
+        function pick(list) {
+            return list[Math.floor(Math.random() * list.length)];
+        }
+
+        const isObject = sym => /^X/.test(sym);
+        const isChild = sym => /^(CH|GCH)/.test(sym);
+        function isFemale(sym) {
+            const label = (CHARACTER_SYMBOLS.find(c => c.symbol === sym) || {}).label || '';
+            return /^(B|BX)($|-\d)/.test(sym) || /female|mother|sister|daughter|aunt|niece/i.test(label);
+        }
+
+        // The groups and boxes that make sense for this character
+        function traitGroups(sym) {
+            const role = (sym.match(/^[AB]-([56])$/) || [])[1];
+            return TRAIT_GROUPS
+                .filter(g => !(isChild(sym) && g[0] === 'circumstances'))
+                .map(([id, title, items]) => [id, title, items
+                    .filter(t => !(t[0] === 'bald' && (isFemale(sym) || isChild(sym))))
+                    .concat(id === 'habits' && role ? ROLE_HABITS[role] : [])]);
+        }
+
+        // A random set; circumstances are left for the writer to choose
+        function randomTraits(sym) {
+            const groups = Object.fromEntries(traitGroups(sym).map(([id, , items]) => [id, items]));
+            const one = list => pick(list)[0];
+            const keyed = key => groups.physical.filter(t => t[2] === key);
+            const old = /^(F|M|GF|GM|U|AU|SF|SM)-/.test(sym);
+            const hair = keyed('hair').filter(t => t[0] !== 'bald' && /^(gray|white)/.test(t[0]) === old);
+            const bald = !isFemale(sym) && !isChild(sym) && Math.random() < 0.15;
+            const set = [one(keyed('height')), bald ? 'bald' : one(hair)];
+            if (!isChild(sym)) set.push(one(keyed('build')), one(groups.physical.filter(t => t[2] === 'dress' || t[2] === 'move')));
+            set.push(one(groups.intellectual), one(groups.emotional));
+            if (!isChild(sym)) {
+                const role = (sym.match(/^[AB]-([56])$/) || [])[1];
+                set.push(one(role ? ROLE_HABITS[role] : groups.habits));
+            }
+            return set;
+        }
+
+        function joinWords(words) {
+            return words.length < 2 ? words.join('') : words.slice(0, -1).join(', ') + ' and ' + words[words.length - 1];
+        }
+
+        function composeDescription(sym) {
+            if (isObject(sym)) return state.characterDescriptions[sym] || '';
+            const chosen = state.characterTraits[sym] || [];
+            const cap = t => t.charAt(0).toUpperCase() + t.slice(1);
+            const out = [];
+            traitGroups(sym).forEach(([id, , items]) => {
+                const on = items.filter(t => chosen.includes(t[0]));
+                if (!on.length) return;
+                if (id === 'physical') {
+                    const size = on.filter(t => t[2] === 'height' || t[2] === 'build').map(t => t[1]);
+                    const hair = on.filter(t => t[2] === 'hair').map(t => t[1])[0];
+                    if (size.length) out.push(cap(joinWords(size)) + (hair ? ', with ' + hair : '') + '.');
+                    else if (hair) out.push('Has ' + hair + '.');
+                    on.filter(t => !['height', 'build', 'hair'].includes(t[2])).forEach(t => out.push(t[1] + '.'));
+                } else if (id === 'habits') {
+                    on.forEach(t => out.push(t[1] + '.'));
+                } else {
+                    out.push(cap(joinWords(on.map(t => t[1]))) + '.');
+                }
+            });
+            return out.join(' ');
+        }
+
+        // Give any new character a random start; never touch existing choices
+        function fillDescriptions(symbols) {
+            state.characterTraits = state.characterTraits || {};
+            state.characterNotes = state.characterNotes || {};
+            state.autoDescriptions = state.autoDescriptions || {};
+            let changed = false;
+            symbols.forEach(sym => {
+                if (state.characterTraits[sym] !== undefined) return;
+                // text typed before there were tick boxes becomes the writer's notes
+                const earlier = state.characterDescriptions[sym];
+                const typed = earlier && !state.autoDescriptions[sym];
+                if (typed) state.characterNotes[sym] = earlier;
+                state.characterTraits[sym] = typed || isObject(sym) ? [] : randomTraits(sym);
+                state.characterDescriptions[sym] = isObject(sym) && !typed ? `${pick(OBJECT_LOOK)}. ${pick(OBJECT_HINT)}` : '';
+                state.autoDescriptions[sym] = !typed;
+                changed = true;
+            });
+            if (changed) saveState();
+        }
+
+        function refreshCharacterCard(sym) {
+            const card = document.querySelector(`.char-card[data-sym="${sym}"]`);
+            if (!card) return;
+            card.querySelector('.char-desc').textContent = composeDescription(sym) || 'Nothing picked yet.';
+            card.querySelectorAll('.trait-panel input').forEach(box => {
+                box.checked = (state.characterTraits[sym] || []).includes(box.value);
+            });
+        }
+
+        function toggleTrait(sym, name, on) {
+            const items = traitGroups(sym).flatMap(g => g[2].map(t => ({ name: t[0], key: t[2] && g[0] + t[2] })));
+            const key = items.find(t => t.name === name).key;
+            const clash = on && key ? items.filter(t => t.key === key).map(t => t.name) : [];
+            const set = (state.characterTraits[sym] || []).filter(n => n !== name && !clash.includes(n));
+            if (on) set.push(name);
+            state.characterTraits[sym] = set;
+            state.autoDescriptions[sym] = false;
+            saveState();
+            refreshCharacterCard(sym);
+        }
+
+        function toggleTraitPanel(sym, btn) {
+            const panel = btn.closest('.char-card').querySelector('.trait-panel');
+            panel.hidden = !panel.hidden;
+            if (panel.hidden) openTraits.delete(sym); else openTraits.add(sym);
+            btn.textContent = (panel.hidden ? '▸' : '▾') + ' Traits';
+        }
+
+        function rerollDescription(sym) {
+            if (isObject(sym)) {
+                state.characterDescriptions[sym] = `${pick(OBJECT_LOOK)}. ${pick(OBJECT_HINT)}`;
+            } else {
+                const circumstances = TRAIT_GROUPS.find(g => g[0] === 'circumstances')[2].map(t => t[0]);
+                const kept = (state.characterTraits[sym] || []).filter(n => circumstances.includes(n));
+                state.characterTraits[sym] = [...randomTraits(sym), ...kept];
+            }
+            saveState();
+            refreshCharacterCard(sym);
+        }
+
+        // A new story gets new random ones; hand-picked ones and notes are kept
+        function dropAutoDescriptions() {
+            Object.keys(state.autoDescriptions || {}).forEach(sym => {
+                if (!state.autoDescriptions[sym]) return;
+                delete (state.characterTraits || {})[sym];
+                delete state.characterDescriptions[sym];
+                delete state.autoDescriptions[sym];
+            });
+        }
+
         function renderCharacterDescriptions() {
             const container = document.getElementById('character-descriptions-list');
             if (!container) return;
             const symbols = getRelevantCharacterSymbols();
+            fillDescriptions(symbols);
             container.innerHTML = symbols.map(sym => {
                 const name = state.characters[sym] || DEFAULT_NAMES[sym] || sym;
                 const label = (CHARACTER_SYMBOLS.find(s => s.symbol === sym) || {}).label || sym;
-                const desc = state.characterDescriptions[sym] || '';
+                const open = openTraits.has(sym);
+                const chosen = state.characterTraits[sym] || [];
+                const panel = isObject(sym) ? '' : traitGroups(sym).map(([, title, items]) => `
+                    <fieldset><legend>${title}</legend>${items.map(t => `
+                        <label><input type="checkbox" value="${escapeHtmlAttr(t[0])}"${chosen.includes(t[0]) ? ' checked' : ''} onchange="toggleTrait('${sym}', this.value, this.checked)"> ${escapeHtmlAttr(t[0])}</label>`).join('')}
+                    </fieldset>`).join('');
                 return `
-                    <div style="border:1px solid var(--border);border-radius:6px;padding:8px 10px;margin-bottom:8px;">
+                    <div class="char-card" data-sym="${sym}">
                         <div class="flex" style="gap:6px;align-items:center;">
                             <input type="text" value="${escapeHtmlAttr(name)}" style="font-weight:600;font-size:14px;flex:1;min-width:100px;padding:4px 6px;" oninput="updateCharacterName('${sym}', this.value)">
                             <span class="text-xs text-muted">(${sym} — ${escapeHtmlAttr(label)})</span>
+                            <button type="button" class="btn btn-sm" title="Another random description" onclick="rerollDescription('${sym}')">🎲</button>
                         </div>
-                        <textarea rows="2" style="width:100%;margin-top:4px;font-size:14px;font-family:var(--font);" placeholder="Describe ${escapeHtmlAttr(name)}..." oninput="updateCharacterDescription('${sym}', this.value)">${escapeHtmlAttr(desc)}</textarea>
+                        <p class="char-desc">${escapeHtmlAttr(composeDescription(sym)) || 'Nothing picked yet.'}</p>
+                        ${isObject(sym) ? '' : `<button type="button" class="btn btn-sm" onclick="toggleTraitPanel('${sym}', this)">${open ? '▾' : '▸'} Traits</button>
+                        <div class="trait-panel"${open ? '' : ' hidden'}>${panel}</div>`}
+                        <textarea rows="2" style="width:100%;margin-top:6px;font-size:14px;font-family:var(--font);" placeholder="Your notes about ${escapeHtmlAttr(name)}..." oninput="updateCharacterNotes('${sym}', this.value)">${escapeHtmlAttr(state.characterNotes[sym] || '')}</textarea>
                     </div>
                 `;
             }).join('');
@@ -3247,8 +3449,8 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             saveState();
         }
 
-        function updateCharacterDescription(sym, value) {
-            state.characterDescriptions[sym] = value;
+        function updateCharacterNotes(sym, value) {
+            state.characterNotes[sym] = value;
             saveState();
         }
 
@@ -3258,11 +3460,13 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                 showToast('No characters to push yet.');
                 return;
             }
-            let html = '';
+            fillDescriptions(symbols);
+            let html = '<p><small><em>Edit these in the Characters section.</em></small></p>';
             symbols.forEach(sym => {
                 const name = state.characters[sym] || DEFAULT_NAMES[sym] || sym;
-                const desc = state.characterDescriptions[sym] && state.characterDescriptions[sym].trim();
-                html += `<h3>${escapeHtmlAttr(name)}</h3><p>${desc ? escapeHtmlAttr(desc).replace(/\n/g, '<br>') : '<em>No description yet — add one in the Characters section.</em>'}</p>`;
+                const desc = composeDescription(sym);
+                const notes = (state.characterNotes[sym] || '').trim();
+                html += `<h3>${escapeHtmlAttr(name)}</h3>${[desc, notes].filter(Boolean).map(t => `<p>${escapeHtmlAttr(t).replace(/\n/g, '<br>')}</p>`).join('')}`;
             });
             pushToDocumentSection('Characters', html);
             // Names may have changed — refresh anywhere they're substituted in.
@@ -3508,9 +3712,9 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                 <circle cx="340" cy="30" r="4" fill="var(--text)"/>
                 <circle cx="640" cy="160" r="4" fill="var(--text)"/>
                 <text x="40" y="180" text-anchor="middle" font-size="12" fill="var(--text-muted)">Exposition</text>
-                <text x="190" y="90" text-anchor="middle" font-size="12" fill="var(--text-muted)">Rising Action</text>
+                <text x="165" y="80" text-anchor="end" font-size="12" fill="var(--text-muted)">Rising Action</text>
                 <text x="340" y="18" text-anchor="middle" font-size="13" font-weight="600" fill="var(--text)">Climax</text>
-                <text x="490" y="90" text-anchor="middle" font-size="12" fill="var(--text-muted)">Falling Action</text>
+                <text x="515" y="80" text-anchor="start" font-size="12" fill="var(--text-muted)">Falling Action</text>
                 <text x="640" y="180" text-anchor="middle" font-size="12" fill="var(--text-muted)">Resolution</text>
             `;
         }
@@ -5204,6 +5408,8 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                     renderAChain();
                     renderBChain();
                     updateOutput();
+                    dropAutoDescriptions();
+                    saveState();
                     showToast('All plots cleared.');
                 }
             });
