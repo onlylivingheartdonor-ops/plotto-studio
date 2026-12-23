@@ -843,7 +843,7 @@
         .aplot-ways .landing-column[hidden] { display: none; }
         .aplot-heading { font-size: 15px; border-top: 2px solid var(--border); padding-top: 10px; margin-bottom: 8px; }
         #panel-output[hidden] { display: none; }
-        #builder-conflict-list .conflict-item { cursor: default; }
+        .browse-list .conflict-item { cursor: default; }
         .add-btns { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 
         .plot-tabbar .plot-tab { padding: 4px 8px; }
@@ -1397,17 +1397,17 @@
         .ab-tip { background: var(--tip-bg); color: var(--tip-text); border-left: 6px solid var(--tip-edge); border-radius: 6px; padding: 8px 12px; margin-bottom: 8px; }
         .conflict-item .id { font-size: 12px; font-weight: 500; color: var(--text-muted); }
         #doc-editor { background: var(--field); }
-        #builder-conflict-list .pick-row { display: flex; gap: 8px; align-items: flex-start; cursor: pointer; }
+        .browse-list .pick-row { display: flex; gap: 8px; align-items: flex-start; cursor: pointer; }
         .pick-row input { width: auto; margin-top: 3px; flex-shrink: 0; accent-color: var(--accent); }
         .pick-row.selected, .pick-row.selected:hover { background: var(--bg-input); box-shadow: inset 4px 0 0 var(--accent); }
         .browser-bar[hidden] { display: none; }
         .browser-bar { display: flex; flex-wrap: wrap; gap: 6px; flex-shrink: 0; margin-top: 8px; }
         .btn:disabled, .btn:disabled:hover { opacity: .4; cursor: default; }
-        #builder-conflict-list .conflict-item .text { font-size: 1rem; line-height: 1.5; color: var(--text); }
-        #builder-conflict-list .browse-row { cursor: pointer; }
-        #builder-conflict-list .browse-row .add-btns { display: none; }
-        #builder-conflict-list .browse-row.open { background: var(--bg-input); box-shadow: inset 4px 0 0 var(--accent); }
-        #builder-conflict-list .browse-row.open .add-btns { display: flex; }
+        .browse-list .conflict-item .text { font-size: 1rem; line-height: 1.5; color: var(--text); }
+        .browse-list .browse-row { cursor: pointer; }
+        .browse-list .browse-row .add-btns { display: none; }
+        .browse-list .browse-row.open { background: var(--bg-input); box-shadow: inset 4px 0 0 var(--accent); }
+        .browse-list .browse-row.open .add-btns { display: flex; }
         .picked-box { margin: 8px 6px 4px; padding: 8px 10px; background: var(--bg-input); border: 1px solid var(--border); border-radius: 6px; font-size: 1rem; line-height: 1.5; color: var(--text); }
         .picked-box p { margin: 2px 0 0; }
         .pick-hint { font-weight: 400; color: var(--text-muted); }
@@ -1436,6 +1436,10 @@
         .shape-move, .shape-star { font-size: 12px; }
         .shape-star { font-weight: 600; }
         .browser-heading { font-size: 15px; margin: 8px 10px 4px; }
+        .browse-list .doctor-row { position: relative; padding-right: 34px; }
+        .doctor-match { font-size: 13px; font-weight: 600; color: var(--text); margin-bottom: 2px; }
+        .doctor-match span { font-weight: 400; color: var(--text-muted); }
+        .doctor-more { margin: 8px 6px; }
     </style>
 </head>
 <body>
@@ -1716,7 +1720,7 @@
                             </select>
                             <button class="btn btn-sm" id="builder-browse-btn">Browse</button>
                         </div>
-                        <div id="builder-conflict-list" class="conflict-list" style="flex:1;min-height:0;max-height:none;margin-top:4px;">
+                        <div id="builder-conflict-list" class="conflict-list browse-list" style="flex:1;min-height:0;max-height:none;margin-top:4px;">
                             <div class="empty-state"><span class="icon">📖</span><h3>No conflicts</h3><p>Click Browse to see conflicts.</p></div>
                         </div>
                         <div class="browser-bar" id="browser-bar" hidden>
@@ -1761,22 +1765,22 @@
                             </div>
 
                 <div class="plot-panel" id="panel-doctor">
-                                <div class="card card-compact">
-                    <p class="text-sm text-muted mb-8">Describe your plot problem. The Plot Doctor will search for relevant conflicts.</p>
-                    <textarea id="doctor-problem" placeholder="Example: My protagonist is trapped in a burning building and I don't know how he escapes..." style="min-height:60px;"></textarea>
-                    <div class="flex mt-8" style="gap:6px;">
-                        <div style="flex:1;"><label class="text-xs text-muted">Goal</label><select id="doctor-goal" style="font-size:14px;"><option value="">— Select —</option><option value="revenge">Revenge</option><option value="save">Save someone</option><option value="escape">Escape danger</option><option value="prove">Prove innocence</option><option value="justice">Get justice</option><option value="love">Win love</option><option value="wealth">Achieve wealth</option><option value="truth">Discover truth</option></select></div>
-                        <div style="flex:1;"><label class="text-xs text-muted">Obstacle</label><select id="doctor-obstacle" style="font-size:14px;"><option value="">— Select —</option><option value="enemy">An enemy</option><option value="legal">Legal trouble</option><option value="weakness">Personal weakness</option><option value="circumstance">Circumstance</option><option value="love">Love / relationship</option><option value="secret">A secret</option><option value="death">Threat of death</option></select></div>
-                        <button class="btn btn-primary btn-sm" id="doctor-search-btn" style="align-self:flex-end;">🔍 Find</button>
+                    <div class="card card-compact">
+                        <p class="text-sm text-muted mb-8">Describe your dilemma in your own words. The Plot Doctor lists the closest things Cook came up with.</p>
+                        <textarea id="doctor-problem" placeholder="Example: A widow must save the family farm before the bank takes it." style="min-height:60px;"></textarea>
+                        <div class="flex mt-8"><button class="btn btn-primary btn-sm" id="doctor-search-btn">🔍 Find</button></div>
+                    </div>
+                    <div class="card card-compact" style="flex:1;overflow:hidden;display:flex;flex-direction:column;min-height:0;">
+                        <span class="card-title">Results</span>
+                        <div id="doctor-results-list" class="conflict-list browse-list" style="flex:1;min-height:0;max-height:none;margin-top:4px;"></div>
+                        <div class="browser-bar" id="doctor-bar" hidden>
+                            <button type="button" class="btn btn-sm" data-add="a" disabled>Add to A</button>
+                            <button type="button" class="btn btn-sm" data-add="b" disabled>Add to B</button>
+                            <button type="button" class="btn btn-sm" data-dir="before" data-label="⬆ What came before" disabled>⬆ What came before</button>
+                            <button type="button" class="btn btn-sm" data-dir="next" data-label="⬇ What could happen next" disabled>⬇ What could happen next</button>
+                        </div>
                     </div>
                 </div>
-                <div class="card card-compact" style="flex:1;overflow:hidden;display:flex;flex-direction:column;min-height:0;">
-                    <span class="card-title">Results</span>
-                    <div id="doctor-results-list" class="conflict-list" style="flex:1;min-height:0;max-height:none;margin-top:4px;">
-                        <div class="empty-state"><span class="icon">🔍</span><h3>No search yet</h3><p>Describe your problem and click Find.</p></div>
-                    </div>
-                </div>
-                            </div>
 
                 <!-- More tools (relocated to the bottom, pending a permanent home) -->
 
@@ -1965,7 +1969,7 @@
                 <div class="help-section"><h3>📄 The Document pane</h3><p>The pane on the right is your story on paper. Each screen has a <strong>Push to Document</strong> button, which replaces that section of the Document with your current choices. You can edit the Document directly, then export it as RTF, Word or PDF.</p></div>
                 <div class="help-section"><h3>✨ Do It For Me</h3><p>Fills in a whole first draft for you to react to. It asks once before replacing anything.</p></div>
                 <div class="help-section"><h3>🌍 World and 🎭 Genre</h3><p>Pick a world type and a genre, and reshape their descriptions to fit your story. The World screen also has a notes box of your own.</p></div>
-                <div class="help-section"><h3>📝 Plot</h3><ul><li><strong>A-Plot:</strong> say what your hero wants and what is in the way, then build a chain or pick beats yourself. Lock the beats you want to keep.</li><li><strong>B-Plot:</strong> a second thread alongside the main one.</li><li><strong>Conflict Browser:</strong> search all the conflicts, filter by group, see what could come before or after, and add one to either plot.</li><li><strong>Outline:</strong> turn your beats into events and theme notes. Add rows with <strong>+</strong>, remove them with the red <strong>✕</strong>.</li><li><strong>Brainstorm:</strong> a random conflict, a free-write pad and a writing challenge.</li><li><strong>Plot Doctor:</strong> describe what is stuck, choose a goal and obstacle, and get conflicts that might move it.</li></ul></div>
+                <div class="help-section"><h3>📝 Plot</h3><ul><li><strong>A-Plot:</strong> say what your hero wants and what is in the way, then build a chain or pick beats yourself. Lock the beats you want to keep.</li><li><strong>B-Plot:</strong> a second thread alongside the main one.</li><li><strong>Conflict Browser:</strong> search all the conflicts, filter by group, see what could come before or after, and add one to either plot.</li><li><strong>Outline:</strong> turn your beats into events and theme notes. Add rows with <strong>+</strong>, remove them with the red <strong>✕</strong>.</li><li><strong>Brainstorm:</strong> a random conflict, a free-write pad and a writing challenge.</li><li><strong>Plot Doctor:</strong> describe your dilemma in your own words and get the closest things Cook came up with, each showing the percentage of your words it matched. Remove the ones you don’t want, or click one to see what came before and what could happen next, and add it to your plot. It matches words, so name the people, places and objects.</li></ul></div>
                 <div class="help-section"><h3>🧑‍🤝‍🧑 Characters</h3><p>Change names, generate new ones, tick traits and add your own notes.</p></div>
                 <div class="help-section"><h3>💭 Theme</h3><p>Say what a character comes to learn, or borrow a theme from the list. Themes can be edited or removed.</p></div>
                 <div class="help-section"><h3>📈 Structure</h3><p>Choose a story shape and see where your plot beats fall on it. The next-to-last beat starts as the climax. Click any beat to choose a different one.</p></div>
@@ -2211,6 +2215,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             characterDescriptions: {},
             themes: [],
             structureShape: null,
+            doctor: { problem: '', results: null, shown: 10 },
             denouement: { must: '', cannot: '', characterEndings: {}, wishlist: '' }
         };
 
@@ -2292,6 +2297,8 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             renderSavedPlots();
             updateOutput();
             loadDocumentState();
+            document.getElementById('doctor-problem').value = state.doctor.problem;
+            resetView(DOCTOR);
             setupEventListeners();
             applyTheme();
             const message = sessionStorage.getItem('plotto_message');
@@ -2516,6 +2523,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             if (document.getElementById('tab-builder').classList.contains('active')) {
                 browseConflicts();
             }
+            resetView(DOCTOR);
         }
 
         // ============================================================
@@ -4801,10 +4809,11 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         // CONFLICT BROWSER
         // ============================================================
 
-        let browserHistory = [];   // earlier views, to go Back to
-        let browserView = null;    // null = the search list, otherwise { id, dir }
-        let browserSelected = null;
-        let browserScroll = 0;
+        // The Conflict Browser and the Plot Doctor share these views.
+        // history: earlier views, to go Back to; view: null = the search list, otherwise { id, dir }
+        const BROWSER = { list: 'builder-conflict-list', bar: 'browser-bar', history: [], view: null, selected: null, listHtml: () => browserSearchHtml() };
+        const DOCTOR = { list: 'doctor-results-list', bar: 'doctor-bar', history: [], view: null, selected: null, listHtml: () => doctorListHtml() };
+        const listEl = v => document.getElementById(v.list);
 
         // The search list: each entry has its own buttons
         function moreButton(c, dir, label) {
@@ -4812,9 +4821,10 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             return n ? `<button type="button" class="btn btn-sm" data-go="${c.id}" data-dir="${dir}">${label} (${n})</button>` : '';
         }
 
-        function browserListItemHtml(c) {
+        function browserListItemHtml(c, v, extra) {
             return `
-                <div class="conflict-item browse-row${c.id === browserSelected ? ' open' : ''}" data-id="${c.id}" tabindex="0">
+                <div class="conflict-item browse-row${extra ? ' doctor-row' : ''}${c.id === v.selected ? ' open' : ''}" data-id="${c.id}" tabindex="0">
+                    ${extra || ''}
                     <span class="id">${c.id}</span>
                     <span class="text">${replaceSymbols(c.text)}</span>
                     <div class="add-btns">
@@ -4830,20 +4840,20 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         }
 
         // Before / next views: pick one, then use the bar underneath
-        function browserItemHtml(c) {
-            const on = c.id === browserSelected;
+        function browserItemHtml(c, v) {
+            const on = c.id === v.selected;
             return `
                 <label class="conflict-item pick-row${on ? ' selected' : ''}">
-                    <input type="radio" name="browser-pick" value="${c.id}"${on ? ' checked' : ''} />
+                    <input type="radio" name="${v.list}-pick" value="${c.id}"${on ? ' checked' : ''} />
                     <span><span class="id">${c.id}</span><span class="text">${replaceSymbols(c.text)}</span></span>
                 </label>
             `;
         }
 
-        function updateBrowserBar() {
-            const c = browserSelected && CONFLICT_MAP[browserSelected];
-            document.querySelectorAll('#browser-bar [data-add]').forEach(btn => { btn.disabled = !c; });
-            document.querySelectorAll('#browser-bar [data-dir]').forEach(btn => {
+        function updateBrowserBar(v) {
+            const c = v.selected && CONFLICT_MAP[v.selected];
+            document.querySelectorAll(`#${v.bar} [data-add]`).forEach(btn => { btn.disabled = !c; });
+            document.querySelectorAll(`#${v.bar} [data-dir]`).forEach(btn => {
                 const n = c ? followableIds(btn.dataset.dir === 'before' ? c.lead_ups : c.carry_ons).length : 0;
                 btn.disabled = !n;
                 btn.textContent = btn.dataset.label + (c ? ` (${n})` : '');
@@ -4864,82 +4874,111 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             return results;
         }
 
-        function renderBrowser() {
+        function browserSearchHtml() {
+            const results = browserResults();
+            return results.length
+                ? results.map(c => browserListItemHtml(c, BROWSER)).join('')
+                : `<div class="empty-state"><span class="icon">📖</span><h3>No conflicts found</h3></div>`;
+        }
+
+        function renderBrowser(v) {
             hideAddedPopup();
-            const container = document.getElementById('builder-conflict-list');
-            if (browserView !== null) {
-                const from = CONFLICT_MAP[browserView.id];
-                const before = browserView.dir === 'before';
+            const container = listEl(v);
+            if (v.view !== null) {
+                const from = CONFLICT_MAP[v.view.id];
+                const before = v.view.dir === 'before';
                 const entries = followableIds(before ? from.lead_ups : from.carry_ons).map(id => CONFLICT_MAP[id]);
                 container.innerHTML = '<button type="button" class="btn btn-sm" data-back="1">← Back</button>' +
                     `<div class="picked-box"><strong>You picked</strong><p>${replaceSymbols(from.text)}</p></div>` +
                     `<h3 class="browser-heading">${before ? 'What came before' : 'What could happen next'} <span class="pick-hint">(select one)</span></h3>` +
-                    entries.map(browserItemHtml).join('');
+                    entries.map(c => browserItemHtml(c, v)).join('');
             } else {
-                const results = browserResults();
-                container.innerHTML = results.length
-                    ? results.map(browserListItemHtml).join('')
-                    : `<div class="empty-state"><span class="icon">📖</span><h3>No conflicts found</h3></div>`;
+                container.innerHTML = v.listHtml();
             }
-            document.getElementById('browser-bar').hidden = browserView === null;
-            updateBrowserBar();
+            document.getElementById(v.bar).hidden = v.view === null;
+            updateBrowserBar(v);
+        }
+
+        // Back to the top of the search list
+        function resetView(v) {
+            v.history = [];
+            v.view = null;
+            v.selected = null;
+            renderBrowser(v);
+            listEl(v).scrollTop = 0;
         }
 
         // Browse button / Enter: start again from the list
         function browseConflicts() {
-            browserHistory = [];
-            browserView = null;
-            browserSelected = null;
-            renderBrowser();
-            document.getElementById('builder-conflict-list').scrollTop = 0;
+            resetView(BROWSER);
         }
 
-        function browserPick(e) {
-            if (e.target.name !== 'browser-pick') return;
-            browserSelected = e.target.value;
-            document.querySelectorAll('#builder-conflict-list .pick-row').forEach(row => {
+        function browserPick(e, v) {
+            if (e.target.type !== 'radio') return;
+            v.selected = e.target.value;
+            listEl(v).querySelectorAll('.pick-row').forEach(row => {
                 row.classList.toggle('selected', row.contains(e.target));
             });
-            updateBrowserBar();
+            updateBrowserBar(v);
         }
 
-        function browserFollow(id, dir) {
-            const list = document.getElementById('builder-conflict-list');
-            browserHistory.push({ view: browserView, selected: browserSelected, scroll: list.scrollTop });
-            browserView = { id, dir };
-            browserSelected = null;
-            renderBrowser();
+        function browserFollow(id, dir, v) {
+            const list = listEl(v);
+            v.history.push({ view: v.view, selected: v.selected, scroll: list.scrollTop });
+            v.view = { id, dir };
+            v.selected = null;
+            renderBrowser(v);
             list.scrollTop = 0;
         }
 
-        function browserClick(e) {
+        function browserClick(e, v) {
             const btn = e.target.closest('button');
             if (!btn) {
                 const row = e.target.closest('.browse-row');
-                if (row) toggleBrowserRow(row);
+                if (row) toggleBrowserRow(row, v);
                 return;
             }
             if (btn.dataset.go) {
-                browserFollow(btn.dataset.go, btn.dataset.dir);
+                browserFollow(btn.dataset.go, btn.dataset.dir, v);
             } else if (btn.dataset.add) {
-                const id = btn.closest('.conflict-item').dataset.id;
-                addFromBrowser(btn, id);
+                addFromBrowser(btn, btn.closest('.conflict-item').dataset.id);
+            } else if (btn.dataset.remove) {
+                removeDoctorResult(btn.dataset.remove);
+            } else if (btn.dataset.more) {
+                state.doctor.shown += 10;
+                saveState();
+                const top = listEl(v).scrollTop;
+                renderBrowser(v);
+                listEl(v).scrollTop = top;
             } else if (btn.dataset.back) {
-                const last = browserHistory.pop();
+                const last = v.history.pop();
                 if (!last) return;
-                browserView = last.view;
-                browserSelected = last.selected;
-                renderBrowser();
-                document.getElementById('builder-conflict-list').scrollTop = last.scroll;
+                v.view = last.view;
+                v.selected = last.selected;
+                renderBrowser(v);
+                listEl(v).scrollTop = last.scroll;
             }
         }
 
         // Search list: an entry shows its buttons only when clicked
-        function toggleBrowserRow(row) {
+        function toggleBrowserRow(row, v) {
             const open = !row.classList.contains('open');
-            document.querySelectorAll('#builder-conflict-list .browse-row.open').forEach(r => r.classList.remove('open'));
+            listEl(v).querySelectorAll('.browse-row.open').forEach(r => r.classList.remove('open'));
             row.classList.toggle('open', open);
-            browserSelected = open ? row.dataset.id : null;
+            v.selected = open ? row.dataset.id : null;
+        }
+
+        // Wire up one list and its bar
+        function wireBrowser(v) {
+            listEl(v).addEventListener('click', e => browserClick(e, v));
+            listEl(v).addEventListener('change', e => browserPick(e, v));
+            listEl(v).addEventListener('keydown', e => {
+                if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('browse-row')) {
+                    e.preventDefault();
+                    toggleBrowserRow(e.target, v);
+                }
+            });
+            document.getElementById(v.bar).addEventListener('click', e => browserAction(e, v));
         }
 
         // Popup beside the button, so it is clear the entry was added
@@ -4968,11 +5007,11 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             document.getElementById('added-popup').hidden = true;
         }
 
-        function browserAction(e) {
+        function browserAction(e, v) {
             const btn = e.target.closest('button');
-            if (!btn || !browserSelected) return;
-            if (btn.dataset.add) addFromBrowser(btn, browserSelected);
-            else browserFollow(browserSelected, btn.dataset.dir);
+            if (!btn || !v.selected) return;
+            if (btn.dataset.add) addFromBrowser(btn, v.selected);
+            else browserFollow(v.selected, btn.dataset.dir, v);
         }
 
         // ------------------------------------------------------------
@@ -4983,7 +5022,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             document.querySelectorAll('.aplot-ways .landing-column').forEach(c => { c.hidden = c.dataset.way !== way; });
         }
 
-        let lastPlot = 'a';   // where Brainstorm and Plot Doctor add to
+        let lastPlot = 'a';   // where Brainstorm adds to
 
         function showPlotTab(name) {
             hideAddedPopup();
@@ -5210,78 +5249,123 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
         // PLOT DOCTOR
         // ============================================================
 
-        function doctorSearch() {
-            const problem = document.getElementById('doctor-problem').value.toLowerCase();
-            const goal = document.getElementById('doctor-goal').value;
-            const obstacle = document.getElementById('doctor-obstacle').value;
-            const container = document.getElementById('doctor-results-list');
+        // Ordinary words that say nothing about the trouble
+        const DOCTOR_SKIP = new Set(('the a an and or but of to in on at for with from by his her hers he she him them they their it its is are was be been being has have had do does did not no ' +
+            'who whom which what when where while that this these those there here then than so as if into out up down over under after before again about against between through other another each ' +
+            'any all some one two both neither either will would can could may might must shall should my our your me we you man woman person hero heroine villain story plot character middle end ' +
+            'ending beginning need needs want wants get gets got make makes take takes thing nothing something happens happen back down same certain himself herself order become becomes find finds').split(' '));
 
-            let results = Object.values(CONFLICT_MAP);
+        // Words that count as related
+        const DOCTOR_RELATED = ['theft thief steal stolen rob robbery robber burglar', 'accuse accusation blame charge suspect suspicion frame',
+            'innocent innocence guiltless clear vindicate prove', 'law legal court trial judge arrest police prison jail',
+            'money wealth fortune rich debt bank mortgage pay loan inheritance', 'poor poverty ruin destitute penniless', 'farm ranch land property home estate',
+            'widow widower bereaved', 'sister brother sibling', 'father mother parent son daughter child family', 'love sweetheart beloved affection romance courtship',
+            'marry marriage married wed wedding husband wife', 'rival jealous jealousy compete', 'secret hidden conceal mystery unknown', 'truth discover reveal learn expose',
+            'lie lies deceive deception false pretend disguise', 'kill murder death die slay', 'revenge avenge vengeance retaliation', 'save rescue protect defend',
+            'escape flee flight', 'fire burn blaze flames', 'trap imprison captive prisoner locked', 'danger peril risk', 'enemy foe adversary', 'fear coward cowardice afraid',
+            'friend friendship comrade'];
 
-            if (goal) {
-                const goalMap = {
-                    'revenge': ['revenge', 'avenge', 'retaliation', 'enemy'],
-                    'save': ['save', 'rescue', 'protect', 'help'],
-                    'escape': ['escape', 'flee', 'flight', 'prison'],
-                    'prove': ['prove', 'innocence', 'clear', 'accuse'],
-                    'justice': ['justice', 'right', 'law', 'trial'],
-                    'love': ['love', 'marriage', 'courtship', 'sweetheart'],
-                    'wealth': ['wealth', 'fortune', 'money', 'rich'],
-                    'truth': ['truth', 'secret', 'discover', 'reveal']
-                };
-                const keywords = goalMap[goal] || [];
-                results = results.filter(c => keywords.some(k => c.text.toLowerCase().includes(k)));
+        // Cut simple endings so "stolen", "steals" and "married", "marry" line up
+        function doctorStem(w) {
+            for (const end of ['ing', 'edly', 'ed', 'es', 's', 'ly']) {
+                if (w.endsWith(end) && w.length - end.length >= 3) { w = w.slice(0, -end.length); break; }
             }
+            if (w.length > 3 && w.slice(-1) === w.slice(-2, -1) && !'lsz'.includes(w.slice(-1))) w = w.slice(0, -1);
+            if (w.endsWith('e') && w.length > 3) w = w.slice(0, -1);
+            if (w.endsWith('y') && w.length > 3) w = w.slice(0, -1) + 'i';
+            return w;
+        }
 
-            if (obstacle) {
-                const obstacleMap = {
-                    'enemy': ['enemy', 'rival', 'foe', 'adversary'],
-                    'legal': ['law', 'trial', 'arrest', 'court'],
-                    'weakness': ['weakness', 'fear', 'coward', 'habit'],
-                    'circumstance': ['accident', 'circumstance', 'storm', 'shipwreck'],
-                    'love': ['love', 'married', 'sweetheart', 'husband', 'wife'],
-                    'secret': ['secret', 'mystery', 'hidden', 'unknown'],
-                    'death': ['death', 'die', 'kill', 'murder']
-                };
-                const keywords = obstacleMap[obstacle] || [];
-                results = results.filter(c => keywords.some(k => c.text.toLowerCase().includes(k)));
-            }
+        const doctorWords = text => (text.toLowerCase().match(/[a-z]+/g) || []).filter(w => w.length > 2 && !DOCTOR_SKIP.has(w));
 
-            if (problem && problem.length > 3) {
-                const words = problem.split(/\s+/).filter(w => w.length > 3);
-                results = results.filter(c => words.some(w => c.text.toLowerCase().includes(w)));
-            }
+        let doctorIndex = null;   // built on the first search
 
-            if (results.length === 0) {
-                container.innerHTML =
-                    `<div class="empty-state"><span class="icon">🔍</span><h3>No matches</h3><p>Try adjusting your search terms.</p></div>`;
-                return;
-            }
-
-            let html = '';
-            for (const c of results.slice(0, 20)) {
-                const text = replaceSymbols(c.text);
-                html += `
-                    <div class="conflict-item" data-id="${c.id}">
-                        <div>
-                            <span class="id">${c.id}</span>
-                            <span class="text">${text}</span>
-                        </div>
-                        <div class="refs">⬆ ${c.lead_ups ? c.lead_ups.join(', ') : '—'} &nbsp;|&nbsp; ⬇ ${c.carry_ons ? c.carry_ons.join(', ') : '—'}</div>
-                    </div>
-                `;
-            }
-            container.innerHTML = html;
-
-            container.querySelectorAll('.conflict-item').forEach(el => {
-                el.addEventListener('click', function() {
-                    if (lastPlot === 'b') {
-                        addToBChain(this.dataset.id);
-                    } else {
-                        addToAChain(this.dataset.id);
-                    }
-                });
+        function buildDoctorIndex() {
+            const entries = Object.values(CONFLICT_MAP).map(c => {
+                const counts = new Map();
+                let length = 0;
+                for (const w of doctorWords(c.text)) {
+                    const k = doctorStem(w);
+                    counts.set(k, (counts.get(k) || 0) + 1);
+                    length++;
+                }
+                return { id: c.id, counts, length };
             });
+            const found = new Map();
+            entries.forEach(e => e.counts.forEach((n, k) => found.set(k, (found.get(k) || 0) + 1)));
+            const average = entries.reduce((t, e) => t + e.length, 0) / entries.length;
+            const related = new Map();
+            DOCTOR_RELATED.forEach(group => {
+                const keys = group.split(' ').map(doctorStem);
+                keys.forEach(k => related.set(k, new Set([...(related.get(k) || []), ...keys])));
+            });
+            return { entries, found, average, related };
+        }
+
+        // Each entry's score is the share of the writer's words it covers,
+        // unusual words counting for more. Related words count a little less.
+        function doctorMatches(problem) {
+            doctorIndex = doctorIndex || buildDoctorIndex();
+            const { entries, found, average, related } = doctorIndex;
+            const names = new Set(['A', 'B'].flatMap(s => doctorWords(state.characters[s] || '')));
+            const asked = new Map();
+            doctorWords(problem).filter(w => !names.has(w)).forEach(w => {
+                if (!asked.has(doctorStem(w))) asked.set(doctorStem(w), w);
+            });
+            // a word Cook never uses still counts against the match
+            const weight = k => Math.log(1 + entries.length / Math.max(found.get(k) || 5, 1));
+            const total = [...asked.keys()].reduce((t, k) => t + weight(k), 0);
+            const results = [];
+            for (const e of entries) {
+                let covered = 0, strength = 0;
+                const words = [], used = new Set();
+                for (const [key, word] of asked) {
+                    let hit = e.counts.has(key) ? key : null, share = 1;
+                    if (!hit) {
+                        hit = [...(related.get(key) || [])].find(k => e.counts.has(k) && !asked.has(k) && !used.has(k)) || null;
+                        share = 0.8;
+                    }
+                    if (!hit) continue;
+                    used.add(hit);
+                    const n = e.counts.get(hit);
+                    covered += weight(key) * share;
+                    strength += weight(key) * share * n * 2.2 / (n + 1.2 * (0.25 + 0.75 * e.length / average));
+                    words.push(word);
+                }
+                if (words.length) results.push({ id: e.id, pct: Math.round(100 * covered / total), words, strength });
+            }
+            results.sort((a, b) => b.pct - a.pct || b.strength - a.strength);
+            return results.slice(0, 50).map(({ id, pct, words }) => ({ id, pct, words }));
+        }
+
+        function doctorSearch() {
+            const problem = document.getElementById('doctor-problem').value.trim();
+            if (!problem) { showToast('Describe your dilemma first.'); return; }
+            state.doctor = { problem, results: doctorMatches(problem), shown: 10 };
+            saveState();
+            resetView(DOCTOR);
+        }
+
+        function doctorListHtml() {
+            const d = state.doctor;
+            const empty = (title, text) => `<div class="empty-state"><span class="icon">🔍</span><h3>${title}</h3><p>${text}</p></div>`;
+            if (!d.results) return empty('No search yet', 'Describe your dilemma and click Find.');
+            const results = d.results.filter(r => CONFLICT_MAP[r.id]);
+            if (!results.length) return empty('Cook has nothing close', 'Try naming the people, the place or the object.');
+            const left = results.length - d.shown;
+            return results.slice(0, d.shown).map(r => browserListItemHtml(CONFLICT_MAP[r.id], DOCTOR,
+                `<button type="button" class="outline-x" data-remove="${r.id}" title="Remove from this list" aria-label="Remove from this list">✕</button>` +
+                `<div class="doctor-match">${Number(r.pct)}% of your words matched <span>(${escapeHtmlAttr(r.words.join(', '))})</span></div>`)).join('') +
+                (left > 0 ? `<button type="button" class="btn btn-sm doctor-more" data-more="1">Show more</button>` : '');
+        }
+
+        function removeDoctorResult(id) {
+            state.doctor.results = state.doctor.results.filter(r => r.id !== id);
+            saveState();
+            if (DOCTOR.selected === id) DOCTOR.selected = null;
+            const top = listEl(DOCTOR).scrollTop;
+            renderBrowser(DOCTOR);
+            listEl(DOCTOR).scrollTop = top;
         }
 
         // ============================================================
@@ -5492,7 +5576,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
 
         function hasStory() {
             const lists = [state.aChain, state.bChain, state.outline, state.themes];
-            const texts = [state.want, state.obstacle, state.notes, state.world.type, state.world.notes, state.world.description,
+            const texts = [state.want, state.obstacle, state.doctor.problem, state.notes, state.world.type, state.world.notes, state.world.description,
                 state.genreChoice.type, state.structureShape, state.masterplot.a, state.masterplot.b, state.masterplot.c,
                 ...Object.values(state.characterNotes || {}), document.getElementById('doc-editor').textContent.trim()];
             return lists.some(l => l && l.length) || texts.some(Boolean);
@@ -5744,15 +5828,8 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             // Builder
             document.getElementById('builder-random-mp').addEventListener('click', randomMasterplot);
             document.getElementById('builder-browse-btn').addEventListener('click', browseConflicts);
-            document.getElementById('builder-conflict-list').addEventListener('click', browserClick);
-            document.getElementById('builder-conflict-list').addEventListener('change', browserPick);
-            document.getElementById('builder-conflict-list').addEventListener('keydown', e => {
-                if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('browse-row')) {
-                    e.preventDefault();
-                    toggleBrowserRow(e.target);
-                }
-            });
-            document.getElementById('browser-bar').addEventListener('click', browserAction);
+            wireBrowser(BROWSER);
+            wireBrowser(DOCTOR);
             document.querySelectorAll('#aplot-switch button').forEach(b => b.addEventListener('click', () => showAPlotWay(b.dataset.way)));
             showAPlotWay(state.aPlotMode === 'manual' ? 'manual' : 'auto');
             document.getElementById('output-push-doc').addEventListener('click', pushPlotToDocument);
