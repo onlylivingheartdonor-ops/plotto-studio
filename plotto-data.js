@@ -6880,8 +6880,8 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "324",
-        "237",
-        "325"
+        "325",
+        "323"
       ],
       "group": "Love and Courtship",
       "subgroup": "Marriage Proposals",
@@ -7107,7 +7107,9 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "1075a",
         "1075b",
-        "898"
+        "898",
+        "205",
+        "315"
       ],
       "carry_ons": [
         "921",
@@ -7510,9 +7512,9 @@ const PLOTTO_DATA = {
         "738",
         "743a",
         "673",
-        "351a",
         "993",
-        "255c"
+        "817",
+        "125c"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Rejection",
@@ -8324,8 +8326,8 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "6a",
-        "7a",
-        "7b"
+        "9a",
+        "9b"
       ],
       "carry_ons": [
         "255",
@@ -8388,19 +8390,18 @@ const PLOTTO_DATA = {
       "id": "259",
       "text": "When B, the woman he loves, turns down his proposal, A [1] becomes jaded and bitter about women; [2] turns reckless, goes off the rails or loses his mind; or [3] throws himself into adventure to forget his unhappiness.",
       "text_part2": "",
-      "lead_ups": [
-        "224",
-        "230",
-        "243",
-        "245"
-      ],
+      "lead_ups": [],
       "carry_ons": [
         "263",
         "636",
         "638",
         "109",
         "917",
-        "246b"
+        "246b",
+        "224",
+        "230",
+        "243",
+        "245"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Rejection",
@@ -8539,7 +8540,7 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "958",
         "1146a",
-        "1181a"
+        "1181"
       ],
       "carry_ons": [
         "819",
@@ -8730,7 +8731,6 @@ const PLOTTO_DATA = {
       "text": "A and B are in love, but A realizes that marrying her, given how differently the world treats each of them, would create real difficulties for them both.",
       "text_part2": "",
       "lead_ups": [
-        "1d",
         "694",
         "31",
         "255",
@@ -9343,7 +9343,8 @@ const PLOTTO_DATA = {
       "text": "A pretends to be in love with B, his friend A-2's girlfriend, hoping jealousy will cure A-2 of his fickleness.",
       "text_part2": "",
       "lead_ups": [
-        "294a"
+        "294a",
+        "96"
       ],
       "carry_ons": [
         "230",
@@ -9618,38 +9619,8 @@ const PLOTTO_DATA = {
       "id": "303",
       "text": "A's love for B runs into obstacles because he's [1] poor; [2] too old; [3] too young; [4] from a lower-status family; [5] from a higher-status family; [6] rich and idle; [7] carrying a hereditary health condition; [8] of questionable character; [9] divorced; [10] a former convict; [11] under suspicion; or [12] wealthy.",
       "text_part2": "",
-      "lead_ups": [
-        "291",
-        "127a",
-        "125a",
-        "313",
-        "1d",
-        "37",
-        "124",
-        "171",
-        "245",
-        "3a",
-        "3b",
-        "232",
-        "98",
-        "924b",
-        "255",
-        "288",
-        "59",
-        "108",
-        "12a",
-        "334b",
-        "377a",
-        "388",
-        "338",
-        "695b",
-        "80a",
-        "237",
-        "274",
-        "239",
-        "330a"
-      ],
-      "carry_ons": [],
+      "lead_ups": [],
+      "carry_ons": ["291", "127a", "125a", "313", "1d", "37", "124", "171", "245", "3a", "3b", "232", "98", "924b", "255", "288", "59", "108", "152a", "334b", "377a", "388", "338", "695b", "80a", "237", "274", "239", "330a"],
       "group": "Love and Courtship",
       "subgroup": "Love's Rejection",
       "characters": [
@@ -9866,17 +9837,8 @@ const PLOTTO_DATA = {
       "id": "312",
       "text": "B's love for A runs into obstacles because [1] one of her parents, F-B or M-B, knows a supposedly scandalous secret about A; [2] F-B and M-B are possessive of her and don't want her to marry anyone; [3] B is her parents' only means of support; or [4] B has a career ahead of her that marriage would end.",
       "text_part2": "",
-      "lead_ups": [
-        "98",
-        "918a",
-        "286",
-        "299",
-        "992",
-        "1032",
-        "335",
-        "1119"
-      ],
-      "carry_ons": [],
+      "lead_ups": [],
+      "carry_ons": ["98", "918a", "286", "299", "992", "1032", "335", "1119"],
       "group": "Love and Courtship",
       "subgroup": "Love's Rejection",
       "characters": [
@@ -10220,18 +10182,9 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "20a",
         "24a",
-        "22a",
-        "37",
-        "124",
-        "142",
-        "162a",
-        "958",
-        "136b",
-        "268",
-        "993",
-        "995"
+        "22a"
       ],
-      "carry_ons": [],
+      "carry_ons": ["37", "124", "142", "162a", "958", "136b", "268", "993", "995"],
       "group": "Love and Courtship",
       "subgroup": "Love's Rejection",
       "characters": [
@@ -10529,8 +10482,7 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "340",
-        "983",
-        "336c"
+        "983"
       ],
       "group": "Love and Courtship",
       "subgroup": "Love's Rejection",
@@ -10792,7 +10744,9 @@ const PLOTTO_DATA = {
       "carry_ons": [
         "23c",
         "331",
-        "332"
+        "332",
+        "377a",
+        "379"
       ],
       "group": "Love and Courtship",
       "subgroup": "Marriage",
@@ -11142,7 +11096,7 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "562",
-        "871"
+        "571"
       ],
       "group": "Love and Courtship",
       "subgroup": "Marriage",
@@ -11450,11 +11404,13 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "302",
-        "117",
-        "167a"
+        "117"
       ],
       "carry_ons": [
-        "370"
+        "370",
+        "117",
+        "116",
+        "167a"
       ],
       "group": "Love and Courtship",
       "subgroup": "Marriage",
@@ -12189,11 +12145,9 @@ const PLOTTO_DATA = {
         "395",
         "408",
         "462",
-        "443",
-        "417",
-        "478"
+        "443"
       ],
-      "carry_ons": [],
+      "carry_ons": ["417", "478"],
       "group": "Married Life",
       "subgroup": "",
       "characters": [
@@ -12500,7 +12454,14 @@ const PLOTTO_DATA = {
         "445a",
         "483b",
         "553",
-        "381"
+        "381",
+        "403",
+        "438",
+        "470",
+        "516",
+        "557a",
+        "557b",
+        "558"
       ],
       "group": "Married Life",
       "subgroup": "",
@@ -12561,7 +12522,8 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "469",
         "532a",
-        "1293a"
+        "1293a",
+        "583b"
       ],
       "carry_ons": [
         "411b",
@@ -13085,7 +13047,8 @@ const PLOTTO_DATA = {
         "473"
       ],
       "carry_ons": [
-        "484a"
+        "484a",
+        "423b"
       ],
       "group": "Married Life",
       "subgroup": "",
@@ -13365,7 +13328,10 @@ const PLOTTO_DATA = {
         "503a",
         "521",
         "525",
-        "568b"
+        "568b",
+        "1177",
+        "1178",
+        "1185"
       ],
       "carry_ons": [
         "402",
@@ -13423,7 +13389,10 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "33",
-        "258"
+        "258",
+        "421",
+        "422a",
+        "422b"
       ],
       "carry_ons": [
         "435b",
@@ -13490,15 +13459,15 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "433b",
         "492b",
-        "213",
-        "476b",
-        "540"
+        "213"
       ],
       "carry_ons": [
         "507a",
         "568a",
         "568b",
-        "573b"
+        "573b",
+        "476b",
+        "540"
       ],
       "group": "Married Life",
       "subgroup": "",
