@@ -1230,18 +1230,21 @@
             padding: 4px 6px 0;
         }
         .outline-delete-btn {
-            border: none;
-            background: transparent;
-            color: var(--text-muted);
+            border: 1px solid #b00020;
+            border-radius: 5px;
+            background: #fff;
+            color: #b00020;
+            font-weight: 600;
             cursor: pointer;
             font-size: 14px;
-            padding: 2px 6px;
-            border-radius: 4px;
+            padding: 3px 10px;
         }
         .outline-delete-btn:hover {
-            background: var(--bg-input);
-            color: var(--text);
+            background: #b00020;
+            color: #fff;
         }
+        #tab-theme .theme-choice { display: inline-flex; align-items: center; gap: 5px; margin-right: 16px; }
+        #tab-theme .theme-choice input { width: auto; margin: 0; }
         .outline-insert-row td {
             border: none;
             padding: 0;
@@ -1407,10 +1410,12 @@
         .added-popup button { background: none; border: 0; padding: 0; color: inherit; font: inherit; font-weight: 700; text-decoration: underline; cursor: pointer; }
         .char-card { border: 1px solid var(--border); border-radius: 6px; padding: 8px 10px; margin-bottom: 8px; }
         .char-desc { margin: 6px 0; font-size: 14px; line-height: 1.5; color: var(--text); }
-        .trait-panel fieldset { border: 0; padding: 0; margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 4px 12px; }
-        .trait-panel legend { font-weight: 600; font-size: 13px; margin-bottom: 4px; }
-        .trait-panel label { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; cursor: pointer; }
-        .trait-panel input { width: auto; margin: 0; accent-color: var(--accent); }
+        .trait-panel { container-type: inline-size; }
+        .trait-panel fieldset { border: 0; border-top: 1px solid var(--border); padding: 6px 0 0; margin: 10px 0 0; min-width: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(var(--rows), auto); grid-auto-flow: column; gap: 4px 12px; }
+        .trait-panel legend { font-weight: 600; font-size: 13px; padding: 0 6px 0 0; }
+        .trait-panel label { display: flex; align-items: flex-start; gap: 6px; font-size: 13px; line-height: 1.3; cursor: pointer; }
+        .trait-panel input { width: auto; margin: 2px 0 0; flex: none; accent-color: var(--accent); }
+        @container (max-width: 520px) { .trait-panel fieldset { grid-template-columns: 1fr 1fr; grid-template-rows: none; grid-auto-flow: row; } }
         /* Structure page: story text large and dark, explanations small and gray */
         #structure-beats-list, #tab-structure textarea, #tab-structure input { font-size: 1rem !important; line-height: 1.5; color: var(--text); }
         #structure-beats-list ol { padding-left: 1.5em; }
@@ -1747,11 +1752,12 @@
                     </div>
                     <div class="mb-8">
                         <label class="text-xs text-muted">Is this true in every case, or only under certain conditions?</label><br>
-                        <label class="text-xs" style="margin-right:12px;"><input type="radio" name="theme-precision" value="always" checked onchange="toggleThemeQualifier()"> Always true</label>
-                        <label class="text-xs"><input type="radio" name="theme-precision" value="conditional" onchange="toggleThemeQualifier()"> Only under certain conditions</label>
+                        <label class="text-xs theme-choice"><input type="radio" name="theme-precision" value="always" checked onchange="toggleThemeQualifier()"> Always true</label>
+                        <label class="text-xs theme-choice"><input type="radio" name="theme-precision" value="conditional" onchange="toggleThemeQualifier()"> Only under certain conditions</label>
                         <input type="text" id="theme-qualifier" style="width:100%;margin-top:6px;display:none;font-size:14px;" placeholder="Name the condition — e.g. &quot;only when his pride goes unchecked&quot;">
                     </div>
                     <button class="btn btn-primary btn-sm" id="theme-add-btn">➕ Add This Theme</button>
+                    <button class="btn btn-sm" id="theme-cancel-btn" style="display:none;" onclick="resetThemeForm()">Cancel</button>
                 </div>
 
                 <div class="card card-compact mb-8">
@@ -1842,9 +1848,9 @@
                         <button class="btn btn-primary btn-sm" id="name-generate-btn" style="align-self:flex-end;">🎲 Generate</button>
                     </div>
                 </div>
-                <div class="card card-compact" style="flex:1;overflow:hidden;display:flex;flex-direction:column;min-height:0;">
-                    <div class="flex-between" style="flex-shrink:0;"><span class="card-title">Generated Names</span><button class="btn btn-sm" id="name-assign-all">📥 Assign All</button></div>
-                    <div id="name-results" class="name-grid" style="flex:1;min-height:0;max-height:none;margin-top:4px;">
+                <div class="card card-compact" id="name-results-card" style="display:none;flex-shrink:0;">
+                    <div class="flex-between"><span class="card-title">Generated Names</span><button class="btn btn-sm" id="name-assign-all">📥 Assign All</button></div>
+                    <div id="name-results" class="name-grid" style="max-height:none;margin-top:4px;">
                         <div class="empty-state" style="grid-column:1/-1;"><span class="icon">📛</span><h3>No names</h3><p>Click Generate to get started.</p></div>
                     </div>
                 </div>
@@ -3315,6 +3321,16 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                     .concat(id === 'habits' && role ? ROLE_HABITS[role] : [])]);
         }
 
+        // The same groups for the tick boxes, with the long physical list split in three
+        function traitColumns(sym) {
+            return traitGroups(sym).flatMap(([id, title, items]) => {
+                if (id !== 'physical') return [[title, items]];
+                const build = items.filter(t => t[2] === 'height' || t[2] === 'build');
+                const hair = items.filter(t => t[2] === 'hair');
+                return [['Build', build], ['Hair', hair], ['Manner', items.filter(t => !build.includes(t) && !hair.includes(t))]];
+            });
+        }
+
         // A random set; circumstances are left for the writer to choose
         function randomTraits(sym) {
             const groups = Object.fromEntries(traitGroups(sym).map(([id, , items]) => [id, items]));
@@ -3440,8 +3456,8 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                 const label = (CHARACTER_SYMBOLS.find(s => s.symbol === sym) || {}).label || sym;
                 const open = openTraits.has(sym);
                 const chosen = state.characterTraits[sym] || [];
-                const panel = isObject(sym) ? '' : traitGroups(sym).map(([, title, items]) => `
-                    <fieldset><legend>${title}</legend>${items.map(t => `
+                const panel = isObject(sym) ? '' : traitColumns(sym).map(([title, items]) => `
+                    <fieldset style="--rows:${Math.ceil(items.length / 4)}"><legend>${title}</legend>${items.map(t => `
                         <label><input type="checkbox" value="${escapeHtmlAttr(t[0])}"${chosen.includes(t[0]) ? ' checked' : ''} onchange="toggleTrait('${sym}', this.value, this.checked)"> ${escapeHtmlAttr(t[0])}</label>`).join('')}
                     </fieldset>`).join('');
                 return `
@@ -3573,8 +3589,10 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
                 const entry = THEME_LIBRARY[Math.floor(Math.random() * THEME_LIBRARY.length)];
                 const chars = getRelevantCharacterSymbols();
                 const sym = chars[Math.floor(Math.random() * chars.length)];
+                state.themes = state.themes.filter(t => !t.auto);
                 state.themes.push({
                     id: themeRowId(),
+                    auto: true,
                     character: sym,
                     belief: entry.belief,
                     event: entry.event,
@@ -3623,29 +3641,73 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             const conditional = document.querySelector('input[name="theme-precision"]:checked').value === 'conditional';
             const qualifier = document.getElementById('theme-qualifier').value.trim();
 
-            state.themes.push({
-                id: themeRowId(),
+            const theme = {
+                id: editingThemeId || themeRowId(),
                 character: sym,
                 belief, event, realization,
                 conditional,
                 qualifier: conditional ? qualifier : ''
-            });
+            };
+            const editing = state.themes.findIndex(t => t.id === editingThemeId);
+            const inDocument = themesInDocument();
+            if (editing >= 0) state.themes[editing] = theme; else state.themes.push(theme);
             saveState();
+            resetThemeForm();
+            renderThemeList();
+            if (editing >= 0 && inDocument) syncThemeSection();
+            showToast(editing >= 0 ? (inDocument ? 'Theme saved and updated in your Document.' : 'Theme saved.') : 'Theme added.');
+        }
 
-            document.getElementById('theme-belief').value = '';
-            document.getElementById('theme-event').value = '';
-            document.getElementById('theme-realization').value = '';
-            document.getElementById('theme-qualifier').value = '';
+        let editingThemeId = null;
+
+        function resetThemeForm() {
+            editingThemeId = null;
+            ['theme-belief', 'theme-event', 'theme-realization', 'theme-qualifier'].forEach(id => { document.getElementById(id).value = ''; });
             document.querySelector('input[name="theme-precision"][value="always"]').checked = true;
             toggleThemeQualifier();
+            document.getElementById('theme-add-btn').textContent = '➕ Add This Theme';
+            document.getElementById('theme-cancel-btn').style.display = 'none';
+        }
 
-            renderThemeList();
-            showToast('Theme added.');
+        function editTheme(id) {
+            const t = state.themes.find(x => x.id === id);
+            if (!t) return;
+            editingThemeId = id;
+            populateThemeCharacterSelect();
+            const select = document.getElementById('theme-character');
+            if (![...select.options].some(o => o.value === t.character)) {
+                select.add(new Option(`${state.characters[t.character] || DEFAULT_NAMES[t.character] || t.character} (${t.character})`, t.character));
+            }
+            select.value = t.character;
+            document.getElementById('theme-belief').value = t.belief;
+            document.getElementById('theme-event').value = t.event;
+            document.getElementById('theme-realization').value = t.realization;
+            document.getElementById('theme-qualifier').value = t.qualifier || '';
+            document.querySelector(`input[name="theme-precision"][value="${t.conditional ? 'conditional' : 'always'}"]`).checked = true;
+            toggleThemeQualifier();
+            document.getElementById('theme-add-btn').textContent = '✔ Save Changes';
+            document.getElementById('theme-cancel-btn').style.display = '';
+            document.getElementById('theme-character').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+
+        // Has the Theme section of the Document been filled from this page?
+        function themesInDocument() {
+            loadDocumentState();
+            let node = document.querySelector('#doc-editor h2[data-doc-section="Theme"]');
+            let text = '';
+            while (node && (node = node.nextSibling) && !(node.nodeType === 1 && node.hasAttribute('data-doc-section'))) text += node.textContent;
+            return text.includes('At the beginning of the story,');
+        }
+
+        function syncThemeSection() {
+            replaceDocSection('Theme', state.themes.length
+                ? state.themes.map(t => `<p>${escapeHtmlAttr(themeSentence(t))}</p>`).join('')
+                : '<p class="text-muted"><em>Not yet added. Push from the Theme Builder when ready.</em></p>');
         }
 
         function themeSentence(t) {
             const name = state.characters[t.character] || DEFAULT_NAMES[t.character] || t.character;
-            let sentence = `At the beginning of the story, ${name} believes ${t.belief}, but after ${t.event}, ${name.match(/^[AEIOU]/) ? "they" : "he/she"} comes to realize that ${t.realization}.`;
+            let sentence = `At the beginning of the story, ${name} believes ${t.belief}, but after ${t.event}, ${isFemale(t.character) ? 'she' : 'he'} comes to realize that ${t.realization}.`;
             if (t.conditional && t.qualifier) {
                 sentence += ` (${t.qualifier})`;
             }
@@ -3661,15 +3723,21 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             container.innerHTML = state.themes.map(t => `
                 <div style="border:1px solid var(--border);border-radius:6px;padding:8px 10px;margin-bottom:8px;">
                     <div style="font-size:14px;">${escapeHtmlAttr(themeSentence(t))}</div>
-                    <button class="outline-delete-btn" style="margin-top:4px;" onclick="deleteTheme('${t.id}')">✕ Remove</button>
+                    <div style="display:flex;gap:8px;margin-top:6px;">
+                        <button class="btn btn-sm" onclick="editTheme('${t.id}')">✎ Edit</button>
+                        <button class="outline-delete-btn" onclick="deleteTheme('${t.id}')">✕ Remove</button>
+                    </div>
                 </div>
             `).join('');
         }
 
         function deleteTheme(id) {
+            const inDocument = themesInDocument();
             state.themes = state.themes.filter(t => t.id !== id);
             saveState();
+            if (editingThemeId === id) resetThemeForm();
             renderThemeList();
+            if (inDocument) syncThemeSection();
         }
 
         function populateThemeLibraryCategories() {
@@ -4907,6 +4975,7 @@ let A_CLAUSES = PLOTTO_DATA.aClauses.map(c => ({ id: parseInt(c.id, 10), text: c
             }
 
             const container = document.getElementById('name-results');
+            document.getElementById('name-results-card').style.display = '';
             let html = '';
             for (const r of results) {
                 html += `<div class="name-item" data-full="${r.full}" data-first="${r.first}" data-last="${r.last}">${r.full}</div>`;
