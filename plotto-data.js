@@ -24892,14 +24892,12 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "188b",
-        "705",
-        "840",
-        "850a",
-        "865"
+        "705"
       ],
       "carry_ons": [
         "840",
-        "850a"
+        "850a",
+        "865"
       ],
       "group": "Enterprise",
       "subgroup": "Deliverance",
@@ -25059,9 +25057,8 @@ const PLOTTO_DATA = {
         "879"
       ],
       "carry_ons": [
-        "61",
-        "846",
-        "885a"
+        "31",
+        "191"
       ],
       "group": "Enterprise",
       "subgroup": "Deliverance",
@@ -25122,7 +25119,8 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "677",
-        "1309a"
+        "1309a",
+        "568c"
       ],
       "carry_ons": [
         "870a",
@@ -26141,12 +26139,12 @@ const PLOTTO_DATA = {
       "text": "A, proud of his son, SN, watches him die an inglorious death that brings shame and grief.",
       "text_part2": "",
       "lead_ups": [
-        "800",
-        "919a"
+        "800"
       ],
       "carry_ons": [
         "568c",
-        "821"
+        "821",
+        "919a"
       ],
       "group": "Enterprise",
       "subgroup": "Idealism",
@@ -26660,7 +26658,8 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "465",
         "601",
-        "606"
+        "606",
+        "1277b"
       ],
       "carry_ons": [
         "440",
@@ -26705,7 +26704,7 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "106",
-        "691"
+        "391"
       ],
       "group": "Enterprise",
       "subgroup": "Idealism",
@@ -27249,12 +27248,12 @@ const PLOTTO_DATA = {
       "text": "B is determined to protect her family's honor, but doing so demands difficult, painful sacrifices.",
       "text_part2": "",
       "lead_ups": [
-        "992",
-        "668"
+        "992"
       ],
       "carry_ons": [
         "649",
-        "993"
+        "993",
+        "668"
       ],
       "group": "Enterprise",
       "subgroup": "Idealism",
@@ -27433,12 +27432,9 @@ const PLOTTO_DATA = {
       "text": "After B's death, A honors his word and goes abroad, whatever it costs him.",
       "text_part2": "",
       "lead_ups": [
-        "1001b",
-        "1019",
-        "1044a",
-        "1041"
+        "1001b"
       ],
-      "carry_ons": [],
+      "carry_ons": ["1001b", "1019", "1044a", "1041"],
       "group": "Enterprise",
       "subgroup": "Obligation",
       "characters": [
@@ -27752,11 +27748,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "613",
-        "1277a",
-        "1232",
-        "923"
+        "1277a"
       ],
-      "carry_ons": [],
+      "carry_ons": ["923", "1232", "1267a"],
       "group": "Enterprise",
       "subgroup": "Obligation",
       "characters": [
@@ -27770,11 +27764,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "611a",
-        "1024",
-        "793a",
-        "982a"
+        "1024"
       ],
-      "carry_ons": [],
+      "carry_ons": ["793a", "982a"],
       "group": "Enterprise",
       "subgroup": "Obligation",
       "characters": [
@@ -27866,10 +27858,12 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "818a",
-        "983"
+        "983",
+        "997a"
       ],
       "carry_ons": [
-        "1014"
+        "1014",
+        "818a"
       ],
       "group": "Enterprise",
       "subgroup": "Obligation",
@@ -27927,11 +27921,9 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "446b",
         "1291a",
-        "1290b",
-        "828",
-        "1311"
+        "1290b"
       ],
-      "carry_ons": [],
+      "carry_ons": ["828", "1311"],
       "group": "Enterprise",
       "subgroup": "Obligation",
       "characters": [
@@ -27987,7 +27979,7 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "775",
-        "14212c"
+        "1212c"
       ],
       "carry_ons": [
         "610",
@@ -28008,12 +28000,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "908",
-        "574b",
-        "384",
-        "933",
-        "1009b"
+        "574b"
       ],
-      "carry_ons": [],
+      "carry_ons": ["384", "933", "1009b"],
       "group": "Enterprise",
       "subgroup": "Obligation",
       "characters": [
@@ -28085,11 +28074,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "276",
-        "288",
-        "118",
-        "628"
+        "288"
       ],
-      "carry_ons": [],
+      "carry_ons": ["118", "628"],
       "group": "Enterprise",
       "subgroup": "Obligation",
       "characters": [
@@ -28103,11 +28090,9 @@ const PLOTTO_DATA = {
       "text": "A, a fugitive in the desert, discovers that the officer chasing him, A-6, is sunblind and dying of thirst. If A rescues him, he'll be arrested, but if he abandons him, A-6 will die.",
       "text_part2": "",
       "lead_ups": [
-        "722",
-        "712",
-        "817"
+        "722"
       ],
-      "carry_ons": [],
+      "carry_ons": ["712", "817"],
       "group": "Enterprise",
       "subgroup": "Obligation",
       "characters": [
@@ -28122,12 +28107,9 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "171",
         "959",
-        "1079",
-        "730",
-        "884a",
-        "1003"
+        "1079"
       ],
-      "carry_ons": [],
+      "carry_ons": ["730", "884a", "1003"],
       "group": "Enterprise",
       "subgroup": "Obligation",
       "characters": [
@@ -28141,12 +28123,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "1174",
-        "1175a",
-        "1175b",
-        "1222a",
-        "1282"
+        "1175a"
       ],
-      "carry_ons": [],
+      "carry_ons": ["1175b", "1174", "1222a", "1282"],
       "group": "Enterprise",
       "subgroup": "Obligation",
       "characters": [
@@ -28198,11 +28177,9 @@ const PLOTTO_DATA = {
         "816a",
         "1309b",
         "1291b",
-        "747",
-        "713",
-        "918b"
+        "747"
       ],
-      "carry_ons": [],
+      "carry_ons": ["713", "918b"],
       "group": "Enterprise",
       "subgroup": "Obligation",
       "characters": [
@@ -28217,12 +28194,9 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "606",
         "705",
-        "638",
-        "268",
-        "943a",
-        "944"
+        "638"
       ],
-      "carry_ons": [],
+      "carry_ons": ["268", "943a", "944"],
       "group": "Enterprise",
       "subgroup": "Obligation",
       "characters": [
@@ -28564,11 +28538,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "957c",
-        "1107a",
-        "1052b",
-        "1116"
+        "1107a"
       ],
-      "carry_ons": [],
+      "carry_ons": ["1052b", "1116"],
       "group": "Enterprise",
       "subgroup": "Chance",
       "characters": [
@@ -28929,10 +28901,10 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "747",
-        "815",
         "836",
         "837",
-        "848a"
+        "848a",
+        "815a"
       ],
       "group": "Enterprise",
       "subgroup": "Chance",
@@ -29364,7 +29336,8 @@ const PLOTTO_DATA = {
       "carry_ons": [
         "866",
         "1309a",
-        "1309b"
+        "1309b",
+        "1142b"
       ],
       "group": "Enterprise",
       "subgroup": "Personal Limitations",
@@ -29670,7 +29643,8 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "979",
-        "1301"
+        "1301",
+        "1340"
       ],
       "group": "Enterprise",
       "subgroup": "Personal Limitations",
@@ -30247,11 +30221,9 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "117",
         "1432",
-        "1201",
-        "1034",
-        "1414b"
+        "1201"
       ],
-      "carry_ons": [],
+      "carry_ons": ["1034", "1414b"],
       "group": "Enterprise",
       "subgroup": "Personal Limitations",
       "characters": [
@@ -30264,11 +30236,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "606",
-        "1129a",
-        "805",
-        "809"
+        "1129a"
       ],
-      "carry_ons": [],
+      "carry_ons": ["805", "809"],
       "group": "Enterprise",
       "subgroup": "Personal Limitations",
       "characters": [
@@ -30283,12 +30253,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "675",
-        "1149",
-        "622",
-        "674",
-        "821"
+        "1149"
       ],
-      "carry_ons": [],
+      "carry_ons": ["622", "674", "821", "1149"],
       "group": "Enterprise",
       "subgroup": "Personal Limitations",
       "characters": [
@@ -30613,12 +30580,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "111",
-        "31",
-        "213",
-        "892",
-        "1001a"
+        "31"
       ],
-      "carry_ons": [],
+      "carry_ons": ["213", "892", "1001a"],
       "group": "Enterprise",
       "subgroup": "Personal Limitations",
       "characters": [
@@ -30776,14 +30740,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "1217a",
-        "1152",
-        "1144",
-        "1191",
-        "1197",
-        "1166a",
-        "1166b"
+        "1152"
       ],
-      "carry_ons": [],
+      "carry_ons": ["1144", "1191", "1197", "1166a", "1166b"],
       "group": "Enterprise",
       "subgroup": "Personal Limitations",
       "characters": [
@@ -31044,12 +31003,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "1129a",
-        "1333b",
-        "20a",
-        "739",
-        "1212c"
+        "1333b"
       ],
-      "carry_ons": [],
+      "carry_ons": ["20a", "739", "1217c"],
       "group": "Enterprise",
       "subgroup": "Personal Limitations",
       "characters": [
@@ -31245,14 +31201,14 @@ const PLOTTO_DATA = {
       "text": "A poses as a wealthy man of high social standing to carry out a secret scheme.",
       "text_part2": "",
       "lead_ups": [
-        "2b",
-        "1175a",
-        "763",
-        "661"
+        "59",
+        "1152"
       ],
       "carry_ons": [
         "1144",
-        "1166a"
+        "1166a",
+        "763",
+        "661"
       ],
       "group": "Enterprise",
       "subgroup": "Simulation",
@@ -31329,11 +31285,9 @@ const PLOTTO_DATA = {
       "modern_equivalent": "A is away from home and miserable because, unlike his friends, he never hears from his family. To hide it, he sends himself texts and voicemails from \"home\" and lets his friends see them.",
       "lead_ups": [
         "466a",
-        "1108",
-        "499a",
-        "622"
+        "1108"
       ],
-      "carry_ons": [],
+      "carry_ons": ["499a", "622"],
       "group": "Enterprise",
       "subgroup": "Simulation",
       "characters": [
@@ -31722,11 +31676,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "1145",
-        "1161",
-        "224",
-        "1146"
+        "1161"
       ],
-      "carry_ons": [],
+      "carry_ons": ["224", "1146"],
       "group": "Enterprise",
       "subgroup": "Simulation",
       "characters": [
@@ -31764,7 +31716,8 @@ const PLOTTO_DATA = {
         "1166a"
       ],
       "carry_ons": [
-        "1343"
+        "1343",
+        "1166a"
       ],
       "group": "Enterprise",
       "subgroup": "Simulation",
@@ -32302,11 +32255,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "1129a",
-        "1132",
-        "1255a",
-        "1276"
+        "1132"
       ],
-      "carry_ons": [],
+      "carry_ons": ["1255a", "1276"],
       "group": "Enterprise",
       "subgroup": "Simulation",
       "characters": [
@@ -32320,11 +32271,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "1159",
-        "1220b",
-        "338",
-        "822"
+        "1220b"
       ],
-      "carry_ons": [],
+      "carry_ons": ["338", "822"],
       "group": "Enterprise",
       "subgroup": "Simulation",
       "characters": [
@@ -32554,8 +32503,8 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "modern_equivalent": "B has failed, but she makes her family believe she is an online celebrity. She sends them links to B-4's videos and articles and says B-4 is her screen name or pen name.",
       "lead_ups": [
-        "635",
-        "1153"
+        "1153",
+        "335"
       ],
       "carry_ons": [
         "364b",
@@ -32674,15 +32623,14 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "100",
-        "673",
-        "684",
-        "915",
-        "964b"
+        "673"
       ],
       "carry_ons": [
         "52b",
         "673",
-        "684"
+        "684",
+        "915",
+        "964b"
       ],
       "group": "Enterprise",
       "subgroup": "Craftiness",
@@ -32776,12 +32724,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "723",
-        "981",
-        "1218",
-        "1209c",
-        "1264"
+        "981"
       ],
-      "carry_ons": [],
+      "carry_ons": ["1218", "1209c", "1264"],
       "group": "Enterprise",
       "subgroup": "Craftiness",
       "characters": [
@@ -32796,11 +32741,9 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "622",
         "1188",
-        "1414b",
-        "1200",
-        "1291a"
+        "1414b"
       ],
-      "carry_ons": [],
+      "carry_ons": ["1200", "1291a"],
       "group": "Enterprise",
       "subgroup": "Craftiness",
       "characters": [
@@ -32815,11 +32758,9 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "1107b",
         "1181",
-        "1146",
-        "1008",
-        "352a"
+        "1146"
       ],
-      "carry_ons": [],
+      "carry_ons": ["1008", "352a"],
       "group": "Enterprise",
       "subgroup": "Craftiness",
       "characters": [
@@ -32877,7 +32818,8 @@ const PLOTTO_DATA = {
       ],
       "carry_ons": [
         "273",
-        "1278a"
+        "1278a",
+        "230"
       ],
       "group": "Enterprise",
       "subgroup": "Craftiness",
@@ -32915,11 +32857,9 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "778",
         "1129a",
-        "1144",
-        "1143a",
-        "1166a"
+        "1144"
       ],
-      "carry_ons": [],
+      "carry_ons": ["1143a", "1166a"],
       "group": "Enterprise",
       "subgroup": "Craftiness",
       "characters": [
@@ -32953,11 +32893,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "1138",
-        "1129a",
-        "20a",
-        "808a"
+        "1129a"
       ],
-      "carry_ons": [],
+      "carry_ons": ["20a", "808a"],
       "group": "Enterprise",
       "subgroup": "Craftiness",
       "characters": [
@@ -33354,12 +33292,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "725",
-        "998",
-        "719a",
-        "875b",
-        "1130"
+        "998"
       ],
-      "carry_ons": [],
+      "carry_ons": ["719a", "875b", "1130"],
       "group": "Enterprise",
       "subgroup": "Craftiness",
       "characters": [
@@ -33650,8 +33585,8 @@ const PLOTTO_DATA = {
       "text": "B secretly sets obstacles in A's path to test him, knowing that overcoming them will build his character.",
       "text_part2": "",
       "lead_ups": [
-        "1255a",
-        "189"
+        "189",
+        "125a"
       ],
       "carry_ons": [
         "188a",
@@ -34025,11 +33960,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "974",
-        "1267a",
-        "1335",
-        "850b"
+        "1267a"
       ],
-      "carry_ons": [],
+      "carry_ons": ["1335", "850b"],
       "group": "Enterprise",
       "subgroup": "Craftiness",
       "characters": [
@@ -34141,12 +34074,9 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "1168",
         "1277b",
-        "1288",
-        "1265a",
-        "1272",
-        "1275"
+        "1288"
       ],
-      "carry_ons": [],
+      "carry_ons": ["1168", "1265a", "1288", "1272", "1275"],
       "group": "Enterprise",
       "subgroup": "Craftiness",
       "characters": [
@@ -34160,11 +34090,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "75a",
-        "1264",
-        "623",
-        "1154b"
+        "1264"
       ],
-      "carry_ons": [],
+      "carry_ons": ["623", "1154b"],
       "group": "Enterprise",
       "subgroup": "Craftiness",
       "characters": [
@@ -34199,10 +34127,9 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "98",
         "554",
-        "1311",
-        "1325"
+        "1326"
       ],
-      "carry_ons": [],
+      "carry_ons": ["1311", "1325"],
       "group": "Enterprise",
       "subgroup": "Craftiness",
       "characters": [
@@ -34216,12 +34143,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "409",
-        "1314",
-        "1264",
-        "1265a",
-        "1266"
+        "1314"
       ],
-      "carry_ons": [],
+      "carry_ons": ["1264", "1265a", "1266"],
       "group": "Enterprise",
       "subgroup": "Craftiness",
       "characters": [
@@ -34291,12 +34215,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "831",
-        "832",
-        "1039",
-        "1313a",
-        "1313b"
+        "832"
       ],
-      "carry_ons": [],
+      "carry_ons": ["1039", "1313a", "1313b"],
       "group": "Enterprise",
       "subgroup": "Craftiness",
       "characters": [
@@ -34637,11 +34558,9 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "1254",
         "1303",
-        "1305",
-        "1265a",
-        "1323b"
+        "1305"
       ],
-      "carry_ons": [],
+      "carry_ons": ["1265a", "1323b"],
       "group": "Enterprise",
       "subgroup": "Craftiness",
       "characters": [
@@ -34858,10 +34777,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "830",
-        "1199",
-        "1432"
+        "1199"
       ],
-      "carry_ons": [],
+      "carry_ons": ["1199", "1432"],
       "group": "Enterprise",
       "subgroup": "Craftiness",
       "characters": [
@@ -34937,12 +34855,13 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "1001a",
-        "1285a",
-        "1252"
+        "1285a"
       ],
       "carry_ons": [
         "51a",
-        "1290c"
+        "1290c",
+        "51b",
+        "1252"
       ],
       "group": "Enterprise",
       "subgroup": "Transgression",
@@ -35219,16 +35138,9 @@ const PLOTTO_DATA = {
         "900",
         "31",
         "922b",
-        "954",
-        "52b",
-        "100",
-        "651",
-        "673",
-        "699a",
-        "722",
-        "883"
+        "954"
       ],
-      "carry_ons": [],
+      "carry_ons": ["52b", "100", "651", "673", "699a", "722", "883"],
       "group": "Enterprise",
       "subgroup": "Transgression",
       "characters": [
@@ -35623,10 +35535,9 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "1003",
         "1109",
-        "1309a",
-        "912b"
+        "1309a"
       ],
-      "carry_ons": [],
+      "carry_ons": ["912b"],
       "group": "Enterprise",
       "subgroup": "Revenge",
       "characters": [
@@ -35723,8 +35634,7 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "567",
-        "1269",
-        "1311"
+        "1269"
       ],
       "carry_ons": [
         "987",
@@ -35785,11 +35695,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "812a",
-        "1326",
-        "737c",
-        "801"
+        "1326"
       ],
-      "carry_ons": [],
+      "carry_ons": ["737c", "801"],
       "group": "Enterprise",
       "subgroup": "Revenge",
       "characters": [
@@ -35943,12 +35851,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "162b",
-        "225",
-        "188b",
-        "294a",
-        "294b"
+        "225"
       ],
-      "carry_ons": [],
+      "carry_ons": ["188b", "294a", "294b"],
       "group": "Enterprise",
       "subgroup": "Revenge",
       "characters": [
@@ -36665,7 +36570,8 @@ const PLOTTO_DATA = {
         "1330",
         "830",
         "1337",
-        "820"
+        "820",
+        "807"
       ],
       "carry_ons": [
         "732",
@@ -37755,7 +37661,6 @@ const PLOTTO_DATA = {
       "text": "A's cigar won't light, and he finds that it is really an important message, X, rolled up in a tobacco wrapper.",
       "text_part2": "",
       "lead_ups": [
-        "541",
         "513",
         "1111b"
       ],
@@ -38596,11 +38501,9 @@ const PLOTTO_DATA = {
       "lead_ups": [
         "730",
         "832",
-        "705",
-        "819",
-        "906"
+        "705"
       ],
-      "carry_ons": [],
+      "carry_ons": ["819", "906"],
       "group": "Enterprise",
       "subgroup": "Mystery",
       "characters": [
@@ -38961,12 +38864,9 @@ const PLOTTO_DATA = {
       "text_part2": "",
       "lead_ups": [
         "1283",
-        "1293b",
-        "1384",
-        "1394",
-        "1400"
+        "1293b"
       ],
-      "carry_ons": [],
+      "carry_ons": ["1384", "1394", "1400"],
       "group": "Enterprise",
       "subgroup": "Mystery",
       "characters": [
